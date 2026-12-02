@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayolista en Puig d'en Valls",
+  "url": "/escayolista-puig-den-valls/",
+  "slug": "escayolista-puig-den-valls",
+  "h1": "Escayolista en Puig d'en Valls, Ibiza",
+  "entradilla": "Trabajos de <strong>escayola en Puig d'en Valls</strong>: techos lisos y molduras en casas de una planta, reparación de techos agrietados y rosetones en pisos del barrio.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en Puig d'en Valls, Ibiza",
+  "metaDescripcion": "Escayolista en Puig d'en Valls (Ibiza): techos y molduras en casas de una planta, reparación de grietas en techos y rosetones en pisos.",
+  "focusKeyword": "escayolista puig d'en valls",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Por qué se agrieta el techo de mi casa de una planta?",
+      "respuesta": "Por los cambios de temperatura bajo la cubierta. Se repara con malla en las juntas y, si es recurrente, se valora aislar o hacer un falso techo."
+    },
+    {
+      "pregunta": "¿Una moldura tapa las grietas entre pared y techo?",
+      "respuesta": "Sí, cubre esa junta y, además, da un acabado más cuidado a la habitación."
+    },
+    {
+      "pregunta": "¿Se puede pintar la escayola nueva enseguida?",
+      "respuesta": "Hay que esperar a que seque del todo y aplicar una imprimación selladora antes de la pintura."
+    }
+  ],
+  "estado": "BORRADOR tanda-23-escayola-localidades",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas bajas con techos agrietados</h2><p>En las casas de una planta, el techo trabaja con el calor de la cubierta: dilata en verano y contrae en invierno, y las juntas de la escayola se abren. Se repasan con escayola y malla y, si la grieta vuelve cada año, se valora un falso techo nuevo.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Molduras para dar acabado</h2><p>Una moldura sencilla en el encuentro de pared y techo tapa la junta donde suelen aparecer las grietas y deja la habitación mejor terminada. Es un trabajo rápido que se hace junto con la pintura.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos de los bloques</h2><p>En los pisos del barrio, rosetones para lámparas, reparación de placas dañadas por fugas y techos decorativos sencillos en salones.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola en Puig d'en Valls</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Por qué se agrieta el techo de mi casa de una planta?</summary><div class=\"pregunta__resp\"><p>Por los cambios de temperatura bajo la cubierta. Se repara con malla en las juntas y, si es recurrente, se valora aislar o hacer un falso techo.</p></div></details><details class=\"pregunta\"><summary>¿Una moldura tapa las grietas entre pared y techo?</summary><div class=\"pregunta__resp\"><p>Sí, cubre esa junta y, además, da un acabado más cuidado a la habitación.</p></div></details><details class=\"pregunta\"><summary>¿Se puede pintar la escayola nueva enseguida?</summary><div class=\"pregunta__resp\"><p>Hay que esperar a que seque del todo y aplicar una imprimación selladora antes de la pintura.</p></div></details></div></div></section>"
+}

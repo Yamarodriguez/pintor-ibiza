@@ -1,5 +1,5 @@
 {
-  "_comentario": "Generado por scripts/estructura.py: no editar a mano. Cada municipio es un grupo (el municipio primero y luego sus localidades). Los municipios tienen las 4 familias (pintores, fachadas, escayola, pladur); las localidades solo la de pintores. Fuentes de población en analisis/fuentes-zonas.md.",
+  "_comentario": "Generado por scripts/estructura.py: no editar a mano. Cada municipio es un grupo (el municipio primero y luego sus localidades). Los municipios tienen las 4 familias (pintores, fachadas, escayola, pladur); las localidades, la de pintores y, las grandes, también escayola y pladur. Fuentes de población en analisis/fuentes-zonas.md.",
   "grupos": [
     {
       "nombre": "Ibiza ciudad",
@@ -141,7 +141,9 @@
       "tipo": "localidad",
       "municipio": "santa-eulalia",
       "familias": [
-        "pintores"
+        "pintores",
+        "escayola",
+        "pladur"
       ]
     },
     "puig-den-valls": {
@@ -150,7 +152,9 @@
       "tipo": "localidad",
       "municipio": "santa-eulalia",
       "familias": [
-        "pintores"
+        "pintores",
+        "escayola",
+        "pladur"
       ]
     },
     "sant-carles": {
@@ -159,7 +163,9 @@
       "tipo": "localidad",
       "municipio": "santa-eulalia",
       "familias": [
-        "pintores"
+        "pintores",
+        "escayola",
+        "pladur"
       ]
     },
     "santa-gertrudis": {
@@ -216,7 +222,9 @@
       "tipo": "localidad",
       "municipio": "sant-josep",
       "familias": [
-        "pintores"
+        "pintores",
+        "escayola",
+        "pladur"
       ]
     },
     "cala-de-bou": {
@@ -225,7 +233,9 @@
       "tipo": "localidad",
       "municipio": "sant-josep",
       "familias": [
-        "pintores"
+        "pintores",
+        "escayola",
+        "pladur"
       ]
     },
     "sant-jordi": {
@@ -234,7 +244,9 @@
       "tipo": "localidad",
       "municipio": "sant-josep",
       "familias": [
-        "pintores"
+        "pintores",
+        "escayola",
+        "pladur"
       ]
     },
     "cala-vedella": {

@@ -1,0 +1,32 @@
+{
+  "titulo": "Pladur en Sant Carles",
+  "url": "/pladur-sant-carles/",
+  "slug": "pladur-sant-carles",
+  "h1": "Pladur en Sant Carles, Ibiza",
+  "entradilla": "Montamos <strong>pladur en Sant Carles de Peralta</strong>: baños y vestidores dentro de casas payesas reformadas, trasdosados separados de los muros de piedra y techos en villas del noreste.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pladur en Sant Carles, Ibiza: reformas de casas payesas",
+  "metaDescripcion": "Pladur en Sant Carles (Ibiza): reformas interiores de casas payesas sin tocar los muros antiguos, trasdosados ventilados y techos en villas.",
+  "focusKeyword": "pladur sant carles",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿El plan especial de Sant Carles afecta a las reformas interiores?",
+      "respuesta": "El plan regula sobre todo el exterior. Un tabique de pladur por dentro no cambia la fachada, aunque cualquier obra mayor necesita licencia."
+    },
+    {
+      "pregunta": "¿Se puede hacer un baño nuevo en una casa payesa con pladur?",
+      "respuesta": "Sí, con placa hidrófuga y estructura independiente, sin cargar ni perforar los muros antiguos más de lo necesario."
+    },
+    {
+      "pregunta": "¿Por qué no pegar el pladur directamente al muro de piedra?",
+      "respuesta": "Porque atraparía la humedad del muro y aparecería moho detrás. Se monta separado y con ventilación."
+    }
+  ],
+  "estado": "BORRADOR tanda-22-pladur-localidades",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Por dentro, sin tocar lo protegido</h2><p>El núcleo de Sant Carles tiene un plan especial muy concreto sobre las fachadas: cal, colores tradicionales, carpintería y cerrajería reguladas. El interior es otra cosa: con pladur se puede crear un baño, un vestidor o una habitación nueva dentro de una casa antigua sin cambiar su aspecto exterior.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas payesas del campo</h2><p>En las casas dispersas entre almendros y algarrobos, el pladur permite pasar instalaciones nuevas sin hacer rozas en muros de piedra de medio metro. La placa va sobre una estructura propia, separada de la pared, y el muro antiguo queda intacto.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Muros que respiran</h2><p>Si el muro tiene humedad, el trasdosado se monta con una cámara ventilada y nunca pegado a la piedra. Así la humedad sigue saliendo y no aparece moho detrás de la placa.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Villas del noreste</h2><p>En las villas de vacaciones de la zona, techos con luz indirecta, armarios integrados y separaciones de zonas de invitados.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pladur en Sant Carles</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿El plan especial de Sant Carles afecta a las reformas interiores?</summary><div class=\"pregunta__resp\"><p>El plan regula sobre todo el exterior. Un tabique de pladur por dentro no cambia la fachada, aunque cualquier obra mayor necesita licencia.</p></div></details><details class=\"pregunta\"><summary>¿Se puede hacer un baño nuevo en una casa payesa con pladur?</summary><div class=\"pregunta__resp\"><p>Sí, con placa hidrófuga y estructura independiente, sin cargar ni perforar los muros antiguos más de lo necesario.</p></div></details><details class=\"pregunta\"><summary>¿Por qué no pegar el pladur directamente al muro de piedra?</summary><div class=\"pregunta__resp\"><p>Porque atraparía la humedad del muro y aparecería moho detrás. Se monta separado y con ventilación.</p></div></details></div></div></section>"
+}

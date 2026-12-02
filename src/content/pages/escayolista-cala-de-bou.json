@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayolista en Cala de Bou",
+  "url": "/escayolista-cala-de-bou/",
+  "slug": "escayolista-cala-de-bou",
+  "h1": "Escayolista en Cala de Bou, Ibiza",
+  "entradilla": "Trabajos de <strong>escayola en Cala de Bou y Port des Torrent</strong>: arreglo de techos en apartamentos que pasan el invierno cerrados y molduras y foseados en chalets de la bahía.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en Cala de Bou, Ibiza",
+  "metaDescripcion": "Escayolista en Cala de Bou (Ibiza): techos de escayola dañados por la humedad en apartamentos cerrados en invierno, molduras y foseados en chalets.",
+  "focusKeyword": "escayolista cala de bou",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Qué son las líneas que aparecen en el techo de mi apartamento cada primavera?",
+      "respuesta": "Son las uniones entre placas, que se abren con meses de humedad y frío sin calefacción. Se rehacen con escayola y malla, y ventilar de vez en cuando en invierno ayuda."
+    },
+    {
+      "pregunta": "¿Compensa cambiar el techo de escayola del baño?",
+      "respuesta": "Si se mancha y se ablanda cada año, sí: una placa hidrófuga aguanta mucho mejor la humedad."
+    },
+    {
+      "pregunta": "¿Hacéis molduras en chalets de la urbanización?",
+      "respuesta": "Sí, de catálogo o con un perfil propio, pintadas a juego con el techo."
+    }
+  ],
+  "estado": "BORRADOR tanda-23-escayola-localidades",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Techos que sufren en invierno</h2><p>Un apartamento de la bahía que solo se abre en verano pasa meses sin aire. El techo de escayola lo acusa: líneas en las uniones, sombras grises y pintura levantada. En primavera se rehacen esas uniones, se cambian las placas blandas y se pinta con antimoho.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Chalets con detalle</h2><p>En los chalets de la urbanización, la escayola se usa para cornisas en salones, foseados que esconden la luz y arcos de paso entre estancias. Son detalles que se ven en las fotos de un anuncio de alquiler.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Escayola y baños</h2><p>En los baños de apartamentos turísticos, si el techo es de escayola y hay poca ventilación, lo más práctico a largo plazo es cambiarlo por placa hidrófuga. Si se mantiene, se sella y se pinta con antimoho.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola en Cala de Bou</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Qué son las líneas que aparecen en el techo de mi apartamento cada primavera?</summary><div class=\"pregunta__resp\"><p>Son las uniones entre placas, que se abren con meses de humedad y frío sin calefacción. Se rehacen con escayola y malla, y ventilar de vez en cuando en invierno ayuda.</p></div></details><details class=\"pregunta\"><summary>¿Compensa cambiar el techo de escayola del baño?</summary><div class=\"pregunta__resp\"><p>Si se mancha y se ablanda cada año, sí: una placa hidrófuga aguanta mucho mejor la humedad.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis molduras en chalets de la urbanización?</summary><div class=\"pregunta__resp\"><p>Sí, de catálogo o con un perfil propio, pintadas a juego con el techo.</p></div></details></div></div></section>"
+}

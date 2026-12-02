@@ -124,6 +124,10 @@ MUNICIPIOS = [
 ]
 
 FAMILIAS_MUNICIPIO = ['pintores', 'fachadas', 'escayola', 'pladur']
+# Localidades grandes con página propia de pladur y escayola (decisión del
+# propietario del 2-12-2026: solo las de más población, no todas).
+LOCALIDADES_CON_PLADUR_ESCAYOLA = ['cala-de-bou', 'jesus', 'sant-jordi', 'puig-den-valls', 'sant-carles', 'playa-den-bossa']
+FAMILIAS_LOCALIDAD_GRANDE = ['pintores', 'escayola', 'pladur']
 PREFIJO = {'fachadas': 'fachadas-', 'escayola': 'escayolista-', 'pladur': 'pladur-'}
 TEXTO_FAMILIA = {
     'fachadas': ('Fachadas en {n}', 'Pintores de fachadas en {n}', 'pintor fachadas {k}'),
@@ -194,7 +198,7 @@ def main():
             paginas.append((u, u.strip('/'), t, h1, clave, False))
 
     # Zonas
-    zonas, grupos = {}, []
+    zonas, grupos, locales_familia = {}, [], []
     nav_zonas, nav_familia = [], {f: [] for f in PREFIJO}
     for clave, nombre, oficial, locs in MUNICIPIOS:
         zonas[clave] = {'nombre': nombre, 'oficial': oficial, 'tipo': 'municipio',
@@ -202,12 +206,15 @@ def main():
         grupo = [clave]
         hijos_loc = []
         for lclave, lnombre, loficial in locs:
-            zonas[lclave] = {'nombre': lnombre, 'oficial': loficial, 'tipo': 'localidad',
-                             'municipio': clave, 'familias': ['pintores']}
+            grande = lclave in LOCALIDADES_CON_PLADUR_ESCAYOLA
+            zonas[lclave] = {'nombre': lnombre, 'oficial': loficial, 'tipo': 'localidad', 'municipio': clave,
+                             'familias': FAMILIAS_LOCALIDAD_GRANDE if grande else ['pintores']}
             grupo.append(lclave)
             hijos_loc.append({'texto': lnombre, 'url': f'/{lclave}/'})
             paginas.append((f'/{lclave}/', lclave, f'Pintor {lnombre}', f'Pintor en {lnombre}, Ibiza',
                             f'pintor {lnombre.lower()}', False))
+            if grande:
+                locales_familia.append((lclave, lnombre))
         grupos.append({'nombre': nombre, 'oficial': oficial, 'zonas': grupo})
         nav_zonas.append({'texto': nombre, 'url': f'/{clave}/', 'hijos': hijos_loc})
         h1_mun = f'Pintor en {nombre}' + (f' ({oficial})' if oficial != nombre else '')
@@ -219,10 +226,20 @@ def main():
             paginas.append((u, f'{pref}{clave}', menu_txt.format(n=nombre), h1_tpl.format(n=nombre),
                             kw_tpl.format(k=nombre.lower()), False))
 
+    # Pladur y escayola de las localidades grandes, detrás de las de los municipios.
+    for lclave, lnombre in locales_familia:
+        for fam in ('escayola', 'pladur'):
+            pref = PREFIJO[fam]
+            menu_txt, h1_tpl, kw_tpl = TEXTO_FAMILIA[fam]
+            u = f'/{pref}{lclave}/'
+            nav_familia[fam].append({'texto': menu_txt.format(n=lnombre), 'url': u})
+            paginas.append((u, f'{pref}{lclave}', menu_txt.format(n=lnombre), h1_tpl.format(n=lnombre) + ', Ibiza',
+                            kw_tpl.format(k=lnombre.lower()), False))
+
     escribir(DATOS / 'zonas.json', {
         '_comentario': ('Generado por scripts/estructura.py: no editar a mano. Cada municipio es un grupo '
                         '(el municipio primero y luego sus localidades). Los municipios tienen las 4 familias '
-                        '(pintores, fachadas, escayola, pladur); las localidades solo la de pintores. '
+                        '(pintores, fachadas, escayola, pladur); las localidades, la de pintores y, las grandes, también escayola y pladur. '
                         'Fuentes de población en analisis/fuentes-zonas.md.'),
         'grupos': grupos,
         'zonas': zonas,

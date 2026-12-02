@@ -1,0 +1,32 @@
+{
+  "titulo": "Pladur en Playa d'en Bossa",
+  "url": "/pladur-playa-den-bossa/",
+  "slug": "pladur-playa-den-bossa",
+  "h1": "Pladur en Playa d'en Bossa, Ibiza",
+  "entradilla": "Montamos <strong>pladur en Playa d'en Bossa</strong>: reformas de habitaciones de hotel, techos registrables en locales y beach clubs, y aislamiento acústico en zonas de ocio.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pladur en Playa d'en Bossa, Ibiza: hoteles y locales",
+  "metaDescripcion": "Pladur en Playa d'en Bossa (Ibiza): reformas de hoteles por plantas, techos registrables en locales, aislamiento acústico y apartamentos.",
+  "focusKeyword": "pladur playa d'en bossa",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cuánto se tarda en renovar una planta de hotel con pladur?",
+      "respuesta": "Depende del número de habitaciones y de lo que lleve cada una. Lo planificamos con la dirección del hotel para que la última planta quede lista antes de abrir."
+    },
+    {
+      "pregunta": "¿Qué techo pongo en un beach club con mucha instalación de sonido y luz?",
+      "respuesta": "Uno con tapas o placas desmontables en los puntos donde haya máquinas, para poder hacer mantenimiento sin romper."
+    },
+    {
+      "pregunta": "¿Basta con pladur para que la música del local no moleste?",
+      "respuesta": "Ayuda mucho si se hace bien, pero el resultado depende también de puertas, ventanas y conductos. Conviene un estudio del local."
+    }
+  ],
+  "estado": "BORRADOR tanda-22-pladur-localidades",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Hoteles que se renuevan</h2><p>Gran parte de la playa la ocupan hoteles, y algunos tienen ya muchos años. Cuando se renueva una habitación, casi todo lo nuevo es placa: el cabecero iluminado, el techo rebajado sobre la entrada o el armario que sustituye al mueble viejo. Se trabaja en el cierre de invierno, planta a planta.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Locales y beach clubs</h2><p>En restaurantes, tiendas y clubs de la playa hay mucha instalación sobre el techo: sonido, luces, climatización. Un techo con tapas desmontables deja llegar a todo eso sin romper. Los cuartos de servicio y almacenes se cierran en pocos días.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El ruido, el gran tema</h2><p>Junto a la música de la playa, lo que más se pide es que el ruido no pase a las habitaciones ni a los vecinos. Para eso se monta una segunda pared o techo, separado del primero y relleno de lana mineral. [PENDIENTE: confirmar si el aislamiento acústico lo certificáis o solo lo montáis.]</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Apartamentos de alquiler</h2><p>Detrás de la primera línea hay apartamentos de propietarios particulares. Los trabajos típicos son armarios, techos de baño y separaciones para ganar una habitación.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pladur en Playa d'en Bossa</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cuánto se tarda en renovar una planta de hotel con pladur?</summary><div class=\"pregunta__resp\"><p>Depende del número de habitaciones y de lo que lleve cada una. Lo planificamos con la dirección del hotel para que la última planta quede lista antes de abrir.</p></div></details><details class=\"pregunta\"><summary>¿Qué techo pongo en un beach club con mucha instalación de sonido y luz?</summary><div class=\"pregunta__resp\"><p>Uno con tapas o placas desmontables en los puntos donde haya máquinas, para poder hacer mantenimiento sin romper.</p></div></details><details class=\"pregunta\"><summary>¿Basta con pladur para que la música del local no moleste?</summary><div class=\"pregunta__resp\"><p>Ayuda mucho si se hace bien, pero el resultado depende también de puertas, ventanas y conductos. Conviene un estudio del local.</p></div></details></div></div></section>"
+}

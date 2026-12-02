@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayolista en Jesús",
+  "url": "/escayolista-jesus/",
+  "slug": "escayolista-jesus",
+  "h1": "Escayolista en Jesús, Ibiza",
+  "entradilla": "Trabajos de <strong>escayola en Jesús</strong>: reparación de techos en pisos de residentes, molduras en casas tradicionales y foseados de luz en las villas de la costa.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en Jesús, Ibiza",
+  "metaDescripcion": "Escayolista en Jesús (Ibiza): reparación de techos de escayola en pisos de residentes, molduras en casas tradicionales y foseados en villas.",
+  "focusKeyword": "escayolista jesús",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede arreglar una mancha de una fuga antigua en un techo de escayola?",
+      "respuesta": "Sí, si la fuga ya está arreglada: se sella con un antimanchas y se pinta. Si la placa está blanda, se cambia ese tramo."
+    },
+    {
+      "pregunta": "¿Qué material se usa para reparar el techo de una casa antigua?",
+      "respuesta": "Uno compatible con el original, normalmente yeso o cal. Las masillas plásticas no agarran bien en soportes antiguos."
+    },
+    {
+      "pregunta": "¿Hacéis cornisas para ventanales grandes?",
+      "respuesta": "Sí, con el hueco necesario para esconder la barra o el carril de la cortina."
+    }
+  ],
+  "estado": "BORRADOR tanda-23-escayola-localidades",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos con techos que se agrietan</h2><p>En los pisos de Jesús es frecuente encontrar techos de escayola con grietas en las juntas o con la mancha de una fuga antigua del vecino de arriba. Se fijan las placas, se sellan las manchas y se pinta, normalmente dentro de la misma obra de pintura de la vivienda.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas tradicionales</h2><p>Cerca de la iglesia y en el campo de la parroquia hay casas antiguas con techos y enlucidos tradicionales. Para repararlos usamos materiales compatibles con el soporte, como el yeso o la cal, y no masillas plásticas que se despegan.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Villas con vistas</h2><p>En las villas de Cap Martinet y Ses Torres, la escayola se reserva para el detalle: un techo abovedado liso, una cornisa que recoge las cortinas de un ventanal o un foseado que ilumina el salón.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola en Jesús</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede arreglar una mancha de una fuga antigua en un techo de escayola?</summary><div class=\"pregunta__resp\"><p>Sí, si la fuga ya está arreglada: se sella con un antimanchas y se pinta. Si la placa está blanda, se cambia ese tramo.</p></div></details><details class=\"pregunta\"><summary>¿Qué material se usa para reparar el techo de una casa antigua?</summary><div class=\"pregunta__resp\"><p>Uno compatible con el original, normalmente yeso o cal. Las masillas plásticas no agarran bien en soportes antiguos.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis cornisas para ventanales grandes?</summary><div class=\"pregunta__resp\"><p>Sí, con el hueco necesario para esconder la barra o el carril de la cortina.</p></div></details></div></div></section>"
+}

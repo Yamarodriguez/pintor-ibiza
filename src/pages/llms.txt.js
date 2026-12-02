@@ -76,7 +76,7 @@ ${SERVICIOS.map((s) => enlace(s.url, s.texto)).join('\n')}
 ${enlace('/zonas/', 'Todas las zonas')}
 ${zonasTexto}
 
-Cada municipio tiene además página de fachadas, escayola y pladur:
+Cada municipio tiene además página de fachadas, escayola y pladur, y las localidades más grandes, de escayola y pladur:
 - ${d}/fachadas-{municipio}/
 - ${d}/escayolista-{municipio}/
 - ${d}/pladur-{municipio}/

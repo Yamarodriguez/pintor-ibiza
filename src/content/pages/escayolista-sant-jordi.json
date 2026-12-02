@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayolista en Sant Jordi",
+  "url": "/escayolista-sant-jordi/",
+  "slug": "escayolista-sant-jordi",
+  "h1": "Escayolista en Sant Jordi, Ibiza",
+  "entradilla": "Trabajos de <strong>escayola en Sant Jordi de ses Salines y Sa Carroca</strong>: techos de adosados y pisos de residentes, y reparación respetuosa en las casas antiguas del entorno de la iglesia.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en Sant Jordi, Ibiza",
+  "metaDescripcion": "Escayolista en Sant Jordi y Sa Carroca (Ibiza): techos de escayola en adosados y pisos, y reparación de techos en casas antiguas protegidas.",
+  "focusKeyword": "escayolista sant jordi",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede conservar la moldura antigua de mi casa en Sant Jordi?",
+      "respuesta": "Sí. Se limpia, se reconstruye la parte que falte sacando el perfil de la que queda y se pinta."
+    },
+    {
+      "pregunta": "¿Pondríais un rosetón para la lámpara del salón?",
+      "respuesta": "Sí, de catálogo o a medida, bien anclado al techo antes de colgar la lámpara."
+    },
+    {
+      "pregunta": "¿La humedad de la zona estropea la escayola?",
+      "respuesta": "En estancias poco ventiladas, sí. Por eso en baños y cocinas aconsejamos placa hidrófuga."
+    }
+  ],
+  "estado": "BORRADOR tanda-23-escayola-localidades",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Adosados y pisos de residentes</h2><p>En las casas de Sa Carroca y Sant Jordi, los trabajos de escayola son de vivienda habitual: reparar grietas del techo, cambiar placas dañadas, colocar una moldura perimetral o un rosetón para la lámpara del salón.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas antiguas cerca de la iglesia</h2><p>El entorno de la iglesia fortificada protege varios edificios anteriores a 1956. Si una de esas casas tiene techos o molduras antiguas, se reparan con materiales compatibles y respetando las piezas originales, en lugar de sustituirlas por otras nuevas.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Aire húmedo de las salinas</h2><p>La humedad de la zona afecta a la escayola, que no soporta bien el agua. En baños y cocinas recomendamos placa hidrófuga; en el resto de la casa, buena ventilación y pintura adecuada.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola en Sant Jordi</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede conservar la moldura antigua de mi casa en Sant Jordi?</summary><div class=\"pregunta__resp\"><p>Sí. Se limpia, se reconstruye la parte que falte sacando el perfil de la que queda y se pinta.</p></div></details><details class=\"pregunta\"><summary>¿Pondríais un rosetón para la lámpara del salón?</summary><div class=\"pregunta__resp\"><p>Sí, de catálogo o a medida, bien anclado al techo antes de colgar la lámpara.</p></div></details><details class=\"pregunta\"><summary>¿La humedad de la zona estropea la escayola?</summary><div class=\"pregunta__resp\"><p>En estancias poco ventiladas, sí. Por eso en baños y cocinas aconsejamos placa hidrófuga.</p></div></details></div></div></section>"
+}

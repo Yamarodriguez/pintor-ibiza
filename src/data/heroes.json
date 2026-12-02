@@ -180,6 +180,15 @@
     "alt": "Pintor en Es Viver, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
     "origen": "F254"
   },
+  "/escayolista-cala-de-bou/": {
+    "imagen": "/img/escayolista-cala-de-bou.webp",
+    "ancho": 972,
+    "alto": 555,
+    "estrecha": "/img/escayolista-cala-de-bou-486.webp",
+    "anchoEstrecha": 486,
+    "alt": "Escayolista en Cala de Bou, Ibiza: mano con guante y llana dentada sobre una pared de yeso",
+    "origen": "F126"
+  },
   "/escayolista-ibiza-ciudad/": {
     "imagen": "/img/escayolista-eivissa.webp",
     "ancho": 972,
@@ -187,6 +196,33 @@
     "estrecha": "/img/escayolista-eivissa-486.webp",
     "anchoEstrecha": 486,
     "alt": "Escayolista en Ibiza ciudad: mano con guante y llana dentada sobre una pared de yeso",
+    "origen": "F126"
+  },
+  "/escayolista-jesus/": {
+    "imagen": "/img/escayolista-jesus.webp",
+    "ancho": 972,
+    "alto": 555,
+    "estrecha": "/img/escayolista-jesus-486.webp",
+    "anchoEstrecha": 486,
+    "alt": "Escayolista en Jesús, Ibiza: mano con guante y llana dentada sobre una pared de yeso",
+    "origen": "F126"
+  },
+  "/escayolista-playa-den-bossa/": {
+    "imagen": "/img/escayolista-platja-d-en-bossa.webp",
+    "ancho": 972,
+    "alto": 555,
+    "estrecha": "/img/escayolista-platja-d-en-bossa-486.webp",
+    "anchoEstrecha": 486,
+    "alt": "Escayolista en Playa d'en Bossa, Ibiza: mano con guante y llana dentada sobre una pared de yeso",
+    "origen": "F126"
+  },
+  "/escayolista-puig-den-valls/": {
+    "imagen": "/img/escayolista-puig-d-en-valls.webp",
+    "ancho": 1080,
+    "alto": 617,
+    "estrecha": "/img/escayolista-puig-d-en-valls-540.webp",
+    "anchoEstrecha": 540,
+    "alt": "Escayolista en Puig d'en Valls, Ibiza: mano con guante y llana dentada sobre una pared de yeso",
     "origen": "F126"
   },
   "/escayolista-san-antonio/": {
@@ -198,6 +234,15 @@
     "alt": "Escayolista en San Antonio: mano con guante y llana dentada sobre una pared de yeso",
     "origen": "F126"
   },
+  "/escayolista-sant-carles/": {
+    "imagen": "/img/escayolista-sant-carles-de-peralta.webp",
+    "ancho": 972,
+    "alto": 555,
+    "estrecha": "/img/escayolista-sant-carles-de-peralta-486.webp",
+    "anchoEstrecha": 486,
+    "alt": "Escayolista en Sant Carles, Ibiza: mano con guante y llana dentada sobre una pared de yeso",
+    "origen": "F126"
+  },
   "/escayolista-sant-joan-de-labritja/": {
     "imagen": "/img/escayolista-sant-joan-de-labritja.webp",
     "ancho": 972,
@@ -205,6 +250,15 @@
     "estrecha": "/img/escayolista-sant-joan-de-labritja-486.webp",
     "anchoEstrecha": 486,
     "alt": "Escayolista en Sant Joan de Labritja: mano con guante y llana dentada sobre una pared de yeso",
+    "origen": "F126"
+  },
+  "/escayolista-sant-jordi/": {
+    "imagen": "/img/escayolista-sant-jordi-de-ses-salines.webp",
+    "ancho": 972,
+    "alto": 555,
+    "estrecha": "/img/escayolista-sant-jordi-de-ses-salines-486.webp",
+    "anchoEstrecha": 486,
+    "alt": "Escayolista en Sant Jordi, Ibiza: mano con guante y llana dentada sobre una pared de yeso",
     "origen": "F126"
   },
   "/escayolista-sant-josep/": {
@@ -218,19 +272,19 @@
   },
   "/escayolista-santa-eulalia/": {
     "imagen": "/img/escayolista-santa-eularia-des-riu.webp",
-    "ancho": 1080,
-    "alto": 617,
-    "estrecha": "/img/escayolista-santa-eularia-des-riu-540.webp",
-    "anchoEstrecha": 540,
+    "ancho": 994,
+    "alto": 568,
+    "estrecha": "/img/escayolista-santa-eularia-des-riu-497.webp",
+    "anchoEstrecha": 497,
     "alt": "Escayolista en Santa Eulalia: mano con guante y llana dentada sobre una pared de yeso",
     "origen": "F126"
   },
   "/escayolista/": {
     "imagen": "/img/escayolista-en-ibiza.webp",
-    "ancho": 1606,
-    "alto": 918,
-    "estrecha": "/img/escayolista-en-ibiza-803.webp",
-    "anchoEstrecha": 803,
+    "ancho": 1512,
+    "alto": 864,
+    "estrecha": "/img/escayolista-en-ibiza-756.webp",
+    "anchoEstrecha": 756,
     "alt": "Escayolista en Ibiza: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
@@ -254,10 +308,10 @@
   },
   "/fachadas-sant-joan-de-labritja/": {
     "imagen": "/img/fachadas-sant-joan-de-labritja.webp",
-    "ancho": 1418,
-    "alto": 810,
-    "estrecha": "/img/fachadas-sant-joan-de-labritja-709.webp",
-    "anchoEstrecha": 709,
+    "ancho": 1228,
+    "alto": 702,
+    "estrecha": "/img/fachadas-sant-joan-de-labritja-614.webp",
+    "anchoEstrecha": 614,
     "alt": "Pintores de fachadas en Sant Joan de Labritja: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
@@ -272,19 +326,19 @@
   },
   "/fachadas-santa-eulalia/": {
     "imagen": "/img/fachadas-santa-eularia-des-riu.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/fachadas-santa-eularia-des-riu-471.webp",
-    "anchoEstrecha": 471,
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/fachadas-santa-eularia-des-riu-512.webp",
+    "anchoEstrecha": 512,
     "alt": "Pintores de fachadas en Santa Eulalia: rodillo de mango azul pintando de blanco una pared lisa",
     "origen": "F254"
   },
   "/figueretes/": {
     "imagen": "/img/pintores-ses-figueretes.webp",
-    "ancho": 1512,
-    "alto": 864,
-    "estrecha": "/img/pintores-ses-figueretes-756.webp",
-    "anchoEstrecha": 756,
+    "ancho": 1606,
+    "alto": 918,
+    "estrecha": "/img/pintores-ses-figueretes-803.webp",
+    "anchoEstrecha": 803,
     "alt": "Pintor en Figueretes, Ibiza: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
@@ -317,19 +371,19 @@
   },
   "/la-marina-sa-penya/": {
     "imagen": "/img/pintores-sa-marina-i-sa-penya.webp",
-    "ancho": 1663,
-    "alto": 950,
-    "estrecha": "/img/pintores-sa-marina-i-sa-penya-831.webp",
-    "anchoEstrecha": 831,
+    "ancho": 1323,
+    "alto": 756,
+    "estrecha": "/img/pintores-sa-marina-i-sa-penya-661.webp",
+    "anchoEstrecha": 661,
     "alt": "Pintor en La Marina y Sa Penya, Ibiza: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
   "/lacados/": {
     "imagen": "/img/lacados-en-ibiza.webp",
-    "ancho": 1024,
-    "alto": 585,
-    "estrecha": "/img/lacados-en-ibiza-512.webp",
-    "anchoEstrecha": 512,
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/lacados-en-ibiza-471.webp",
+    "anchoEstrecha": 471,
     "alt": "Lacado de puertas y muebles en Ibiza: brocha aplicando barniz oscuro sobre tablas de madera",
     "origen": "F130"
   },
@@ -380,10 +434,10 @@
   },
   "/pintar-porton/": {
     "imagen": "/img/pintar-porton-en-ibiza.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/pintar-porton-en-ibiza-471.webp",
-    "anchoEstrecha": 471,
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/pintar-porton-en-ibiza-512.webp",
+    "anchoEstrecha": 512,
     "alt": "Pintar portones en Ibiza: brocha aplicando barniz oscuro sobre tablas de madera",
     "origen": "F130"
   },
@@ -425,19 +479,19 @@
   },
   "/pintor-de-brocha-gorda/": {
     "imagen": "/img/pintor-de-brocha-gorda-en-ibiza.webp",
-    "ancho": 1663,
-    "alto": 950,
-    "estrecha": "/img/pintor-de-brocha-gorda-en-ibiza-831.webp",
-    "anchoEstrecha": 831,
+    "ancho": 1323,
+    "alto": 756,
+    "estrecha": "/img/pintor-de-brocha-gorda-en-ibiza-661.webp",
+    "anchoEstrecha": 661,
     "alt": "Pintor de brocha gorda en Ibiza: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
   "/pintor-de-paredes-y-techos/": {
     "imagen": "/img/pintor-de-paredes-y-techos-en-ibiza.webp",
-    "ancho": 1024,
-    "alto": 585,
-    "estrecha": "/img/pintor-de-paredes-y-techos-en-ibiza-512.webp",
-    "anchoEstrecha": 512,
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/pintor-de-paredes-y-techos-en-ibiza-471.webp",
+    "anchoEstrecha": 471,
     "alt": "Pintor de paredes y techos en Ibiza: rodillo de mango azul pintando de blanco una pared",
     "origen": "F132"
   },
@@ -461,10 +515,10 @@
   },
   "/pintor-mural/": {
     "imagen": "/img/pintor-mural-en-ibiza.webp",
-    "ancho": 1418,
-    "alto": 810,
-    "estrecha": "/img/pintor-mural-en-ibiza-709.webp",
-    "anchoEstrecha": 709,
+    "ancho": 1323,
+    "alto": 756,
+    "estrecha": "/img/pintor-mural-en-ibiza-661.webp",
+    "anchoEstrecha": 661,
     "alt": "Pintor de murales en Ibiza: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
@@ -488,19 +542,19 @@
   },
   "/pintor-villas-alquiler-turistico/": {
     "imagen": "/img/pintor-villas-alquiler-turistico-en-ibiza.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/pintor-villas-alquiler-turistico-en-ibiza-471.webp",
-    "anchoEstrecha": 471,
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/pintor-villas-alquiler-turistico-en-ibiza-512.webp",
+    "anchoEstrecha": 512,
     "alt": "Pintor de villas y casas de alquiler turístico en Ibiza: salón en obra con tabique de pladur con hornacinas",
     "origen": "F006"
   },
   "/pintores-de-fachadas/": {
     "imagen": "/img/pintores-de-fachadas-en-ibiza.webp",
-    "ancho": 1512,
-    "alto": 864,
-    "estrecha": "/img/pintores-de-fachadas-en-ibiza-756.webp",
-    "anchoEstrecha": 756,
+    "ancho": 1606,
+    "alto": 918,
+    "estrecha": "/img/pintores-de-fachadas-en-ibiza-803.webp",
+    "anchoEstrecha": 803,
     "alt": "Pintores de fachadas en Ibiza: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
@@ -524,10 +578,10 @@
   },
   "/pintores-para-comunidades/": {
     "imagen": "/img/pintores-para-comunidades-en-ibiza.webp",
-    "ancho": 1228,
-    "alto": 702,
-    "estrecha": "/img/pintores-para-comunidades-en-ibiza-614.webp",
-    "anchoEstrecha": 614,
+    "ancho": 1418,
+    "alto": 810,
+    "estrecha": "/img/pintores-para-comunidades-en-ibiza-709.webp",
+    "anchoEstrecha": 709,
     "alt": "Pintores para comunidades de propietarios en Ibiza: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
@@ -542,19 +596,19 @@
   },
   "/pintores-particulares/": {
     "imagen": "/img/pintores-particulares-en-ibiza.webp",
-    "ancho": 1024,
-    "alto": 585,
-    "estrecha": "/img/pintores-particulares-en-ibiza-512.webp",
-    "anchoEstrecha": 512,
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/pintores-particulares-en-ibiza-471.webp",
+    "anchoEstrecha": 471,
     "alt": "Pintores para particulares en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
     "origen": "F254"
   },
   "/pintura-barcos-carpinteria-exterior/": {
     "imagen": "/img/pintura-barcos-carpinteria-exterior-en-ibiza.webp",
-    "ancho": 1606,
-    "alto": 918,
-    "estrecha": "/img/pintura-barcos-carpinteria-exterior-en-ibiza-803.webp",
-    "anchoEstrecha": 803,
+    "ancho": 1512,
+    "alto": 864,
+    "estrecha": "/img/pintura-barcos-carpinteria-exterior-en-ibiza-756.webp",
+    "anchoEstrecha": 756,
     "alt": "Pintura de carpintería exterior expuesta al salitre en Ibiza: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
@@ -585,31 +639,85 @@
     "alt": "Pintura ecológica y antibacteriana en Ibiza: rodillo de mango azul pintando de blanco una pared",
     "origen": "F132"
   },
-  "/pladur-ibiza-ciudad/": {
-    "imagen": "/img/pladur-eivissa.webp",
+  "/pladur-cala-de-bou/": {
+    "imagen": "/img/pladur-cala-de-bou.webp",
     "ancho": 922,
     "alto": 527,
-    "estrecha": "/img/pladur-eivissa-461.webp",
+    "estrecha": "/img/pladur-cala-de-bou-461.webp",
     "anchoEstrecha": 461,
+    "alt": "Pladur en Cala de Bou, Ibiza: salón en obra con tabique de pladur con hornacinas",
+    "origen": "F006"
+  },
+  "/pladur-ibiza-ciudad/": {
+    "imagen": "/img/pladur-eivissa.webp",
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/pladur-eivissa-512.webp",
+    "anchoEstrecha": 512,
     "alt": "Pladur en Ibiza ciudad: salón en obra con tabique de pladur con hornacinas",
+    "origen": "F006"
+  },
+  "/pladur-jesus/": {
+    "imagen": "/img/pladur-jesus.webp",
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pladur-jesus-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pladur en Jesús, Ibiza: salón en obra con tabique de pladur con hornacinas",
+    "origen": "F006"
+  },
+  "/pladur-playa-den-bossa/": {
+    "imagen": "/img/pladur-platja-d-en-bossa.webp",
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pladur-platja-d-en-bossa-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pladur en Playa d'en Bossa, Ibiza: salón en obra con tabique de pladur con hornacinas",
+    "origen": "F006"
+  },
+  "/pladur-puig-den-valls/": {
+    "imagen": "/img/pladur-puig-d-en-valls.webp",
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pladur-puig-d-en-valls-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pladur en Puig d'en Valls, Ibiza: salón en obra con tabique de pladur con hornacinas",
     "origen": "F006"
   },
   "/pladur-san-antonio/": {
     "imagen": "/img/pladur-sant-antoni-de-portmany.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/pladur-sant-antoni-de-portmany-471.webp",
-    "anchoEstrecha": 471,
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pladur-sant-antoni-de-portmany-461.webp",
+    "anchoEstrecha": 461,
     "alt": "Pladur en San Antonio: salón en obra con tabique de pladur con hornacinas",
+    "origen": "F006"
+  },
+  "/pladur-sant-carles/": {
+    "imagen": "/img/pladur-sant-carles-de-peralta.webp",
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pladur-sant-carles-de-peralta-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pladur en Sant Carles, Ibiza: salón en obra con tabique de pladur con hornacinas",
     "origen": "F006"
   },
   "/pladur-sant-joan-de-labritja/": {
     "imagen": "/img/pladur-sant-joan-de-labritja.webp",
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/pladur-sant-joan-de-labritja-471.webp",
+    "anchoEstrecha": 471,
+    "alt": "Pladur en Sant Joan de Labritja: salón en obra con tabique de pladur con hornacinas",
+    "origen": "F006"
+  },
+  "/pladur-sant-jordi/": {
+    "imagen": "/img/pladur-sant-jordi-de-ses-salines.webp",
     "ancho": 922,
     "alto": 527,
-    "estrecha": "/img/pladur-sant-joan-de-labritja-461.webp",
+    "estrecha": "/img/pladur-sant-jordi-de-ses-salines-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pladur en Sant Joan de Labritja: salón en obra con tabique de pladur con hornacinas",
+    "alt": "Pladur en Sant Jordi, Ibiza: salón en obra con tabique de pladur con hornacinas",
     "origen": "F006"
   },
   "/pladur-sant-josep/": {

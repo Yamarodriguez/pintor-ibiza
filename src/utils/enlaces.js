@@ -40,6 +40,13 @@ export const FAMILIAS = {
 
 const MUNICIPIOS = zonas.grupos.map((g) => g.zonas[0]);
 
+/* Zonas que tienen página de una familia: primero los municipios, luego las
+   localidades que la tengan (pladur y escayola solo en las grandes). */
+const conFamilia = (familia) => [
+  ...MUNICIPIOS.filter((b) => ZONAS[b].familias.includes(familia)),
+  ...Object.keys(ZONAS).filter((b) => ZONAS[b].tipo === 'localidad' && ZONAS[b].familias.includes(familia)),
+];
+
 /* Índice inverso: de cada URL local a su zona y familia. */
 const POR_URL = new Map();
 for (const [base, z] of Object.entries(ZONAS)) {
@@ -74,7 +81,7 @@ export function gruposDeFamilia(familia) {
   return [{
     nombre: 'la isla de Ibiza',
     ancla: 'municipios',
-    enlaces: MUNICIPIOS.map((base) => ({ url: f.url(base), texto: ZONAS[base].nombre })),
+    enlaces: conFamilia(familia).map((base) => ({ url: f.url(base), texto: ZONAS[base].nombre })),
   }];
 }
 
@@ -97,14 +104,18 @@ export function enlacesDeZona(url) {
   const grupo = zonas.grupos.find((g) => g.zonas[0] === z.municipio).zonas;
 
   if (z.tipo === 'localidad') {
-    /* Localidad: los servicios de su municipio y las zonas vecinas. */
+    /* Localidad: sus otros servicios (si es de las grandes), los de su
+       municipio y las zonas vecinas que tengan la misma familia. */
+    const propios = z.familias.filter((k) => k !== familia)
+      .map((k) => ({ url: FAMILIAS[k].url(base), texto: FAMILIAS[k].texto(z.nombre) }));
+    const delMunicipio = municipio.familias
+      .map((k) => ({ url: FAMILIAS[k].url(z.municipio), texto: FAMILIAS[k].texto(municipio.nombre) }));
+    const vecinas = familia === 'pintores' ? grupo : conFamilia(familia);
     return {
-      tituloServicios: `Más servicios en ${municipio.nombre}`,
-      servicios: municipio.familias.map((k) => ({
-        url: FAMILIAS[k].url(z.municipio), texto: FAMILIAS[k].texto(municipio.nombre),
-      })),
-      tituloCercanas: `Pintores cerca de ${z.nombre}`,
-      cercanas: siguientes(grupo, base, CERCANAS).map((o) => ({ url: f.url(o), texto: f.texto(ZONAS[o].nombre) })),
+      tituloServicios: propios.length ? `Más servicios en ${z.nombre} y ${municipio.nombre}` : `Más servicios en ${municipio.nombre}`,
+      servicios: [...propios, ...delMunicipio],
+      tituloCercanas: familia === 'pintores' ? `Pintores cerca de ${z.nombre}` : `${f.plural} en otras zonas de Ibiza`,
+      cercanas: siguientes(vecinas, base, CERCANAS).map((o) => ({ url: f.url(o), texto: f.texto(ZONAS[o].nombre) })),
       indice: f.padre,
     };
   }
@@ -116,13 +127,13 @@ export function enlacesDeZona(url) {
     .map((k) => ({ url: FAMILIAS[k].url(base), texto: FAMILIAS[k].texto(z.nombre) }));
   const cercanas = familia === 'pintores' && grupo.length > 1
     ? grupo.slice(1).map((o) => ({ url: f.url(o), texto: f.texto(ZONAS[o].nombre) }))
-    : siguientes(MUNICIPIOS, base, CERCANAS).map((o) => ({ url: f.url(o), texto: f.texto(ZONAS[o].nombre) }));
+    : siguientes(conFamilia(familia), base, CERCANAS).map((o) => ({ url: f.url(o), texto: f.texto(ZONAS[o].nombre) }));
   return {
     tituloServicios: `Más servicios en ${z.nombre}`,
     servicios,
     tituloCercanas: familia === 'pintores' && grupo.length > 1
       ? `Pintores en las localidades de ${z.nombre}`
-      : `${f.plural} en otros municipios de Ibiza`,
+      : `${f.plural} en otras zonas de Ibiza`,
     cercanas,
     indice: f.padre,
   };

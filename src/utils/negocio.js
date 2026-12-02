@@ -22,10 +22,10 @@ export const ZONAS = zonas.zonas;
 
 /* Servicio que ofrece cada familia de página local y su prefijo de URL. */
 const FAMILIAS = [
-  { prefijo: '', servicio: 'Pintura de viviendas, villas, locales y comunidades' },
-  { prefijo: 'fachadas-', servicio: 'Pintura y rehabilitación de fachadas' },
-  { prefijo: 'escayolista-', servicio: 'Escayola, molduras y falsos techos' },
-  { prefijo: 'pladur-', servicio: 'Tabiques y techos de pladur' },
+  { prefijo: '', familia: 'pintores', servicio: 'Pintura de viviendas, villas, locales y comunidades' },
+  { prefijo: 'fachadas-', familia: 'fachadas', servicio: 'Pintura y rehabilitación de fachadas' },
+  { prefijo: 'escayolista-', familia: 'escayola', servicio: 'Escayola, molduras y falsos techos' },
+  { prefijo: 'pladur-', familia: 'pladur', servicio: 'Tabiques y techos de pladur' },
 ];
 
 /* Lugar de schema.org de una zona: localidad dentro de su municipio,
@@ -44,7 +44,7 @@ export function paginaLocal(url) {
   for (const f of FAMILIAS) {
     if (f.prefijo && !slug.startsWith(f.prefijo)) continue;
     const clave = slug.slice(f.prefijo.length);
-    if (ZONAS[clave] && (f.prefijo === '' || ZONAS[clave].tipo === 'municipio')) {
+    if (ZONAS[clave]?.familias.includes(f.familia)) {
       return { clave, zona: ZONAS[clave], servicio: f.servicio };
     }
   }
