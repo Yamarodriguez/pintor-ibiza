@@ -1,0 +1,250 @@
+---
+import site from '../data/site.json';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Migas from '../components/Migas.astro';
+import EnlacesRelacionados from '../components/EnlacesRelacionados.astro';
+import heroes from '../data/heroes.json';
+import '@fontsource-variable/space-grotesk';
+import '@fontsource-variable/manrope';
+import '../styles/global.css';
+
+const { pagina, baseImagenes = '' } = Astro.props;
+
+/* La imagen principal sale, por este orden: de la que traiga la propia
+   página, o del mapa heroes.json. Si el archivo declarado no existe
+   todavía, se sirve el marcador .svg del mismo nombre. */
+const declarado = heroes[pagina.url];
+import { resolverImagen, existe } from '../utils/imagenes.js';
+import { puesta, paginaLocal, lugar, antepasados, ISLA, SERVICIOS, PRECIOS, fechaModificacion } from '../utils/negocio.js';
+const rutaHero = resolverImagen(pagina.hero ?? declarado?.imagen ?? null);
+
+/* Variante estrecha para móviles: se sirve si existe un archivo
+   hermano terminado en -896 con el mismo nombre. */
+/* Tamaño y variante estrecha: de heroes.json (scripts/fotos.py). */
+const heroAncho = declarado?.ancho ?? 1792;
+const heroAlto = declarado?.alto ?? 1024;
+const heroEstrecho = declarado?.estrecha && existe(declarado.estrecha) ? declarado.estrecha : null;
+const anchoEstrecho = declarado?.anchoEstrecha ?? Math.round(heroAncho / 2);
+const heroAlt = declarado?.alt ?? pagina.h1 ?? pagina.titulo;
+const hero = rutaHero ? baseImagenes + rutaHero : null;
+
+const canonical = site.dominio + pagina.url;
+const imagenSocial = (pagina.imagenPrincipal ?? rutaHero)
+  ? site.dominio + (pagina.imagenPrincipal ?? rutaHero)
+  : null;
+
+/* Yoast guarda plantillas con %%variables%%. Se resuelven aquí para no
+   arrastrar la sintaxis del plugin al HTML final. */
+function resolverTitulo(plantilla, titulo) {
+  if (!plantilla) return titulo;
+  return plantilla
+    .replaceAll('%%title%%', titulo)
+    .replaceAll('%%sitename%%', site.nombre)
+    .replaceAll('%%sep%%', '-')
+    .replaceAll('%%page%%', '')
+    .replaceAll('%%primary_category%%', '')
+    .replace(/\s{2,}/g, ' ')
+    .replace(/^[\s-]+|[\s-]+$/g, '')
+    .trim();
+}
+const titulo = resolverTitulo(pagina.metaTitulo, pagina.titulo);
+
+/* --- JSON-LD (regla 3) --- */
+/* HousePainter es el subtipo de LocalBusiness para empresas de pintura.
+   Se mantiene el @id antiguo para no romper referencias ya indexadas.
+   Teléfono y email solo salen cuando site.json los tenga rellenados. */
+const organizacion = {
+  '@type': 'HousePainter',
+  '@id': site.dominio + '/#organizacion',
+  name: site.nombre,
+  url: site.dominio,
+  ...(puesta(site.email) ? { email: site.email } : {}),
+  logo: { '@type': 'ImageObject', url: site.dominio + site.logo },
+  image: site.dominio + site.logo,
+  ...(puesta(site.contacto?.telefono) ? { telephone: site.contacto.telefono } : {}),
+  address: {
+    '@type': 'PostalAddress',
+    ...(puesta(site.direccion?.calle) ? { streetAddress: site.direccion.calle } : {}),
+    ...(puesta(site.direccion?.cp) ? { postalCode: site.direccion.cp } : {}),
+    ...(puesta(site.direccion?.localidad) ? { addressLocality: site.direccion.localidad } : {}),
+    addressRegion: 'Illes Balears',
+    addressCountry: 'ES',
+  },
+  areaServed: ISLA,
+  /* Solo cuando el propietario haya aprobado la tabla de precios. */
+  ...(PRECIOS?.vivienda?.[0]?.rango ? { priceRange: PRECIOS.vivienda[0].rango } : {}),
+  knowsLanguage: site.idiomas ?? ['es'],
+};
+
+/* En la portada se añade el catálogo de servicios del menú. */
+if (pagina.url === '/') {
+  organizacion.hasOfferCatalog = {
+    '@type': 'OfferCatalog',
+    name: 'Servicios de pintura',
+    itemListElement: SERVICIOS.map((s) => ({
+      '@type': 'Offer',
+      itemOffered: { '@type': 'Service', name: s.texto, url: site.dominio + s.url },
+    })),
+  };
+}
+
+/* Servicio concreto de la página: en las locales, con su zona;
+   en las de servicio, para toda la isla. */
+const local = paginaLocal(pagina.url);
+const esServicio = SERVICIOS.some((s) => s.url === pagina.url);
+const servicio = (local || esServicio) && {
+  '@type': 'Service',
+  '@id': canonical + '#servicio',
+  name: pagina.h1 || pagina.titulo,
+  serviceType: local ? local.servicio : pagina.titulo,
+  url: canonical,
+  provider: { '@id': site.dominio + '/#organizacion' },
+  areaServed: local ? lugar(local.clave) : ISLA,
+};
+
+/* Migas: la cadena de padres sale de site.navegacion, igual que Migas.astro. */
+const recorrido = [{ name: 'Portada', item: site.dominio + '/' }];
+for (const a of antepasados(pagina.url)) recorrido.push({ name: a.texto, item: site.dominio + a.url });
+if (pagina.url !== '/') {
+  recorrido.push({ name: pagina.h1 || pagina.titulo, item: canonical });
+}
+const migas = {
+  '@type': 'BreadcrumbList',
+  itemListElement: recorrido.map((r, i) => ({
+    '@type': 'ListItem', position: i + 1, name: r.name, item: r.item,
+  })),
+};
+
+/* dateModified es la misma fecha que el <lastmod> del sitemap (último
+   commit del JSON). La portada vive en home.json, no en su slug. */
+const modificada = fechaModificacion(pagina.url === '/' ? 'home.json' : `${pagina.slug}.json`);
+const paginaWeb = {
+  '@type': 'WebPage',
+  '@id': canonical + '#pagina',
+  url: canonical,
+  name: titulo,
+  description: pagina.metaDescripcion,
+  inLanguage: 'es',
+  ...(modificada ? { dateModified: modificada } : {}),
+  isPartOf: { '@id': site.dominio + '/#organizacion' },
+};
+
+const bloques = [organizacion, migas, paginaWeb];
+if (servicio) {
+  paginaWeb.mainEntity = { '@id': servicio['@id'] };
+  bloques.push(servicio);
+}
+
+if (pagina.faq && pagina.faq.length > 0) {
+  bloques.push({
+    '@type': 'FAQPage',
+    '@id': canonical + '#faq',
+    mainEntity: pagina.faq.map((f) => ({
+      '@type': 'Question',
+      name: f.pregunta,
+      acceptedAnswer: { '@type': 'Answer', text: f.respuesta },
+    })),
+  });
+}
+
+const jsonLd = { '@context': 'https://schema.org', '@graph': bloques };
+
+/* Google Analytics: vacío mientras no haya ID. Los dos <script> llevan
+   is:inline a propósito — sin él Astro los empaqueta como módulos y
+   gtag deja de existir en el ámbito global. */
+const ga = site.analytics?.google || '';
+const verif = site.verificaciones ?? {};
+---
+<!doctype html>
+<html lang={site.idioma}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>{titulo}</title>
+    <meta name="description" content={pagina.metaDescripcion} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content={pagina.noindex
+      ? "noindex, follow"
+      : "index, follow, max-image-preview:large"} />
+
+    <!-- Favicon: el nombre lleva la keyword del sitio -->
+    <link rel="icon" href="/pintor-ibiza-favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/pintor-ibiza-favicon-96x96.png" sizes="96x96" />
+    <link rel="apple-touch-icon" href="/pintor-ibiza-apple-touch-icon.png" sizes="180x180" />
+    <meta name="theme-color" content="#1f4e79" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content={site.nombre} />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={pagina.metaDescripcion} />
+    <meta property="og:url" content={canonical} />
+    {imagenSocial && <meta property="og:image" content={imagenSocial} />}
+    <meta name="twitter:card" content="summary_large_image" />
+
+    {puesta(verif.google) && (
+      <meta name="google-site-verification" content={verif.google} />
+    )}
+    {puesta(verif.bing) && <meta name="msvalidate.01" content={verif.bing} />}
+
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+    {ga && (
+      <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>
+    )}
+    {ga && (
+      <script is:inline define:vars={{ ga }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', ga);
+      </script>
+    )}
+  </head>
+
+  <body>
+    <a class="saltar" href="#contenido">Ir al contenido</a>
+
+    <Header rutaActual={pagina.url} />
+
+    <Migas url={pagina.url} titulo={pagina.h1 || pagina.titulo} />
+
+    <main id="contenido">
+      {hero && (
+        <div class="hero">
+          <img
+            class="hero__imagen"
+            src={hero}
+            srcset={heroEstrecho
+              ? `${baseImagenes + heroEstrecho} ${anchoEstrecho}w, ${hero} ${heroAncho}w`
+              : undefined}
+            sizes="100vw"
+            alt={heroAlt}
+            width={heroAncho}
+            height={heroAlto}
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      )}
+
+      <div class="contenedor portada">
+        <h1>{pagina.h1 || pagina.titulo}</h1>
+        {pagina.entradilla && (
+          <p class="portada__entradilla" set:html={pagina.entradilla} />
+        )}
+        {pagina.cta && (
+          <p><a class="pildora" href={pagina.cta.url}>{pagina.cta.texto}</a></p>
+        )}
+      </div>
+
+      <slot />
+
+      <EnlacesRelacionados url={pagina.url} />
+    </main>
+
+    <Footer />
+  </body>
+</html>

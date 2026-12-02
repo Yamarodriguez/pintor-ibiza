@@ -1,0 +1,31 @@
+---
+/* Bloque de "otros servicios" para las páginas que no son de servicio ni
+   de zona (portada, precios, empresa...). Las de servicio y zona llevan
+   sus propios enlaces (EnlacesRelacionados). Editar la lista aquí lo
+   cambia en todo el sitio a la vez. */
+const servicios = [
+  { texto: 'Villas y alquiler turístico', url: '/pintor-villas-alquiler-turistico/' },
+  { texto: 'Encalado de casas payesas', url: '/encalado-casas-payesas/' },
+  { texto: 'Hoteles y apartamentos', url: '/pintor-hoteles-apartamentos-turisticos/' },
+  { texto: 'Mantenimiento entre temporadas', url: '/mantenimiento-pintura-temporada/' },
+  { texto: 'Fachadas', url: '/pintores-de-fachadas/' },
+  { texto: 'Comunidades de propietarios', url: '/pintores-para-comunidades/' },
+  { texto: 'Pintar pisos', url: '/pintor-piso/' },
+  { texto: 'Humedades y moho', url: '/tratamiento-humedades-moho/' },
+  { texto: 'Quitar gotelé y alisar', url: '/quitar-gotele-alisar-paredes/' },
+  { texto: 'Locales y oficinas', url: '/pintores-para-empresas/' },
+];
+---
+<section class="seccion seccion--alt">
+  <div class="contenedor">
+    <div class="prosa">
+      <h2>Otros servicios de pintura en Ibiza</h2>
+      <p>Cuéntanos qué necesitas y te preparamos un presupuesto sin compromiso.</p>
+    </div>
+    <ul class="zonas">
+      {servicios.map((s) => (
+        <li><a href={s.url}>{s.texto}</a></li>
+      ))}
+    </ul>
+  </div>
+</section>

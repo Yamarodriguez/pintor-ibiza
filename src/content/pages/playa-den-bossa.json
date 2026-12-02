@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Playa d'en Bossa",
+  "url": "/playa-den-bossa/",
+  "slug": "playa-den-bossa",
+  "h1": "Pintor en Playa d'en Bossa, Ibiza",
+  "entradilla": "Pintamos en <strong>Playa d'en Bossa</strong>: hoteles, beach clubs, edificios de apartamentos y locales de una de las zonas turísticas más intensas de la isla.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Playa d'en Bossa, Ibiza: hoteles y apartamentos",
+  "metaDescripcion": "Pintores en Playa d'en Bossa (Ibiza): hoteles, beach clubs, apartamentos y locales. Renovación en temporada baja y fachadas frente al mar.",
+  "focusKeyword": "pintor playa d'en bossa",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Qué ayuntamiento da el permiso si mi edificio está en Playa d'en Bossa?",
+      "respuesta": "Depende del tramo: una parte es de Eivissa y la mayor parte de Sant Josep. Lo comprobamos antes de empezar."
+    },
+    {
+      "pregunta": "¿Podéis pintar un beach club antes de la apertura?",
+      "respuesta": "Sí, en las semanas previas a la temporada, con un plan por fases para que el resto de oficios pueda trabajar a la vez."
+    },
+    {
+      "pregunta": "¿Pintáis también pisos de residentes en Playa d'en Bossa?",
+      "respuesta": "Claro, no solo hoteles: pisos completos, escaleras y fachadas de comunidades."
+    }
+  ],
+  "estado": "BORRADOR tanda-12",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Una playa de dos municipios</h2><p>Platja d'en Bossa mide unos 2,7 km y se reparte entre Eivissa y Sant Josep (<a href=\"https://www.eivissa.es/es/w/es-es-48\">Ayuntamiento de Eivissa</a>). La mayor parte de su longitud la ocupan hoteles, beach clubs, restaurantes y centros comerciales (<a href=\"https://www.santjosep.net/en/what-to-see/areas/playa-den-bossa/\">Sant Josep</a>), con edificios bajos y otros en altura a unos 3 km de la ciudad y del aeropuerto.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Una zona que se está renovando</h2><p>En el tramo de Eivissa, el Consell ha hablado del envejecimiento de parte de la planta hotelera (<a href=\"https://lavozdeibiza.com/?p=213533\">La Voz de Ibiza</a>). Muchos establecimientos están renovando habitaciones, fachadas y zonas comunes, y la pintura es casi siempre parte de esa renovación.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Hoteles y beach clubs</h2><p>Habitaciones con pintura lavable de alta resistencia, pasillos, recepciones, terrazas y la carpintería exterior que está a pocos metros del agua. Todo con un calendario cerrado para llegar a la apertura. Más en <a href=\"/pintor-hoteles-apartamentos-turisticos/\">hoteles y apartamentos turísticos</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Apartamentos y comunidades</h2><p>Detrás de la primera línea hay bloques de apartamentos de residentes y de alquiler. Pintamos fachadas, balcones y escaleras de comunidad, y pisos completos por dentro.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Playa d'en Bossa</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Qué ayuntamiento da el permiso si mi edificio está en Playa d'en Bossa?</summary><div class=\"pregunta__resp\"><p>Depende del tramo: una parte es de Eivissa y la mayor parte de Sant Josep. Lo comprobamos antes de empezar.</p></div></details><details class=\"pregunta\"><summary>¿Podéis pintar un beach club antes de la apertura?</summary><div class=\"pregunta__resp\"><p>Sí, en las semanas previas a la temporada, con un plan por fases para que el resto de oficios pueda trabajar a la vez.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis también pisos de residentes en Playa d'en Bossa?</summary><div class=\"pregunta__resp\"><p>Claro, no solo hoteles: pisos completos, escaleras y fachadas de comunidades.</p></div></details></div></div></section>"
+}

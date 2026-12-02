@@ -1,0 +1,32 @@
+{
+  "titulo": "Rejas",
+  "url": "/pintar-rejas/",
+  "slug": "pintar-rejas",
+  "h1": "Pintar rejas en Ibiza",
+  "entradilla": "<strong>Pintamos rejas de hierro en Ibiza</strong>: rejas de ventana, cerramientos, celosías metálicas y verjas, quitando el óxido y protegiéndolas del ambiente marino.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintar rejas en Ibiza: hierro sin óxido",
+  "metaDescripcion": "Pintar rejas en Ibiza: limpieza del óxido, imprimación antioxidante y esmalte para exterior. Rejas de ventana, verjas y cerramientos metálicos.",
+  "focusKeyword": "pintar rejas ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede pintar una reja sin quitarla de la pared?",
+      "respuesta": "Sí, es lo habitual. Se protege la pared y la ventana y se pinta en su sitio."
+    },
+    {
+      "pregunta": "¿Hace falta imprimación si la pintura vieja está bien?",
+      "respuesta": "Si no hay óxido y la pintura está bien adherida, basta con lijar y dar esmalte. Donde haya óxido, siempre imprimación."
+    },
+    {
+      "pregunta": "¿Qué es mejor, brocha o pistola para las rejas?",
+      "respuesta": "Brocha para rejas en su sitio, porque la pistola mancha la fachada. La pistola se usa cuando la reja se desmonta."
+    }
+  ],
+  "estado": "BORRADOR tanda-9",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El óxido avanza por debajo de la pintura</h2><p>En una reja, el óxido empieza en un punto pequeño, normalmente en una soldadura o en la base, y avanza por debajo de la pintura hasta que la levanta. Por eso pintar encima sin tratarlo dura muy poco, y más en una isla donde el aire lleva sal.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo pintamos una reja</h2><ul><li>Cepillado o lijado para eliminar el óxido y la pintura suelta.</li><li>Limpieza del polvo y desengrasado.</li><li>Imprimación antioxidante en todo el hierro.</li><li>Dos manos de esmalte para exterior, a brocha para llegar a todos los barrotes.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Rejas en la costa</h2><p>En casas y edificios cerca del mar recomendamos esmaltes específicos para ambiente marino o, en rejas muy expuestas, un sistema con imprimación de zinc. Cuesta algo más, pero alarga mucho el tiempo entre repintados.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Rejas en fachadas de edificios</h2><p>En comunidades, pintar las rejas de todas las ventanas se hace a la vez que la fachada, desde el andamio o la plataforma. Lo planificamos junto con la <a href=\"/pintores-de-fachadas/\">fachada</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar rejas</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede pintar una reja sin quitarla de la pared?</summary><div class=\"pregunta__resp\"><p>Sí, es lo habitual. Se protege la pared y la ventana y se pinta en su sitio.</p></div></details><details class=\"pregunta\"><summary>¿Hace falta imprimación si la pintura vieja está bien?</summary><div class=\"pregunta__resp\"><p>Si no hay óxido y la pintura está bien adherida, basta con lijar y dar esmalte. Donde haya óxido, siempre imprimación.</p></div></details><details class=\"pregunta\"><summary>¿Qué es mejor, brocha o pistola para las rejas?</summary><div class=\"pregunta__resp\"><p>Brocha para rejas en su sitio, porque la pistola mancha la fachada. La pistola se usa cuando la reja se desmonta.</p></div></details></div></div></section>"
+}

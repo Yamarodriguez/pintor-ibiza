@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Figueretes",
+  "url": "/figueretes/",
+  "slug": "figueretes",
+  "h1": "Pintor en Figueretes, Ibiza",
+  "entradilla": "Pintamos en <strong>Figueretes</strong>, el barrio de playa más cercano al centro de Ibiza: bloques de apartamentos frente al mar, comunidades, hoteles y locales del paseo.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Figueretes, Ibiza: apartamentos y comunidades",
+  "metaDescripcion": "Pintores en Figueretes (Ibiza): apartamentos de primera línea, comunidades, hoteles y locales del paseo. Fachadas al salitre y trabajos fuera de temporada.",
+  "focusKeyword": "pintor figueretes",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cuándo conviene pintar la fachada de un edificio en el paseo de Figueretes?",
+      "respuesta": "Entre otoño y primavera, cuando hay menos gente en el paseo y el tiempo es suave. En verano hay más limitaciones y más molestias para todos."
+    },
+    {
+      "pregunta": "¿Pintáis apartamentos turísticos entre reservas?",
+      "respuesta": "Sí, ajustándonos a los días libres del calendario. Para trabajos más grandes, mejor en temporada baja."
+    },
+    {
+      "pregunta": "¿Qué hago con las barandillas oxidadas del balcón?",
+      "respuesta": "Quitar el óxido, aplicar imprimación antioxidante y esmalte para exterior. Mira pintar barandillas."
+    }
+  ],
+  "estado": "BORRADOR tanda-11",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Un barrio de playa dentro de la ciudad</h2><p>Ses Figueretes es la playa más próxima al centro: una bahía de unos 450 metros con un paseo de restaurantes y hoteles que da nombre al barrio (<a href=\"https://www.eivissa.es/w/es-es-47\">Ayuntamiento de Eivissa</a>). Detrás del paseo, calles de bloques de apartamentos donde viven residentes todo el año junto a pisos de uso turístico.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Lo que más pintamos en Figueretes</h2><ul><li><strong>Pisos y apartamentos</strong> que cambian de inquilino o se preparan para alquilar.</li><li><strong>Escaleras y portales de comunidad.</strong></li><li><strong>Fachadas y balcones</strong> que miran al mar, con barandillas oxidadas por la sal.</li><li><strong>Locales del paseo,</strong> que hay que dejar listos antes de que llegue el turismo.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Fachadas en primera línea</h2><p>En la línea del paseo, la fachada recibe sol de frente y aire con sal. El revoco se agrieta, la pintura se descolora y las barandillas se oxidan. Para que el trabajo dure, se reparan bien las fisuras y se usan pinturas de fachada y esmaltes para ambiente marino. Lo contamos en <a href=\"/pintores-de-fachadas/\">fachadas</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Un barrio en transformación</h2><p>En 2026 el pleno de Eivissa pidió declarar Figueretes y otros siete barrios zonas turísticas en reconversión (<a href=\"https://www.eivissa.es/es/w/el-ple-de-l-ajuntament-aprova-sol%C2%B7licitar-la-declaraci%C3%B3-de-vuit-barris-d-eivissa-com-a-zones-tur%C3%ADstiques-en-reconversi%C3%B3\">Ayuntamiento de Eivissa</a>). Es un barrio donde se renuevan edificios y negocios, y donde las comunidades están actualizando fachadas y zonas comunes.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Figueretes</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cuándo conviene pintar la fachada de un edificio en el paseo de Figueretes?</summary><div class=\"pregunta__resp\"><p>Entre otoño y primavera, cuando hay menos gente en el paseo y el tiempo es suave. En verano hay más limitaciones y más molestias para todos.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis apartamentos turísticos entre reservas?</summary><div class=\"pregunta__resp\"><p>Sí, ajustándonos a los días libres del calendario. Para trabajos más grandes, mejor en temporada baja.</p></div></details><details class=\"pregunta\"><summary>¿Qué hago con las barandillas oxidadas del balcón?</summary><div class=\"pregunta__resp\"><p>Quitar el óxido, aplicar imprimación antioxidante y esmalte para exterior. Mira <a href=\"/pintar-barandilla/\">pintar barandillas</a>.</p></div></details></div></div></section>"
+}

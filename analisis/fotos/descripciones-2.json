@@ -1,0 +1,938 @@
+[
+ {
+  "id": "F105",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ROCAFORT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ROCAFORT)."
+ },
+ {
+  "id": "F106",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA RUZAFA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (RUZAFA)."
+ },
+ {
+  "id": "F107",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA SAGUNTO",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (SAGUNTO)."
+ },
+ {
+  "id": "F108",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA SAN ANTONIO BENAGÉBER",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (SAN ANTONIO BENAGÉBER)."
+ },
+ {
+  "id": "F109",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA SANT PAU",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (SANT PAU)."
+ },
+ {
+  "id": "F110",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA SEDAVÍ",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (SEDAVÍ)."
+ },
+ {
+  "id": "F111",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA SILLA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (SILLA)."
+ },
+ {
+  "id": "F112",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA SOLLANA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (SOLLANA)."
+ },
+ {
+  "id": "F113",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA SUECA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (SUECA)."
+ },
+ {
+  "id": "F114",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA TAVERNES BLANQUES",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (TAVERNES BLANQUES)."
+ },
+ {
+  "id": "F115",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA TAVERNES DE VALLDIGNA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (TAVERNES DE VALLDIGNA)."
+ },
+ {
+  "id": "F116",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA TORREFIEL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (TORREFIEL)."
+ },
+ {
+  "id": "F117",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA TORRENT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (TORRENT)."
+ },
+ {
+  "id": "F118",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA TURÍS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (TURÍS)."
+ },
+ {
+  "id": "F119",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA UTIEL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (UTIEL)."
+ },
+ {
+  "id": "F120",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA VILAMARXANT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (VILAMARXANT)."
+ },
+ {
+  "id": "F121",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA VILLALONGA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (VILLALONGA)."
+ },
+ {
+  "id": "F122",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA VILLANUEVA DE CASTELLÓN",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (VILLANUEVA DE CASTELLÓN)."
+ },
+ {
+  "id": "F123",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA VINALESA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (VINALESA)."
+ },
+ {
+  "id": "F124",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA XÀTIVA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (XÀTIVA)."
+ },
+ {
+  "id": "F125",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA XIRIVELLA/CHIRIVELLA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (XIRIVELLA/CHIRIVELLA)."
+ },
+ {
+  "id": "F126",
+  "descripcion": "Mano con guante blanco de algodón sujetando una llana dentada de mango naranja sobre una pared de yeso claro, en primer plano con fondo desenfocado.",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F127",
+  "descripcion": "Brocha de mango rojo aplicando barniz o tinte marrón rojizo sobre tablas de madera clara, con parte de las tablas ya teñida.",
+  "tema": "puerta-carpinteria",
+  "lugar": "otro",
+  "personas": false,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F128",
+  "descripcion": "Collage con salón comedor luminoso, dos operarios mirando un plano, una escalera de tijera junto a una pared, una pareja con una niña entrando en casa y una casa sobre una mano.",
+  "tema": "logo-grafico",
+  "lugar": "otro",
+  "personas": true,
+  "texto_visible": "PINTORES; LO QUE TU HOGAR NECESITA",
+  "aviso": "Collage de varias fotos con texto, composición gráfica poco adecuada como imagen única."
+ },
+ {
+  "id": "F129",
+  "descripcion": "Dormitorio con cama de ropa gris, mesilla blanca y pared pintada con montañas geométricas en tonos grises y blancos, con lámparas colgantes encendidas.",
+  "tema": "mural-artistico",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F130",
+  "descripcion": "Mano pasando una brocha ancha con barniz oscuro sobre tablas de madera marrón rojiza, con césped desenfocado al fondo.",
+  "tema": "exterior-terraza",
+  "lugar": "exterior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F131",
+  "descripcion": "Salón con pared decorada con triángulos grises y blancos en relieve de efecto 3D, un televisor apagado y un mueble bajo blanco con candelabros.",
+  "tema": "papel-pintado",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "DHgate.com",
+  "aviso": "Marca de agua de tienda online (DHgate.com)."
+ },
+ {
+  "id": "F132",
+  "descripcion": "Mano con un rodillo de mango azul pintando de blanco una pared interior, con la pintura fresca ya extendida sobre la superficie.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F133",
+  "descripcion": "Piscina vaciada con escalera metálica: mitad de las paredes ya pintada de azul intenso y la otra mitad desgastada y de color azul pálido.",
+  "tema": "piscina",
+  "lugar": "exterior",
+  "personas": false,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F134",
+  "descripcion": "Estancia diáfana y luminosa con techo y paredes blancas, zona de cocina blanca con muebles de madera clara, mesa con silla blanca y suelo claro.",
+  "tema": "cocina",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F135",
+  "descripcion": "Casa de dos plantas de paredes blancas con tejado de teja, dos puertas de garaje marrones, puerta de entrada de madera y un arbusto en la entrada.",
+  "tema": "casa-chalet",
+  "lugar": "exterior",
+  "personas": false,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F136",
+  "descripcion": "Fachada de edificio color amarillo ocre con balcones de forja, contraventanas de madera oscura y ventanas con dintel decorativo, iluminada por el sol.",
+  "tema": "fachada",
+  "lugar": "exterior",
+  "personas": false,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F137",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR AIELO DE MALFERIT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (AIELO DE MALFERIT)."
+ },
+ {
+  "id": "F138",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALAQUÀS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALAQUÀS)."
+ },
+ {
+  "id": "F139",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALBAIDA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALBAIDA)."
+ },
+ {
+  "id": "F140",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALBAL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALBAL)."
+ },
+ {
+  "id": "F141",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALBALAT DELS SORELLS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALBALAT DELS SORELLS)."
+ },
+ {
+  "id": "F142",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALBERIC",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALBERIC)."
+ },
+ {
+  "id": "F143",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALBORAYA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALBORAYA)."
+ },
+ {
+  "id": "F144",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALCASSER",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALCASSER)."
+ },
+ {
+  "id": "F145",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALCUDIA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALCUDIA)."
+ },
+ {
+  "id": "F146",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALDAIA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALDAIA)."
+ },
+ {
+  "id": "F147",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALFAFAR",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALFAFAR)."
+ },
+ {
+  "id": "F148",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALFARA DEL PATRIARCA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALFARA DEL PATRIARCA)."
+ },
+ {
+  "id": "F149",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALGEMESÍ",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALGEMESÍ)."
+ },
+ {
+  "id": "F150",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALGINET",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALGINET)."
+ },
+ {
+  "id": "F151",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALMASSERA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALMASSERA)."
+ },
+ {
+  "id": "F152",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALMUSSAFES",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALMUSSAFES)."
+ },
+ {
+  "id": "F153",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ALZIRA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ALZIRA)."
+ },
+ {
+  "id": "F154",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ARRANCAPINS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ARRANCAPINS)."
+ },
+ {
+  "id": "F155",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR AYORA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (AYORA)."
+ },
+ {
+  "id": "F156",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BELLREGUARD",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BELLREGUARD)."
+ },
+ {
+  "id": "F157",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BENAGUASIL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BENAGUASIL)."
+ },
+ {
+  "id": "F158",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BENETÚSSER",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BENETÚSSER)."
+ },
+ {
+  "id": "F159",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BENICALAP",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BENICALAP)."
+ },
+ {
+  "id": "F160",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BENIFAIÓ",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BENIFAIÓ)."
+ },
+ {
+  "id": "F161",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BENIMACLET",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BENIMACLET)."
+ },
+ {
+  "id": "F162",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BENIMAMET",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BENIMAMET)."
+ },
+ {
+  "id": "F163",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BENIPARRELL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BENIPARRELL)."
+ },
+ {
+  "id": "F164",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BÉTERA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BÉTERA)."
+ },
+ {
+  "id": "F165",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BLASCO IBÁÑEZ",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BLASCO IBÁÑEZ)."
+ },
+ {
+  "id": "F166",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BOCAIRENT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BOCAIRENT)."
+ },
+ {
+  "id": "F167",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BONREPÒS I MIRAMBELL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BONREPÒS I MIRAMBELL)."
+ },
+ {
+  "id": "F168",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BUÑOL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BUÑOL)."
+ },
+ {
+  "id": "F169",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR BURJASSOT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (BURJASSOT)."
+ },
+ {
+  "id": "F170",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CABAÑAL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CABAÑAL)."
+ },
+ {
+  "id": "F171",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CAMPANAR",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CAMPANAR)."
+ },
+ {
+  "id": "F172",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CANALS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CANALS)."
+ },
+ {
+  "id": "F173",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CANET DE BERENGUER",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CANET DE BERENGUER)."
+ },
+ {
+  "id": "F174",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CARCAIXENT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CARCAIXENT)."
+ },
+ {
+  "id": "F175",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CARLET",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CARLET)."
+ },
+ {
+  "id": "F176",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CASINOS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CASINOS)."
+ },
+ {
+  "id": "F177",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CATADAU",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CATADAU)."
+ },
+ {
+  "id": "F178",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CATARROJA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CATARROJA)."
+ },
+ {
+  "id": "F179",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CHESTE",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CHESTE)."
+ },
+ {
+  "id": "F180",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CHIVA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CHIVA)."
+ },
+ {
+  "id": "F181",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CORBERA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CORBERA)."
+ },
+ {
+  "id": "F182",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR CULLERA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (CULLERA)."
+ },
+ {
+  "id": "F183",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR DAIMÚS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (DAIMÚS)."
+ },
+ {
+  "id": "F184",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR EL CARMEN",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (EL CARMEN)."
+ },
+ {
+  "id": "F185",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ELIANA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (ELIANA)."
+ },
+ {
+  "id": "F186",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR FOIOS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (FOIOS)."
+ },
+ {
+  "id": "F187",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR GANDÍA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (GANDÍA)."
+ },
+ {
+  "id": "F188",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR GODELLA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (GODELLA)."
+ },
+ {
+  "id": "F189",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR GODELLETA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (GODELLETA)."
+ },
+ {
+  "id": "F190",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR GUADASSUAR",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (GUADASSUAR)."
+ },
+ {
+  "id": "F191",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR LA CREU DEL GRAU",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (LA CREU DEL GRAU)."
+ },
+ {
+  "id": "F192",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR LA RAIOSA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (LA RAIOSA)."
+ },
+ {
+  "id": "F193",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR L’HORT DE SENABRE",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (L’HORT DE SENABRE)."
+ },
+ {
+  "id": "F194",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR LLÍRIA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (LLÍRIA)."
+ },
+ {
+  "id": "F195",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR LLOMBAI",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (LLOMBAI)."
+ },
+ {
+  "id": "F196",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MALILLA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MALILLA)."
+ },
+ {
+  "id": "F197",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MALVARROSA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MALVARROSA)."
+ },
+ {
+  "id": "F198",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MANISES",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MANISES)."
+ },
+ {
+  "id": "F199",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MARINES",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MARINES)."
+ },
+ {
+  "id": "F200",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MASSAMAGRELL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MASSAMAGRELL)."
+ },
+ {
+  "id": "F201",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MASSANASSA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MASSANASSA)."
+ },
+ {
+  "id": "F202",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MELIANA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MELIANA)."
+ },
+ {
+  "id": "F203",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MESTALLA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MESTALLA)."
+ },
+ {
+  "id": "F204",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MIRAMAR",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MIRAMAR)."
+ },
+ {
+  "id": "F205",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MISLATA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MISLATA)."
+ },
+ {
+  "id": "F206",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MOIXENT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MOIXENT)."
+ },
+ {
+  "id": "F207",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MONCADA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MONCADA)."
+ },
+ {
+  "id": "F208",
+  "descripcion": "Estancia en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y panel blanco de aspecto ladrillo, ventanas y suelo con materiales.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MONTEOLIVETE",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana (MONTEOLIVETE)."
+ }
+]

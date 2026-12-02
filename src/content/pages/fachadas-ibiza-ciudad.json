@@ -1,0 +1,32 @@
+{
+  "titulo": "Fachadas en Ibiza ciudad",
+  "url": "/fachadas-ibiza-ciudad/",
+  "slug": "fachadas-ibiza-ciudad",
+  "h1": "Pintores de fachadas en Ibiza ciudad",
+  "entradilla": "Pintamos <strong>fachadas en Ibiza ciudad</strong>: edificios de comunidad, casas del casco histórico, bloques de apartamentos de las playas urbanas y locales comerciales.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintores de fachadas en Ibiza ciudad (Eivissa)",
+  "metaDescripcion": "Pintar fachadas en Ibiza ciudad: comunidades, casco histórico protegido, edificios frente al mar y locales. Andamio, permisos y obras en verano.",
+  "focusKeyword": "pintor fachadas ibiza ciudad",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Quién pide el permiso para el andamio en la acera?",
+      "respuesta": "Lo gestionamos o te ayudamos a gestionarlo con el Ayuntamiento de Eivissa, con la documentación del andamio."
+    },
+    {
+      "pregunta": "¿Puedo pintar la fachada de un edificio del ensanche en verano?",
+      "respuesta": "Depende de la zona y de si hay hoteles cerca: el bando de verano limita el horario de las obras en buena parte de la ciudad. Mejor fuera de temporada."
+    },
+    {
+      "pregunta": "¿Pintáis también los patios de luces de la comunidad?",
+      "respuesta": "Sí, con andamio colgado o trabajos verticales según el patio."
+    }
+  ],
+  "estado": "BORRADOR tanda-16",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Fachadas urbanas: andamio y permisos</h2><p>En la ciudad, casi todas las fachadas dan a la calle. Pintarlas implica andamio o plataforma, ocupar la acera y pedir permiso al Ayuntamiento de Eivissa. Preparamos la documentación técnica del andamio y coordinamos fechas para que la ocupación dure lo mínimo.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casco histórico: con el criterio del plan especial</h2><p>Dalt Vila, la Marina y sa Penya están protegidos por un plan especial que vela por la coherencia estética de las fachadas. La prensa local ha recogido actuaciones del Ayuntamiento sobre fachadas que no cumplían ese plan (<a href=\"https://www.noudiari.es/local-ibiza/vila-ordena-la-rehabilitacion-de-las-fachadas-de-dos-edificios-del-nucleo-historico\">Noudiari, 2013</a>). Ahí no se elige el color libremente: se consulta antes.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Edificios frente al mar</h2><p>En Figueretes, Es Viver, Platja d'en Bossa y Talamanca, las fachadas reciben sol y sal de frente. Sellamos fisuras, tratamos el óxido de barandillas y anclajes y aplicamos pintura de fachada o revestimiento elástico.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Verano: horario restringido cerca de hoteles</h2><p>Durante el verano de 2026, en buena parte de la ciudad, las obras próximas a hoteles no podían empezar antes de las diez de la mañana y debían terminar por la tarde, y se prohibieron los trabajos más ruidosos (<a href=\"https://www.caib.es/eboibfront/pdf/es/2025/136/1202961\">bando municipal en el BOIB</a>). Una fachada con andamio en esas calles se plantea de octubre a mayo.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre fachadas en Ibiza ciudad</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Quién pide el permiso para el andamio en la acera?</summary><div class=\"pregunta__resp\"><p>Lo gestionamos o te ayudamos a gestionarlo con el Ayuntamiento de Eivissa, con la documentación del andamio.</p></div></details><details class=\"pregunta\"><summary>¿Puedo pintar la fachada de un edificio del ensanche en verano?</summary><div class=\"pregunta__resp\"><p>Depende de la zona y de si hay hoteles cerca: el bando de verano limita el horario de las obras en buena parte de la ciudad. Mejor fuera de temporada.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis también los patios de luces de la comunidad?</summary><div class=\"pregunta__resp\"><p>Sí, con andamio colgado o trabajos verticales según el patio.</p></div></details></div></div></section>"
+}

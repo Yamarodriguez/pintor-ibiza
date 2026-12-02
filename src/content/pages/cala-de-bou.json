@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Cala de Bou",
+  "url": "/cala-de-bou/",
+  "slug": "cala-de-bou",
+  "h1": "Pintor en Cala de Bou, Ibiza",
+  "entradilla": "Pintamos en <strong>Cala de Bou, Port des Torrent y Sant Agustí</strong>: urbanizaciones y comunidades de la bahía de Portmany, apartamentos turísticos y casas de campo alrededor del pueblo.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Cala de Bou y Sant Agustí, Ibiza",
+  "metaDescripcion": "Pintores en Cala de Bou, Port des Torrent y Sant Agustí (Ibiza): comunidades, apartamentos, chalets de urbanización y casas antiguas protegidas.",
+  "focusKeyword": "pintor cala de bou",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Pintáis urbanizaciones enteras de Cala de Bou?",
+      "respuesta": "Sí, organizando el trabajo por bloques o por fases con la comunidad o la administración."
+    },
+    {
+      "pregunta": "¿Mi casa en Sant Agustí está protegida?",
+      "respuesta": "Si está dentro del entorno de la iglesia, puede estar afectada por el plan especial. Antes de pintar la fachada conviene consultarlo con el Ayuntamiento de Sant Josep."
+    },
+    {
+      "pregunta": "¿Qué pasa con los apartamentos cerrados todo el invierno?",
+      "respuesta": "Suelen tener moho por condensación. Los limpiamos con fungicida, pintamos con antimoho y te recomendamos ventilar en invierno."
+    }
+  ],
+  "estado": "BORRADOR tanda-12",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>La bahía de Portmany, lado de Sant Josep</h2><p>Cala de Bou es la localidad con más habitantes de Sant Josep fuera de los cascos urbanos: 9.836 vecinos según <a href=\"https://ibestat.es/edatos/apps/statistical-visualizer/visualizer/data.html?resourceType=dataset&amp;agencyId=IBESTAT&amp;resourceId=000305A_000144&amp;version=1.1\">IBESTAT 2025</a>. Está junto a Sant Antoni, en la bahía conocida por sus atardeceres (<a href=\"https://www.santjosep.net/en/what-to-see/areas/port-des-torrent-cala-de-bou/\">Sant Josep</a>), y es sobre todo urbanizaciones, complejos de apartamentos y chalets.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Comunidades y urbanizaciones</h2><p>Aquí el trabajo más habitual es el de comunidad: fachadas de bloques bajos, muros perimetrales, zonas de piscina, barandillas y escaleras exteriores. En urbanizaciones con muchas viviendas iguales, coordinamos con la administración para pintar por fases.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Sant Agustí: el pueblo en la colina</h2><p>Sant Agustí des Vedrà creció en una colina alrededor de su iglesia del siglo XVIII y conserva su torre defensiva y casas de campo (<a href=\"https://www.santjosep.net/de/sehen/dorfer/sant-agusti-des-vedra/\">Sant Josep</a>). Su entorno tiene un plan especial que protege la iglesia, la Torre de Can Curt y 21 casas antiguas (<a href=\"https://intranet.caib.es/eboibfront/pdf/es/2024/13/1154331\">BOIB n.º 13 de 2024</a>). Pintar una de esas casas exige respetar los acabados tradicionales.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Apartamentos de alquiler</h2><p>Muchos apartamentos de Cala de Bou se alquilan en temporada y pasan el invierno cerrados. Al abrirlos aparecen manchas de humedad y moho; se tratan antes de pintar. Mira <a href=\"/tratamiento-humedades-moho/\">humedades y moho</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Cala de Bou</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Pintáis urbanizaciones enteras de Cala de Bou?</summary><div class=\"pregunta__resp\"><p>Sí, organizando el trabajo por bloques o por fases con la comunidad o la administración.</p></div></details><details class=\"pregunta\"><summary>¿Mi casa en Sant Agustí está protegida?</summary><div class=\"pregunta__resp\"><p>Si está dentro del entorno de la iglesia, puede estar afectada por el plan especial. Antes de pintar la fachada conviene consultarlo con el Ayuntamiento de Sant Josep.</p></div></details><details class=\"pregunta\"><summary>¿Qué pasa con los apartamentos cerrados todo el invierno?</summary><div class=\"pregunta__resp\"><p>Suelen tener moho por condensación. Los limpiamos con fungicida, pintamos con antimoho y te recomendamos ventilar en invierno.</p></div></details></div></div></section>"
+}

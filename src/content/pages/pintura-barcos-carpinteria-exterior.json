@@ -1,0 +1,32 @@
+{
+  "titulo": "Carpintería exterior y salitre",
+  "url": "/pintura-barcos-carpinteria-exterior/",
+  "slug": "pintura-barcos-carpinteria-exterior",
+  "h1": "Pintura de carpintería exterior expuesta al salitre en Ibiza",
+  "entradilla": "Pintamos y barnizamos <strong>puertas, contraventanas, pérgolas, tarimas y rejas</strong> de casas y villas de Ibiza que sufren el sol y la sal del mar.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Carpintería exterior y salitre en Ibiza: pintar y barnizar",
+  "metaDescripcion": "Pintar y barnizar madera y metal exterior en Ibiza: contraventanas, pérgolas, tarimas, puertas y rejas frente al salitre, el sol y el viento.",
+  "focusKeyword": "pintura salitre ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Esmalte o lasur para las contraventanas?",
+      "respuesta": "Esmalte si quieres color y máxima protección; lasur si quieres ver la veta de la madera. El lasur se renueva más fácil, sin decapar."
+    },
+    {
+      "pregunta": "¿Cada cuánto hay que barnizar una pérgola cerca del mar?",
+      "respuesta": "Depende de la orientación y del producto, pero en primera línea suele hacer falta un repaso cada temporada o cada dos."
+    },
+    {
+      "pregunta": "¿Se puede pintar encima de una reja oxidada?",
+      "respuesta": "No. El óxido sigue avanzando debajo de la pintura. Hay que eliminarlo, aplicar imprimación antioxidante y luego el esmalte."
+    }
+  ],
+  "estado": "BORRADOR tanda-3",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Lo que hace el salitre</h2><p>El aire del mar lleva sal en suspensión, que se deposita en todo lo que está al aire libre. En la madera, la sal y el sol secan y agrietan la superficie; en el metal, aceleran el óxido; y en ambos, la pintura empieza a levantarse por los bordes. En una casa a pocos metros de la costa, esto se nota en una o dos temporadas.</p><!--foto:F130--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Madera exterior</h2><h3>Contraventanas y puertas</h3><p>Lijamos hasta llegar a madera sana, tratamos si hay hongos o carcoma y aplicamos esmalte o lasur para exterior. Si quieres mantener la madera vista, lasur con filtro solar; si la quieres de color, esmalte.</p><h3>Pérgolas, celosías y tarimas</h3><p>Son las piezas que más sol reciben. Usamos lasures o aceites para exterior que penetran en la madera y se renuevan sin tener que decapar.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Metal exterior</h2><p>Rejas, barandillas, portones y mobiliario de terraza. Quitamos el óxido con cepillo o lija, aplicamos imprimación antioxidante y terminamos con esmalte para exterior. En zonas muy expuestas, conviene repasar cada año los puntos donde empieza el óxido.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Mantener en vez de restaurar</h2><p>Un repaso anual de la carpintería exterior cuesta mucho menos que tener que decaparla entera cada pocos años. Lo ideal es incluirlo en el <a href=\"/mantenimiento-pintura-temporada/\">mantenimiento entre temporadas</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre carpintería exterior</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Esmalte o lasur para las contraventanas?</summary><div class=\"pregunta__resp\"><p>Esmalte si quieres color y máxima protección; lasur si quieres ver la veta de la madera. El lasur se renueva más fácil, sin decapar.</p></div></details><details class=\"pregunta\"><summary>¿Cada cuánto hay que barnizar una pérgola cerca del mar?</summary><div class=\"pregunta__resp\"><p>Depende de la orientación y del producto, pero en primera línea suele hacer falta un repaso cada temporada o cada dos.</p></div></details><details class=\"pregunta\"><summary>¿Se puede pintar encima de una reja oxidada?</summary><div class=\"pregunta__resp\"><p>No. El óxido sigue avanzando debajo de la pintura. Hay que eliminarlo, aplicar imprimación antioxidante y luego el esmalte.</p></div></details></div></div></section>"
+}

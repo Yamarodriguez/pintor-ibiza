@@ -1,0 +1,32 @@
+{
+  "titulo": "Pladur en San Antonio",
+  "url": "/pladur-san-antonio/",
+  "slug": "pladur-san-antonio",
+  "h1": "Pladur en San Antonio",
+  "entradilla": "Montamos <strong>pladur en Sant Antoni de Portmany</strong>: falsos techos registrables en hoteles, separaciones en locales de ocio y reformas de pisos del pueblo.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pladur en San Antonio, Ibiza: hoteles y locales",
+  "metaDescripcion": "Pladur en San Antonio (Ibiza): falsos techos registrables en hoteles, tabiques y aislamiento acústico en locales de ocio y reformas de pisos.",
+  "focusKeyword": "pladur san antonio",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿El pladur sirve para aislar del ruido un bar?",
+      "respuesta": "Ayuda mucho con doble placa, lana mineral y una estructura independiente, aunque cada local necesita su estudio acústico."
+    },
+    {
+      "pregunta": "¿Montáis techos registrables en locales?",
+      "respuesta": "Sí, con placas desmontables para acceder a las instalaciones."
+    },
+    {
+      "pregunta": "¿Podéis reformar un hotel por plantas en invierno?",
+      "respuesta": "Sí, organizando el trabajo por plantas para que el resto de oficios avance en paralelo."
+    }
+  ],
+  "estado": "BORRADOR tanda-18",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Hoteles que se renuevan</h2><p>Los hoteles más antiguos de la bahía están renovando habitaciones, pasillos y zonas comunes. El pladur es la base de muchas de esas reformas: techos nuevos con iluminación, cabeceros, separaciones de baño y armarios. Lo hacemos en invierno, por plantas, para entregar antes de la apertura.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Locales de ocio: el ruido</h2><p>En bares, restaurantes y locales de ocio del pueblo, el aislamiento acústico es tan importante como el aspecto. Tabiques y techos dobles de pladur con lana mineral reducen el ruido hacia los vecinos. [PENDIENTE: confirmar si hacéis aislamientos acústicos certificados o solo el montaje.]</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Falsos techos registrables</h2><p>En locales, oficinas y zonas de servicio de hoteles, los techos registrables de placa permiten acceder a la climatización, las tuberías y el cableado sin romper nada.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos del pueblo</h2><p>En los bloques de vivienda del núcleo, los encargos más habituales son armarios empotrados, techos de baño y pequeñas redistribuciones.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pladur en San Antonio</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿El pladur sirve para aislar del ruido un bar?</summary><div class=\"pregunta__resp\"><p>Ayuda mucho con doble placa, lana mineral y una estructura independiente, aunque cada local necesita su estudio acústico.</p></div></details><details class=\"pregunta\"><summary>¿Montáis techos registrables en locales?</summary><div class=\"pregunta__resp\"><p>Sí, con placas desmontables para acceder a las instalaciones.</p></div></details><details class=\"pregunta\"><summary>¿Podéis reformar un hotel por plantas en invierno?</summary><div class=\"pregunta__resp\"><p>Sí, organizando el trabajo por plantas para que el resto de oficios avance en paralelo.</p></div></details></div></div></section>"
+}

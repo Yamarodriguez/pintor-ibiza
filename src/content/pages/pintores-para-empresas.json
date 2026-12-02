@@ -1,0 +1,32 @@
+{
+  "titulo": "Empresas, locales y oficinas",
+  "url": "/pintores-para-empresas/",
+  "slug": "pintores-para-empresas",
+  "h1": "Pintores para empresas, locales y oficinas en Ibiza",
+  "entradilla": "Pintamos <strong>locales comerciales, oficinas, restaurantes y negocios en Ibiza</strong>, en horarios que no interrumpan la actividad y con fechas pensadas para la temporada.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintores para empresas, locales y oficinas en Ibiza",
+  "metaDescripcion": "Pintura de locales, oficinas, tiendas, restaurantes y beach clubs en Ibiza. Trabajos fuera de horario y antes de la apertura de temporada.",
+  "focusKeyword": "pintores empresas ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Podéis pintar por la noche o en fin de semana?",
+      "respuesta": "Sí, se puede pactar trabajar fuera del horario de apertura para no molestar a clientes ni empleados."
+    },
+    {
+      "pregunta": "¿Emitís factura para empresa?",
+      "respuesta": "[PENDIENTE: confirmar datos de facturación.]"
+    },
+    {
+      "pregunta": "¿Pintáis la fachada de un local con los colores de la marca?",
+      "respuesta": "Sí, igualando las referencias de color que nos des y usando pinturas de exterior estables al sol."
+    }
+  ],
+  "estado": "BORRADOR tanda-5",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pintar un negocio sin cerrarlo</h2><p>Un local no puede parar una semana para pintar. Trabajamos por zonas, por las tardes o los días de cierre, y dejamos cada zona limpia antes de que vuelvan los clientes. Para negocios de temporada, lo ideal es pintar en invierno, con el local cerrado.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Tipos de negocio</h2><ul><li><strong>Tiendas y locales comerciales:</strong> escaparates, paredes de exposición y fachada con la imagen de la marca.</li><li><strong>Oficinas y despachos:</strong> pintura lavable y colores corporativos.</li><li><strong>Restaurantes, bares y beach clubs:</strong> cocinas con pintura lavable y antigrasa, comedores, terrazas y carpintería exterior expuesta al mar.</li><li><strong>Clínicas y gimnasios:</strong> pinturas lavables y, si se necesita, antibacterianas; ver <a href=\"/pintura-ecologica-antibacteriana/\">pintura ecológica y antibacteriana</a>.</li><li><strong>Naves y almacenes:</strong> ver <a href=\"/pintores-industriales/\">pintura industrial</a>.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Colores de marca</h2><p>Si tu negocio tiene colores corporativos, nos pasas las referencias y las igualamos. Para fachadas y rótulos pintados, cuidamos que el color aguante el sol.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas de empresas y locales</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Podéis pintar por la noche o en fin de semana?</summary><div class=\"pregunta__resp\"><p>Sí, se puede pactar trabajar fuera del horario de apertura para no molestar a clientes ni empleados.</p></div></details><details class=\"pregunta\"><summary>¿Emitís factura para empresa?</summary><div class=\"pregunta__resp\"><p>[PENDIENTE: confirmar datos de facturación.]</p></div></details><details class=\"pregunta\"><summary>¿Pintáis la fachada de un local con los colores de la marca?</summary><div class=\"pregunta__resp\"><p>Sí, igualando las referencias de color que nos des y usando pinturas de exterior estables al sol.</p></div></details></div></div></section>"
+}

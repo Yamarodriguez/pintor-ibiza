@@ -1,0 +1,32 @@
+{
+  "titulo": "Molduras y zócalos",
+  "url": "/pintar-molduras-zocalos/",
+  "slug": "pintar-molduras-zocalos",
+  "h1": "Pintar molduras y zócalos en Ibiza",
+  "entradilla": "<strong>Pintamos molduras, rodapiés, zócalos y cornisas en Ibiza</strong>, el detalle que separa un trabajo de pintura cualquiera de uno bien terminado.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintar molduras y zócalos en Ibiza",
+  "metaDescripcion": "Pintar molduras, rodapiés, zócalos y cornisas en Ibiza: cortes limpios, esmalte resistente a golpes y molduras de escayola o madera recuperadas.",
+  "focusKeyword": "pintar molduras ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Los rodapiés se pintan del color de la pared o de la puerta?",
+      "respuesta": "Lo más habitual es igualarlos a las puertas. Del color de la pared hacen la habitación más continua."
+    },
+    {
+      "pregunta": "¿Qué pintura aguanta mejor en un rodapié?",
+      "respuesta": "Un esmalte satinado o una laca, que resisten los golpes y se limpian con facilidad."
+    },
+    {
+      "pregunta": "¿Se pueden pintar las molduras sin pintar el techo?",
+      "respuesta": "Sí, aunque si el techo está amarillento la diferencia con la moldura nueva se notará. Lo valoramos al verlo."
+    }
+  ],
+  "estado": "BORRADOR tanda-10",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Los detalles que se notan</h2><p>Unos rodapiés con golpes o unas molduras amarillentas estropean una habitación recién pintada. Pintarlos bien requiere pulso y paciencia: cortes rectos contra la pared, sin manchar el suelo y con un acabado que aguante los golpes de la fregona y la aspiradora.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Rodapiés y zócalos</h2><p>En madera o DM, lijamos, reparamos golpes y pintamos con esmalte o laca. En zócalos de obra, típicos de casas antiguas y de muchas fachadas de la isla, usamos pintura de exterior en la franja baja, la que más se ensucia y más humedad recibe.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Molduras y cornisas</h2><p>Las molduras de escayola del techo se limpian, se reparan si están rotas y se pintan con brocha fina para no embotar el relieve. Las de madera, con esmalte o laca. Si hay que reponer tramos, lo hacemos con <a href=\"/escayolista/\">escayola</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Recercados de puertas y ventanas</h2><p>Los recercados y jambas, por dentro y por fuera, en el color de la carpintería o en contraste. En fachadas encaladas son el detalle que marca el estilo.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre molduras y zócalos</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Los rodapiés se pintan del color de la pared o de la puerta?</summary><div class=\"pregunta__resp\"><p>Lo más habitual es igualarlos a las puertas. Del color de la pared hacen la habitación más continua.</p></div></details><details class=\"pregunta\"><summary>¿Qué pintura aguanta mejor en un rodapié?</summary><div class=\"pregunta__resp\"><p>Un esmalte satinado o una laca, que resisten los golpes y se limpian con facilidad.</p></div></details><details class=\"pregunta\"><summary>¿Se pueden pintar las molduras sin pintar el techo?</summary><div class=\"pregunta__resp\"><p>Sí, aunque si el techo está amarillento la diferencia con la moldura nueva se notará. Lo valoramos al verlo.</p></div></details></div></div></section>"
+}

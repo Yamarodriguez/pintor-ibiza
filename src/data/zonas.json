@@ -1,0 +1,332 @@
+{
+  "_comentario": "Generado por scripts/estructura.py: no editar a mano. Cada municipio es un grupo (el municipio primero y luego sus localidades). Los municipios tienen las 4 familias (pintores, fachadas, escayola, pladur); las localidades solo la de pintores. Fuentes de población en analisis/fuentes-zonas.md.",
+  "grupos": [
+    {
+      "nombre": "Ibiza ciudad",
+      "oficial": "Eivissa",
+      "zonas": [
+        "ibiza-ciudad",
+        "dalt-vila",
+        "la-marina-sa-penya",
+        "figueretes",
+        "es-viver",
+        "talamanca"
+      ]
+    },
+    {
+      "nombre": "Santa Eulalia",
+      "oficial": "Santa Eulària des Riu",
+      "zonas": [
+        "santa-eulalia",
+        "jesus",
+        "puig-den-valls",
+        "sant-carles",
+        "santa-gertrudis",
+        "es-canar",
+        "cala-llonga",
+        "roca-llisa"
+      ]
+    },
+    {
+      "nombre": "Sant Josep",
+      "oficial": "Sant Josep de sa Talaia",
+      "zonas": [
+        "sant-josep",
+        "playa-den-bossa",
+        "cala-de-bou",
+        "sant-jordi",
+        "cala-vedella",
+        "cala-tarida",
+        "es-cubells"
+      ]
+    },
+    {
+      "nombre": "San Antonio",
+      "oficial": "Sant Antoni de Portmany",
+      "zonas": [
+        "san-antonio",
+        "sant-rafel",
+        "santa-agnes"
+      ]
+    },
+    {
+      "nombre": "Sant Joan de Labritja",
+      "oficial": "Sant Joan de Labritja",
+      "zonas": [
+        "sant-joan-de-labritja",
+        "sant-miquel",
+        "sant-llorenc",
+        "portinatx"
+      ]
+    }
+  ],
+  "zonas": {
+    "ibiza-ciudad": {
+      "nombre": "Ibiza ciudad",
+      "oficial": "Eivissa",
+      "tipo": "municipio",
+      "municipio": "ibiza-ciudad",
+      "familias": [
+        "pintores",
+        "fachadas",
+        "escayola",
+        "pladur"
+      ]
+    },
+    "dalt-vila": {
+      "nombre": "Dalt Vila",
+      "oficial": "Dalt Vila",
+      "tipo": "localidad",
+      "municipio": "ibiza-ciudad",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "la-marina-sa-penya": {
+      "nombre": "La Marina y Sa Penya",
+      "oficial": "sa Marina i sa Penya",
+      "tipo": "localidad",
+      "municipio": "ibiza-ciudad",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "figueretes": {
+      "nombre": "Figueretes",
+      "oficial": "Ses Figueretes",
+      "tipo": "localidad",
+      "municipio": "ibiza-ciudad",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "es-viver": {
+      "nombre": "Es Viver",
+      "oficial": "Es Viver",
+      "tipo": "localidad",
+      "municipio": "ibiza-ciudad",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "talamanca": {
+      "nombre": "Talamanca",
+      "oficial": "Talamanca",
+      "tipo": "localidad",
+      "municipio": "ibiza-ciudad",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "santa-eulalia": {
+      "nombre": "Santa Eulalia",
+      "oficial": "Santa Eulària des Riu",
+      "tipo": "municipio",
+      "municipio": "santa-eulalia",
+      "familias": [
+        "pintores",
+        "fachadas",
+        "escayola",
+        "pladur"
+      ]
+    },
+    "jesus": {
+      "nombre": "Jesús",
+      "oficial": "Jesús",
+      "tipo": "localidad",
+      "municipio": "santa-eulalia",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "puig-den-valls": {
+      "nombre": "Puig d'en Valls",
+      "oficial": "Puig d'en Valls",
+      "tipo": "localidad",
+      "municipio": "santa-eulalia",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "sant-carles": {
+      "nombre": "Sant Carles",
+      "oficial": "Sant Carles de Peralta",
+      "tipo": "localidad",
+      "municipio": "santa-eulalia",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "santa-gertrudis": {
+      "nombre": "Santa Gertrudis",
+      "oficial": "Santa Gertrudis de Fruitera",
+      "tipo": "localidad",
+      "municipio": "santa-eulalia",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "es-canar": {
+      "nombre": "Es Canar",
+      "oficial": "Es Canar",
+      "tipo": "localidad",
+      "municipio": "santa-eulalia",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "cala-llonga": {
+      "nombre": "Cala Llonga",
+      "oficial": "Cala Llonga",
+      "tipo": "localidad",
+      "municipio": "santa-eulalia",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "roca-llisa": {
+      "nombre": "Roca Llisa",
+      "oficial": "Sa Roca Llisa",
+      "tipo": "localidad",
+      "municipio": "santa-eulalia",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "sant-josep": {
+      "nombre": "Sant Josep",
+      "oficial": "Sant Josep de sa Talaia",
+      "tipo": "municipio",
+      "municipio": "sant-josep",
+      "familias": [
+        "pintores",
+        "fachadas",
+        "escayola",
+        "pladur"
+      ]
+    },
+    "playa-den-bossa": {
+      "nombre": "Playa d'en Bossa",
+      "oficial": "Platja d'en Bossa",
+      "tipo": "localidad",
+      "municipio": "sant-josep",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "cala-de-bou": {
+      "nombre": "Cala de Bou",
+      "oficial": "Cala de Bou",
+      "tipo": "localidad",
+      "municipio": "sant-josep",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "sant-jordi": {
+      "nombre": "Sant Jordi",
+      "oficial": "Sant Jordi de ses Salines",
+      "tipo": "localidad",
+      "municipio": "sant-josep",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "cala-vedella": {
+      "nombre": "Cala Vedella",
+      "oficial": "Cala Vedella",
+      "tipo": "localidad",
+      "municipio": "sant-josep",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "cala-tarida": {
+      "nombre": "Cala Tarida",
+      "oficial": "Cala Tarida",
+      "tipo": "localidad",
+      "municipio": "sant-josep",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "es-cubells": {
+      "nombre": "Es Cubells",
+      "oficial": "Es Cubells",
+      "tipo": "localidad",
+      "municipio": "sant-josep",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "san-antonio": {
+      "nombre": "San Antonio",
+      "oficial": "Sant Antoni de Portmany",
+      "tipo": "municipio",
+      "municipio": "san-antonio",
+      "familias": [
+        "pintores",
+        "fachadas",
+        "escayola",
+        "pladur"
+      ]
+    },
+    "sant-rafel": {
+      "nombre": "Sant Rafel",
+      "oficial": "Sant Rafel de sa Creu",
+      "tipo": "localidad",
+      "municipio": "san-antonio",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "santa-agnes": {
+      "nombre": "Santa Agnès",
+      "oficial": "Santa Agnès de Corona",
+      "tipo": "localidad",
+      "municipio": "san-antonio",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "sant-joan-de-labritja": {
+      "nombre": "Sant Joan de Labritja",
+      "oficial": "Sant Joan de Labritja",
+      "tipo": "municipio",
+      "municipio": "sant-joan-de-labritja",
+      "familias": [
+        "pintores",
+        "fachadas",
+        "escayola",
+        "pladur"
+      ]
+    },
+    "sant-miquel": {
+      "nombre": "Sant Miquel",
+      "oficial": "Sant Miquel de Balansat",
+      "tipo": "localidad",
+      "municipio": "sant-joan-de-labritja",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "sant-llorenc": {
+      "nombre": "Sant Llorenç",
+      "oficial": "Sant Llorenç de Balàfia",
+      "tipo": "localidad",
+      "municipio": "sant-joan-de-labritja",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "portinatx": {
+      "nombre": "Portinatx",
+      "oficial": "Portinatx",
+      "tipo": "localidad",
+      "municipio": "sant-joan-de-labritja",
+      "familias": [
+        "pintores"
+      ]
+    }
+  }
+}

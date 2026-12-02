@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayola",
+  "url": "/escayolista/",
+  "slug": "escayolista",
+  "h1": "Escayolista en Ibiza: techos y molduras de escayola",
+  "entradilla": "Trabajos de <strong>escayola en Ibiza</strong>: falsos techos, molduras, cornisas, foseados para luz indirecta y reparación de techos de escayola antiguos.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en Ibiza: techos y molduras de escayola",
+  "metaDescripcion": "Escayolista en Ibiza: falsos techos, molduras, cornisas, foseados para luz indirecta y reparación de escayola antigua. Acabado listo para pintar.",
+  "focusKeyword": "escayolista ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede arreglar una moldura rota sin cambiarla entera?",
+      "respuesta": "Sí. Se reconstruye la parte dañada con escayola y se le da la forma del resto, o se sustituye solo el tramo afectado."
+    },
+    {
+      "pregunta": "¿Qué pintura lleva un techo de escayola?",
+      "respuesta": "Primero una imprimación selladora, porque la escayola absorbe mucho, y después pintura plástica mate para techos."
+    },
+    {
+      "pregunta": "¿Un techo de escayola que se ha caído en parte se puede reparar?",
+      "respuesta": "Sí, si la estructura que lo sujeta está bien. Se revisan los anclajes y se repone la parte caída."
+    }
+  ],
+  "estado": "BORRADOR tanda-8",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>La escayola, para el detalle</h2><p>Donde el pladur es práctico, la escayola es decorativa. Se usa en molduras de techo, cornisas, rosetones y foseados que esconden una tira de luz indirecta. En casas antiguas, muchos techos son de placas de escayola que con los años se agrietan o se descuelgan.</p><!--foto:F126--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Trabajos de escayola</h2><ul><li><strong>Falsos techos</strong> de placa lisa o desmontable.</li><li><strong>Molduras y cornisas</strong> en el encuentro de pared y techo.</li><li><strong>Foseados</strong> para iluminación indirecta.</li><li><strong>Rosetones</strong> y piezas decorativas.</li><li><strong>Reparación</strong> de techos agrietados, placas sueltas y molduras rotas.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Escayola en casas antiguas de Ibiza</h2><p>En pisos y casas de varias décadas es habitual encontrar techos de escayola con manchas de antiguas filtraciones o grietas en las juntas. Antes de pintar, fijamos las placas sueltas, sellamos las manchas y reparamos las juntas.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Escayola por municipio</h2><p>Tenemos página de escayola para cada municipio de la isla.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede arreglar una moldura rota sin cambiarla entera?</summary><div class=\"pregunta__resp\"><p>Sí. Se reconstruye la parte dañada con escayola y se le da la forma del resto, o se sustituye solo el tramo afectado.</p></div></details><details class=\"pregunta\"><summary>¿Qué pintura lleva un techo de escayola?</summary><div class=\"pregunta__resp\"><p>Primero una imprimación selladora, porque la escayola absorbe mucho, y después pintura plástica mate para techos.</p></div></details><details class=\"pregunta\"><summary>¿Un techo de escayola que se ha caído en parte se puede reparar?</summary><div class=\"pregunta__resp\"><p>Sí, si la estructura que lo sujeta está bien. Se revisan los anclajes y se repone la parte caída.</p></div></details></div></div></section>"
+}

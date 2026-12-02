@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+
+const pagina = {
+  titulo: 'Página no encontrada',
+  url: '/404/', slug: '404', h1: 'Esta página no existe',
+  entradilla: '', cta: null, hero: null, faq: [], imagenPrincipal: null,
+  metaTitulo: 'Página no encontrada - Pintor Ibiza',
+  metaDescripcion: 'La dirección que buscas no existe en pintor-ibiza.com.',
+  noindex: true,
+};
+---
+<Base pagina={pagina} baseImagenes={site.baseImagenes}>
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="prosa">
+        <p>La dirección que has abierto no existe o ha cambiado de sitio.</p>
+        <h2>Por dónde seguir</h2>
+        <ul>
+          <li><a href="/">Pintor en Ibiza</a></li>
+          <li><a href="/servicios-pintura/">Servicios de pintura</a></li>
+          <li><a href="/precio/">Precios</a></li>
+          <li><a href="/zonas/">Zonas de trabajo</a></li>
+          <li><a href="/presupuesto/">Pedir presupuesto</a></li>
+          <li><a href="/contacto/">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</Base>

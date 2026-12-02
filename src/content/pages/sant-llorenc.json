@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Sant Llorenç",
+  "url": "/sant-llorenc/",
+  "slug": "sant-llorenc",
+  "h1": "Pintor en Sant Llorenç, Ibiza",
+  "entradilla": "Pintamos <strong>casas payesas en Sant Llorenç de Balàfia</strong>, la parroquia de interior donde aún se ven cruces blancas pintadas con cal en las fachadas.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Sant Llorenç de Balàfia, Ibiza",
+  "metaDescripcion": "Pintores en Sant Llorenç de Balàfia (Ibiza): casas payesas de interior, encalado tradicional y respeto por la arquitectura protegida de Balàfia.",
+  "focusKeyword": "pintor sant llorenç",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se pueden conservar las cruces pintadas de mi fachada?",
+      "respuesta": "Sí. Las limpiamos y las repasamos con cal, respetando su forma original."
+    },
+    {
+      "pregunta": "¿Trabajáis en el entorno de Balàfia?",
+      "respuesta": "Sí, consultando antes con el Ayuntamiento, porque es un conjunto protegido."
+    },
+    {
+      "pregunta": "¿Por qué no usar pintura plástica en una casa payesa?",
+      "respuesta": "Porque impide que el muro respire: la humedad queda dentro y la pintura se ampolla y se cae."
+    }
+  ],
+  "estado": "BORRADOR tanda-16",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Interior y tradición</h2><p>Sant Llorenç es una parroquia de interior a unos 14 km de Eivissa, con iglesia de 1785 y unos 1.900 habitantes. Algunas casas conservan cruces blancas pintadas en la fachada (<a href=\"https://ca.wikipedia.org/wiki/Sant_Llorenç_de_Balàfia\">Viquipèdia</a>), una costumbre que dice mucho de cómo se ha usado la cal aquí.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Balàfia, conjunto protegido</h2><p>El poblado de Balàfia es Bien de Interés Cultural: casas encaladas en forma de cubo, con cubierta plana, y torres de piedra con cruces pintadas con cal (<a href=\"https://www.illesbalears.travel/en/ibiza/ethnographic-element-torres-de-balafia\">Illes Balears Travel</a>). Es uno de los mejores ejemplos de arquitectura tradicional ibicenca, y cualquier trabajo en su entorno tiene que respetar ese carácter.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo pintamos una casa de aquí</h2><ul><li><strong>Cal en los muros:</strong> varias manos finas sobre el muro humedecido, nunca plástica sobre la cal antigua.</li><li><strong>Mortero de cal</strong> para reparar grietas y juntas, no cemento.</li><li><strong>Madera de puertas y ventanas</strong> con aceites o pinturas que dejen respirar.</li><li><strong>Detalles tradicionales,</strong> como las cruces o los recercados, conservados y repasados a mano.</li></ul><p>Más detalle en <a href=\"/encalado-casas-payesas/\">encalado de casas payesas</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas restauradas y ampliadas</h2><p>Muchas casas payesas de la parroquia se han ampliado. Igualamos el blanco entre la parte antigua y la nueva usando los productos adecuados para cada muro.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Sant Llorenç</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se pueden conservar las cruces pintadas de mi fachada?</summary><div class=\"pregunta__resp\"><p>Sí. Las limpiamos y las repasamos con cal, respetando su forma original.</p></div></details><details class=\"pregunta\"><summary>¿Trabajáis en el entorno de Balàfia?</summary><div class=\"pregunta__resp\"><p>Sí, consultando antes con el Ayuntamiento, porque es un conjunto protegido.</p></div></details><details class=\"pregunta\"><summary>¿Por qué no usar pintura plástica en una casa payesa?</summary><div class=\"pregunta__resp\"><p>Porque impide que el muro respire: la humedad queda dentro y la pintura se ampolla y se cae.</p></div></details></div></div></section>"
+}

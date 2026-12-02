@@ -1,0 +1,32 @@
+{
+  "titulo": "Barandillas",
+  "url": "/pintar-barandilla/",
+  "slug": "pintar-barandilla",
+  "h1": "Pintar barandillas en Ibiza",
+  "entradilla": "<strong>Pintamos barandillas en Ibiza</strong>: de hierro, de madera o de obra, en balcones, terrazas, escaleras y piscinas, con tratamiento antioxidante y esmalte para exterior.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintar barandillas en Ibiza: balcones, terrazas y escaleras",
+  "metaDescripcion": "Pintar barandillas en Ibiza: balcones, terrazas, escaleras interiores y exteriores. Hierro sin óxido, madera protegida y anclajes revisados.",
+  "focusKeyword": "pintar barandilla ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se pueden pintar las barandillas desde dentro del balcón?",
+      "respuesta": "En la mayoría de casos sí. La cara exterior se pinta asomándose con brocha larga; si no se llega, hace falta andamio o plataforma."
+    },
+    {
+      "pregunta": "¿Qué hago si el anclaje de la barandilla está muy oxidado?",
+      "respuesta": "Que lo revise un herrero antes de pintar. La pintura protege, pero no devuelve la resistencia a un anclaje dañado."
+    },
+    {
+      "pregunta": "¿Las barandillas de aluminio se pintan?",
+      "respuesta": "Se pueden pintar con imprimación específica para aluminio, aunque normalmente basta con limpiarlas."
+    }
+  ],
+  "estado": "BORRADOR tanda-10",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Barandillas al sol y al mar</h2><p>Las barandillas de balcones y terrazas están entre lo más expuesto de una casa. En hierro, el óxido aparece primero en los anclajes al suelo y en las soldaduras; en madera, el pasamanos se seca y se agrieta. Si los anclajes se oxidan, además de verse mal pueden perder resistencia.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Barandillas de hierro</h2><p>Limpiamos el óxido, revisamos especialmente los anclajes, aplicamos imprimación antioxidante y esmalte para exterior. Si algún anclaje está muy dañado, te lo indicamos para que lo revise un herrero antes de pintar.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Barandillas de madera</h2><p>Lijamos el pasamanos y los balaústres, reparamos astillas y protegemos con barniz de alto tránsito en interior o lasur en exterior.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Barandillas de escalera interior</h2><p>En escaleras de casa, la barandilla se toca a diario: usamos esmalte duro o laca que aguante el roce de las manos.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>En edificios de apartamentos</h2><p>En complejos turísticos y comunidades con muchos balcones, pintar las barandillas es un trabajo repetitivo que conviene planificar por fachadas y en invierno. Mira <a href=\"/pintor-hoteles-apartamentos-turisticos/\">hoteles y apartamentos turísticos</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar barandillas</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se pueden pintar las barandillas desde dentro del balcón?</summary><div class=\"pregunta__resp\"><p>En la mayoría de casos sí. La cara exterior se pinta asomándose con brocha larga; si no se llega, hace falta andamio o plataforma.</p></div></details><details class=\"pregunta\"><summary>¿Qué hago si el anclaje de la barandilla está muy oxidado?</summary><div class=\"pregunta__resp\"><p>Que lo revise un herrero antes de pintar. La pintura protege, pero no devuelve la resistencia a un anclaje dañado.</p></div></details><details class=\"pregunta\"><summary>¿Las barandillas de aluminio se pintan?</summary><div class=\"pregunta__resp\"><p>Se pueden pintar con imprimación específica para aluminio, aunque normalmente basta con limpiarlas.</p></div></details></div></div></section>"
+}

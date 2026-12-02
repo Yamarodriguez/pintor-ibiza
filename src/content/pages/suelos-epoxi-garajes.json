@@ -1,0 +1,32 @@
+{
+  "titulo": "Suelos epoxi para garajes",
+  "url": "/suelos-epoxi-garajes/",
+  "slug": "suelos-epoxi-garajes",
+  "h1": "Suelos epoxi para garajes en Ibiza",
+  "entradilla": "Aplicamos <strong>pintura y resina epoxi en suelos de garajes, almacenes y talleres en Ibiza</strong>: un suelo continuo, fácil de limpiar y resistente a ruedas, aceite y productos químicos.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Suelos epoxi para garajes en Ibiza",
+  "metaDescripcion": "Suelos de resina epoxi en Ibiza para garajes particulares y comunitarios, almacenes y talleres. Preparación del hormigón, capas y señalización.",
+  "focusKeyword": "suelo epoxi ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cuánto tiempo hay que esperar para meter el coche?",
+      "respuesta": "Depende del producto y de la temperatura. Se puede pisar antes, pero para el paso de coches hay que dejar curar varios días; te damos la fecha exacta según el sistema."
+    },
+    {
+      "pregunta": "¿Se puede poner epoxi encima de baldosa?",
+      "respuesta": "En algunos casos sí, con una preparación específica, pero lo habitual es aplicarlo sobre hormigón. Hay que verlo."
+    },
+    {
+      "pregunta": "¿El epoxi resbala?",
+      "respuesta": "Liso y mojado puede resbalar. En rampas y zonas húmedas se añade árido para que tenga agarre."
+    }
+  ],
+  "estado": "BORRADOR tanda-6",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Por qué epoxi en un garaje</h2><p>El hormigón sin tratar suelta polvo, absorbe manchas de aceite y se ve sucio aunque se limpie. Un suelo epoxi sella la superficie, aguanta el paso de coches y se friega con facilidad. En garajes comunitarios permite además pintar las plazas y las zonas de paso de forma duradera.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo se hace</h2><h3>Preparación del soporte</h3><p>Es la fase más importante. El hormigón se lija o fresa para abrir el poro, se aspira y se reparan grietas y baches. Si hay humedad que sube del terreno, hay que tratarla antes o el epoxi se despega.</p><h3>Imprimación</h3><p>Una capa de imprimación epoxi que penetra en el hormigón y asegura el agarre.</p><h3>Capas de acabado</h3><p>Pintura epoxi en dos capas o un autonivelante de más espesor, según el uso. Se puede añadir árido para que no resbale en rampas.</p><h3>Señalización</h3><p>Plazas, numeración, flechas y pasos peatonales.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Garaje particular o comunitario</h2><p>En una villa o un chalet, el garaje suele ser también taller y trastero: un epoxi de color claro lo ilumina y facilita la limpieza. En un garaje comunitario, la obra se planifica por zonas para que los vecinos puedan seguir aparcando.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre suelos epoxi</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cuánto tiempo hay que esperar para meter el coche?</summary><div class=\"pregunta__resp\"><p>Depende del producto y de la temperatura. Se puede pisar antes, pero para el paso de coches hay que dejar curar varios días; te damos la fecha exacta según el sistema.</p></div></details><details class=\"pregunta\"><summary>¿Se puede poner epoxi encima de baldosa?</summary><div class=\"pregunta__resp\"><p>En algunos casos sí, con una preparación específica, pero lo habitual es aplicarlo sobre hormigón. Hay que verlo.</p></div></details><details class=\"pregunta\"><summary>¿El epoxi resbala?</summary><div class=\"pregunta__resp\"><p>Liso y mojado puede resbalar. En rampas y zonas húmedas se añade árido para que tenga agarre.</p></div></details></div></div></section>"
+}

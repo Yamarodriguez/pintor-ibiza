@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Talamanca",
+  "url": "/talamanca/",
+  "slug": "talamanca",
+  "h1": "Pintor en Talamanca, Ibiza",
+  "entradilla": "Pintamos en <strong>Talamanca</strong>, la bahía al otro lado del puerto de Ibiza: villas frente al mar, hoteles, apartamentos y casas de la ladera de Cap Martinet.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Talamanca, Ibiza: villas, hoteles y apartamentos",
+  "metaDescripcion": "Pintores en Talamanca (Ibiza): villas y apartamentos frente a la bahía, hoteles y fachadas expuestas al salitre. Trabajos de otoño a primavera.",
+  "focusKeyword": "pintor talamanca",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Qué municipio corresponde a mi casa en Talamanca?",
+      "respuesta": "La mayor parte de la bahía es de Eivissa y una parte de Santa Eulària des Riu. Lo comprobamos al presupuestar, porque las normas de obras en verano cambian."
+    },
+    {
+      "pregunta": "¿Pintáis la fachada de una villa en primera línea de Talamanca?",
+      "respuesta": "Sí, con pintura de fachada resistente a la sal y revisando antes fisuras, anclajes y carpintería."
+    },
+    {
+      "pregunta": "¿Hacéis el mantenimiento anual de apartamentos de alquiler en la bahía?",
+      "respuesta": "Sí, entre temporadas: repaso de paredes, techos, carpintería y barandillas. Mira mantenimiento entre temporadas."
+    }
+  ],
+  "estado": "BORRADOR tanda-12",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>La bahía con la playa más larga de Eivissa</h2><p>Talamanca tiene la playa más larga del municipio, unos 900 metros en una bahía resguardada junto al humedal de ses Feixes. Aquí se proyectó en 1934 uno de los primeros ejemplos de arquitectura contemporánea de la isla, unos baños de Erwin Broner (<a href=\"https://www.eivissa.es/es/w/talamanca\">Ayuntamiento de Eivissa</a>). Hoy la bahía es una mezcla de hoteles, apartamentos y villas que miran a Dalt Vila.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Villas y casas frente al mar</h2><p>En la primera línea y en la ladera hacia Cap Martinet hay casas con terrazas, pérgolas, piscinas y mucha carpintería exterior. Todo eso recibe sol de mediodía y aire marino. Las contraventanas de madera y las barandillas son lo primero que se estropea; lo contamos en <a href=\"/pintura-barcos-carpinteria-exterior/\">carpintería exterior y salitre</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Hoteles y apartamentos de la bahía</h2><p>El Consell declaró en 2026 la zona de Talamanca del término de Eivissa como zona turística saturada (<a href=\"https://lavozdeibiza.com/?p=213533\">La Voz de Ibiza</a>). Para los establecimientos de la bahía, el mantenimiento de fachadas y habitaciones se concentra en invierno, cuando la ocupación es baja y las obras no molestan.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Una bahía repartida</h2><p>La parte norte de la bahía pertenece a Santa Eulària des Riu. Para nosotros no cambia el trabajo, pero sí la normativa de obras en verano, que es distinta en cada municipio.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Talamanca</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Qué municipio corresponde a mi casa en Talamanca?</summary><div class=\"pregunta__resp\"><p>La mayor parte de la bahía es de Eivissa y una parte de Santa Eulària des Riu. Lo comprobamos al presupuestar, porque las normas de obras en verano cambian.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis la fachada de una villa en primera línea de Talamanca?</summary><div class=\"pregunta__resp\"><p>Sí, con pintura de fachada resistente a la sal y revisando antes fisuras, anclajes y carpintería.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis el mantenimiento anual de apartamentos de alquiler en la bahía?</summary><div class=\"pregunta__resp\"><p>Sí, entre temporadas: repaso de paredes, techos, carpintería y barandillas. Mira <a href=\"/mantenimiento-pintura-temporada/\">mantenimiento entre temporadas</a>.</p></div></details></div></div></section>"
+}

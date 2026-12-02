@@ -1,0 +1,32 @@
+{
+  "titulo": "Lacados",
+  "url": "/lacados/",
+  "slug": "lacados",
+  "h1": "Lacado de puertas y muebles en Ibiza",
+  "entradilla": "<strong>Lacamos puertas, armarios, muebles y carpintería en Ibiza</strong>, en blanco o en color, en la propia casa o en taller, con un acabado liso y duradero.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Lacado de puertas y muebles en Ibiza",
+  "metaDescripcion": "Lacado de puertas en Ibiza: puertas de paso, armarios empotrados, muebles de cocina y carpintería. Lacado en blanco o color, en obra o en taller.",
+  "focusKeyword": "lacado puertas ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Hay que cambiar las bisagras y manillas al lacar?",
+      "respuesta": "No es obligatorio. Se desmontan o se protegen, aunque muchos clientes aprovechan para cambiarlas por unas a juego con el blanco."
+    },
+    {
+      "pregunta": "¿El lacado amarillea con el tiempo?",
+      "respuesta": "Las lacas al disolvente de baja calidad pueden amarillear. Con lacas al agua o de buena gama el blanco se mantiene mucho mejor."
+    },
+    {
+      "pregunta": "¿Se pueden lacar puertas de melamina?",
+      "respuesta": "Sí, con una imprimación específica para superficies lisas que asegura el agarre."
+    }
+  ],
+  "estado": "BORRADOR tanda-7",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Puertas de madera oscura a blanco</h2><p>Es uno de los cambios que más transforman una casa: pasar de puertas de sapelli o roble oscuro a puertas lacadas en blanco. El pasillo se ilumina, las habitaciones parecen más amplias y la casa se ve renovada sin cambiar la carpintería.</p><!--foto:F127--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Lacado en obra o en taller</h2><h3>En la propia casa</h3><p>Se lacan las puertas en su sitio o descolgadas en una habitación protegida. Es más rápido y económico, con buen acabado a brocha y rodillo fino.</p><h3>En taller</h3><p>Las puertas se llevan a un taller y se lacan a pistola en cabina. El acabado es más fino y uniforme, pero la casa se queda unos días sin puertas. [PENDIENTE: confirmar si trabajáis con taller propio o externo.]</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo se laca una puerta</h2><ul><li>Limpieza y desengrasado.</li><li>Lijado para abrir el poro del barniz antiguo.</li><li>Reparación de golpes y juntas.</li><li>Imprimación de agarre para lacas.</li><li>Dos manos de laca, con lijado suave entre ellas.</li></ul></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>También lacamos</h2><p>Armarios empotrados, frentes de cocina, zócalos, molduras, radiadores y muebles. Para muebles sueltos, mira también <a href=\"/pintor-muebles/\">pintor de muebles</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre lacados</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Hay que cambiar las bisagras y manillas al lacar?</summary><div class=\"pregunta__resp\"><p>No es obligatorio. Se desmontan o se protegen, aunque muchos clientes aprovechan para cambiarlas por unas a juego con el blanco.</p></div></details><details class=\"pregunta\"><summary>¿El lacado amarillea con el tiempo?</summary><div class=\"pregunta__resp\"><p>Las lacas al disolvente de baja calidad pueden amarillear. Con lacas al agua o de buena gama el blanco se mantiene mucho mejor.</p></div></details><details class=\"pregunta\"><summary>¿Se pueden lacar puertas de melamina?</summary><div class=\"pregunta__resp\"><p>Sí, con una imprimación específica para superficies lisas que asegura el agarre.</p></div></details></div></div></section>"
+}

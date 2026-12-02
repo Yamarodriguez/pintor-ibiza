@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintura ecológica",
+  "url": "/pintura-ecologica-antibacteriana/",
+  "slug": "pintura-ecologica-antibacteriana",
+  "h1": "Pintura ecológica y antibacteriana en Ibiza",
+  "entradilla": "Pintamos con <strong>pinturas ecológicas, de bajas emisiones y antibacterianas en Ibiza</strong>, para viviendas, habitaciones infantiles, clínicas, escuelas y negocios de alimentación.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintura ecológica y antibacteriana en Ibiza",
+  "metaDescripcion": "Pintura ecológica en Ibiza: pinturas al agua de bajas emisiones, cal, silicato y pinturas antibacterianas para casas, clínicas, escuelas y cocinas.",
+  "focusKeyword": "pintura ecologica ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿La pintura ecológica cubre igual que la normal?",
+      "respuesta": "Las de buena gama, sí. Algunas pinturas naturales, como la cal, necesitan más manos."
+    },
+    {
+      "pregunta": "¿Se puede dormir en la habitación el mismo día?",
+      "respuesta": "Con pinturas de bajas emisiones el olor es mínimo, pero recomendamos ventilar bien y esperar al día siguiente."
+    },
+    {
+      "pregunta": "¿La pintura antibacteriana sustituye a la limpieza?",
+      "respuesta": "No. Ayuda a mantener la superficie más higiénica, pero la limpieza habitual sigue siendo necesaria."
+    }
+  ],
+  "estado": "BORRADOR tanda-7",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pinturas que cuidan el aire de casa</h2><p>Las pinturas de interior desprenden compuestos orgánicos volátiles mientras secan. Las pinturas ecológicas y de bajas emisiones reducen ese olor y esas emisiones, y son una buena opción para dormitorios, habitaciones de bebés y espacios donde se pasa mucho tiempo.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Tipos de pintura que usamos</h2><ul><li><strong>Pinturas al agua de bajas emisiones,</strong> con certificación ecológica cuando el cliente la pide.</li><li><strong>Pinturas de cal,</strong> naturales y transpirables, muy ligadas a la tradición de la isla.</li><li><strong>Pinturas de silicato,</strong> minerales y duraderas.</li><li><strong>Pinturas antibacterianas,</strong> con aditivos que dificultan el crecimiento de bacterias en la superficie.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Dónde tiene sentido la pintura antibacteriana</h2><p>En clínicas, consultas, residencias, guarderías, cocinas profesionales y obradores. En una vivienda normal, una buena pintura lavable y antimoho suele ser suficiente.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pintura ecológica en Ibiza</h2><p>Muchas villas y alojamientos rurales de la isla buscan una construcción más natural. La cal y el silicato encajan con ese estilo y con los muros antiguos; lo explicamos en <a href=\"/encalado-casas-payesas/\">encalado de casas payesas</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pinturas ecológicas</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿La pintura ecológica cubre igual que la normal?</summary><div class=\"pregunta__resp\"><p>Las de buena gama, sí. Algunas pinturas naturales, como la cal, necesitan más manos.</p></div></details><details class=\"pregunta\"><summary>¿Se puede dormir en la habitación el mismo día?</summary><div class=\"pregunta__resp\"><p>Con pinturas de bajas emisiones el olor es mínimo, pero recomendamos ventilar bien y esperar al día siguiente.</p></div></details><details class=\"pregunta\"><summary>¿La pintura antibacteriana sustituye a la limpieza?</summary><div class=\"pregunta__resp\"><p>No. Ayuda a mantener la superficie más higiénica, pero la limpieza habitual sigue siendo necesaria.</p></div></details></div></div></section>"
+}

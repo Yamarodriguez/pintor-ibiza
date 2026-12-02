@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintura de interiores",
+  "url": "/pintores-de-interiores/",
+  "slug": "pintores-de-interiores",
+  "h1": "Pintores de interiores en Ibiza",
+  "entradilla": "Pintura de <strong>interiores en Ibiza</strong>: salones, dormitorios, cocinas, baños, pasillos y escaleras, con acabados lisos, lavables y colores a tu gusto.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintores de interiores en Ibiza: paredes y techos",
+  "metaDescripcion": "Pintores de interiores en Ibiza: preparación de paredes, pintura lavable, antimoho y colores. Salones, dormitorios, cocinas y escaleras.",
+  "focusKeyword": "pintor interiores ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Mate o satinado para las paredes de casa?",
+      "respuesta": "Mate disimula mejor las imperfecciones y queda más elegante; satinado se limpia mejor. En zonas de mucho roce compensa el satinado o un mate lavable."
+    },
+    {
+      "pregunta": "¿Cuántas manos de pintura hacen falta?",
+      "respuesta": "Normalmente dos. Si se cambia de un color oscuro a uno claro, puede hacer falta una tercera o una imprimación previa."
+    },
+    {
+      "pregunta": "¿Se puede pintar encima del papel pintado?",
+      "respuesta": "No es recomendable: el papel puede despegarse con la humedad de la pintura. Lo mejor es retirarlo, reparar la pared y pintar."
+    }
+  ],
+  "estado": "BORRADOR tanda-2",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pintar por dentro: el acabado es lo que se ve</h2><p>En interior, la diferencia entre un trabajo bueno y uno regular está en los detalles: cortes limpios entre pared y techo, paredes sin marcas de rodillo bajo la luz rasante y enchufes y rodapiés sin manchas. Preparamos cada pared antes de pintar para que el resultado sea uniforme.</p><!--foto:F132--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué pintura usamos en cada estancia</h2><ul><li><strong>Salón y dormitorios:</strong> pintura plástica mate o satinada, de buena cubrición.</li><li><strong>Cocina:</strong> pintura lavable que aguante grasa y limpiezas frecuentes.</li><li><strong>Baño:</strong> pintura antimoho, sobre todo en el techo.</li><li><strong>Pasillos y escaleras:</strong> acabado lavable, porque es donde más se rozan las paredes.</li><li><strong>Habitaciones infantiles:</strong> pinturas de bajo olor y fáciles de limpiar.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Luz de Ibiza y colores de interior</h2><p>La luz de la isla es intensa y cambia mucho de una orientación a otra. Un blanco que en una habitación al norte se ve frío, en un salón con ventanal al sur puede deslumbrar. Por eso recomendamos probar el color en la pared antes de decidir, y preferir blancos rotos o tonos arena en estancias muy luminosas.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Paredes con gotelé, grietas o pintura vieja</h2><p>Si las paredes tienen gotelé y las quieres lisas, hay que <a href=\"/quitar-gotele-alisar-paredes/\">quitarlo y alisar</a> antes de pintar. Si hay grietas, se abren y se rellenan; si la pintura vieja se despega, se rasca y se imprima. Pintar encima sin preparar es el error que más se nota a los pocos meses.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintura de interiores</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Mate o satinado para las paredes de casa?</summary><div class=\"pregunta__resp\"><p>Mate disimula mejor las imperfecciones y queda más elegante; satinado se limpia mejor. En zonas de mucho roce compensa el satinado o un mate lavable.</p></div></details><details class=\"pregunta\"><summary>¿Cuántas manos de pintura hacen falta?</summary><div class=\"pregunta__resp\"><p>Normalmente dos. Si se cambia de un color oscuro a uno claro, puede hacer falta una tercera o una imprimación previa.</p></div></details><details class=\"pregunta\"><summary>¿Se puede pintar encima del papel pintado?</summary><div class=\"pregunta__resp\"><p>No es recomendable: el papel puede despegarse con la humedad de la pintura. Lo mejor es retirarlo, reparar la pared y pintar.</p></div></details></div></div></section>"
+}

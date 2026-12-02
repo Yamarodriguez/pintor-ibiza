@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Sant Josep",
+  "url": "/sant-josep/",
+  "slug": "sant-josep",
+  "h1": "Pintor en Sant Josep de sa Talaia (San José)",
+  "entradilla": "Pintamos en <strong>Sant Josep de sa Talaia</strong>, el municipio más grande de Ibiza: villas de la costa oeste, urbanizaciones de Cala de Bou, hoteles de Platja d'en Bossa y casas de pueblo de Sant Jordi y Sant Agustí.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Sant Josep de sa Talaia (San José), Ibiza",
+  "metaDescripcion": "Pintores en Sant Josep (San José, Ibiza): villas, urbanizaciones, hoteles y casas de pueblo. Fachadas al salitre y entornos de iglesias protegidos.",
+  "focusKeyword": "pintor sant josep",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Trabajáis en las villas de la costa oeste de Sant Josep?",
+      "respuesta": "Sí: Cala Vedella, Cala Tarida, Cala Conta, Es Cubells y alrededores, por dentro y por fuera."
+    },
+    {
+      "pregunta": "¿Hay normas para pintar casas cerca de las iglesias de los pueblos?",
+      "respuesta": "Sí, los entornos de las iglesias protegidas tienen planes especiales con control estético. Antes de pintar una fachada allí hay que consultarlo con el Ayuntamiento."
+    },
+    {
+      "pregunta": "¿Hacéis mantenimiento de apartamentos turísticos en Sant Josep?",
+      "respuesta": "Sí, sobre todo en invierno, en Platja d'en Bossa y la bahía de Portmany."
+    }
+  ],
+  "estado": "BORRADOR tanda-12",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El municipio más grande y con más costa</h2><p>Sant Josep ocupa todo el suroeste de la isla, con más de 80 km de litoral y sa Talaia, el punto más alto de Ibiza (<a href=\"https://illesbalears.travel/en/ibiza/municipis/sant-josep-de-sa-talaia\">Illes Balears Travel</a>). Tiene 29.761 habitantes (<a href=\"https://www.ine.es/jaxiT3/Tabla.htm?t=2860\">INE 2025</a>) repartidos entre pueblos de interior, urbanizaciones de costa y zonas turísticas. El aeropuerto y el Parque Natural de ses Salines también están en su término.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Lo que pintamos en Sant Josep</h2><ul><li><strong>Villas en ladera</strong> con vistas al mar en Cala Vedella, Cala Tarida o Es Cubells.</li><li><strong>Urbanizaciones y comunidades</strong> de la bahía de Portmany, en Cala de Bou y Port des Torrent.</li><li><strong>Hoteles y apartamentos</strong> de Platja d'en Bossa.</li><li><strong>Casas de pueblo y adosados</strong> en Sant Jordi, Sa Carroca y Sant Josep.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pueblos con iglesia protegida</h2><p>Las iglesias de Sant Jordi, Sant Agustí, Sant Josep, Sant Francesc y Sa Revista son Bien de Interés Cultural desde 1996, y el Ayuntamiento tramita planes especiales para proteger sus entornos, con medidas de control estético de los edificios cercanos (<a href=\"https://intranet.caib.es/eboibfront/pdf/es/2024/13/1154329\">BOIB n.º 13 de 2024</a>). Si tu casa está cerca de una de estas iglesias, conviene consultar qué acabados se permiten antes de pintar la fachada.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Accesos y distancias</h2><p>Muchas villas están en caminos estrechos o de tierra, en ladera. Lo tenemos en cuenta para organizar el transporte del material, sobre todo si hay que montar andamio.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Sant Josep</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Trabajáis en las villas de la costa oeste de Sant Josep?</summary><div class=\"pregunta__resp\"><p>Sí: Cala Vedella, Cala Tarida, Cala Conta, Es Cubells y alrededores, por dentro y por fuera.</p></div></details><details class=\"pregunta\"><summary>¿Hay normas para pintar casas cerca de las iglesias de los pueblos?</summary><div class=\"pregunta__resp\"><p>Sí, los entornos de las iglesias protegidas tienen planes especiales con control estético. Antes de pintar una fachada allí hay que consultarlo con el Ayuntamiento.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis mantenimiento de apartamentos turísticos en Sant Josep?</summary><div class=\"pregunta__resp\"><p>Sí, sobre todo en invierno, en Platja d'en Bossa y la bahía de Portmany.</p></div></details></div></div></section>"
+}

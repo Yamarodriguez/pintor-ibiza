@@ -1,0 +1,32 @@
+{
+  "titulo": "Microcemento",
+  "url": "/microcemento/",
+  "slug": "microcemento",
+  "h1": "Microcemento en Ibiza",
+  "entradilla": "Aplicamos <strong>microcemento en Ibiza</strong> sobre suelos, paredes, baños, cocinas y escaleras: un revestimiento continuo de pocos milímetros, sin juntas y sin obra.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Microcemento en Ibiza: suelos, paredes y baños",
+  "metaDescripcion": "Microcemento en Ibiza para suelos, paredes, duchas, encimeras y escaleras. Revestimiento continuo sin juntas, aplicado sobre baldosa sin levantarla.",
+  "focusKeyword": "microcemento ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede poner microcemento sobre baldosa?",
+      "respuesta": "Sí. Se rellenan las juntas, se aplica una imprimación de agarre y una malla, y después el microcemento."
+    },
+    {
+      "pregunta": "¿El microcemento se agrieta?",
+      "respuesta": "Si el soporte se mueve o la aplicación no es correcta, puede fisurarse. Por eso revisamos el soporte y usamos malla donde hace falta."
+    },
+    {
+      "pregunta": "¿Se puede usar en una ducha?",
+      "respuesta": "Sí, con un sellado impermeable adecuado. Es una de las aplicaciones más habituales."
+    }
+  ],
+  "estado": "BORRADOR tanda-7",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Un acabado continuo sin hacer obra</h2><p>El microcemento es un mortero de pocos milímetros que se aplica a llana sobre el soporte existente, incluso sobre baldosa, sin levantar nada. Da superficies continuas, sin juntas, con el aspecto mineral que encaja con la arquitectura de la isla.</p><!--foto:F007--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Dónde se aplica</h2><ul><li><strong>Suelos</strong> de salones, dormitorios y terrazas cubiertas.</li><li><strong>Baños</strong>, incluido el plato de ducha de obra y las paredes.</li><li><strong>Cocinas:</strong> frentes y encimeras.</li><li><strong>Escaleras</strong> y peldaños.</li><li><strong>Muebles de obra:</strong> bancos, lavabos y estanterías.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo se aplica</h2><p>Se prepara y nivela el soporte, se coloca una malla si hace falta, se aplican varias capas de microcemento a llana con lijado entre ellas y se sella con barniz para que sea impermeable y resistente al uso.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Microcemento en exterior</h2><p>En terrazas expuestas al sol y a la lluvia hace falta un sistema específico para exterior y un buen sellado. En primera línea de mar o en zonas con mucho cambio de temperatura lo valoramos caso por caso.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre microcemento</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede poner microcemento sobre baldosa?</summary><div class=\"pregunta__resp\"><p>Sí. Se rellenan las juntas, se aplica una imprimación de agarre y una malla, y después el microcemento.</p></div></details><details class=\"pregunta\"><summary>¿El microcemento se agrieta?</summary><div class=\"pregunta__resp\"><p>Si el soporte se mueve o la aplicación no es correcta, puede fisurarse. Por eso revisamos el soporte y usamos malla donde hace falta.</p></div></details><details class=\"pregunta\"><summary>¿Se puede usar en una ducha?</summary><div class=\"pregunta__resp\"><p>Sí, con un sellado impermeable adecuado. Es una de las aplicaciones más habituales.</p></div></details></div></div></section>"
+}

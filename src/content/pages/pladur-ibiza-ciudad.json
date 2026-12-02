@@ -1,0 +1,32 @@
+{
+  "titulo": "Pladur en Ibiza ciudad",
+  "url": "/pladur-ibiza-ciudad/",
+  "slug": "pladur-ibiza-ciudad",
+  "h1": "Pladur en Ibiza ciudad",
+  "entradilla": "Montamos <strong>pladur en Ibiza ciudad</strong>: falsos techos para esconder instalaciones, tabiques para redistribuir pisos y trasdosados en locales y oficinas del centro.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pladur en Ibiza ciudad: techos, tabiques y locales",
+  "metaDescripcion": "Pladur en Ibiza ciudad: falsos techos con instalaciones, tabiques para dividir pisos, trasdosados y reformas de locales y oficinas del centro.",
+  "focusKeyword": "pladur ibiza ciudad",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede montar pladur en un piso con vecinos sin molestar mucho?",
+      "respuesta": "Sí, es de las obras más limpias y silenciosas. El ruido se concentra en el atornillado y el corte de perfiles."
+    },
+    {
+      "pregunta": "¿Hacéis falsos techos para aire acondicionado por conductos?",
+      "respuesta": "Sí, con registros para el mantenimiento de la máquina y huecos para las rejillas."
+    },
+    {
+      "pregunta": "¿Pladur en un local de alquiler que luego hay que devolver?",
+      "respuesta": "Es una buena opción porque se desmonta con facilidad al acabar el contrato."
+    }
+  ],
+  "estado": "BORRADOR tanda-17",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos que se redistribuyen</h2><p>En la ciudad, muchos pisos de varias décadas se reforman para ganar una habitación, abrir la cocina al salón o crear un vestidor. El pladur permite hacerlo sin obra de ladrillo, con poco polvo y en pocos días, algo que se agradece en un edificio con vecinos.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Falsos techos con instalaciones</h2><p>Bajar el techo de un pasillo o de un baño para pasar conductos de aire acondicionado, cableado o extracción es uno de los trabajos más habituales en pisos del centro. Dejamos registros para poder acceder a las máquinas y luego pintamos.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Locales y oficinas</h2><p>En los locales del ensanche y la Marina usamos pladur para separar zonas, crear probadores, almacenes o despachos y tapar paredes en mal estado. Se monta rápido, entre el cierre de un negocio y la apertura del siguiente.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Subir el material</h2><p>En edificios sin ascensor o en calles peatonales, las placas suben a mano. Lo tenemos en cuenta al presupuestar y cortamos las placas a medida para que pasen por la escalera.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pladur en Ibiza ciudad</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede montar pladur en un piso con vecinos sin molestar mucho?</summary><div class=\"pregunta__resp\"><p>Sí, es de las obras más limpias y silenciosas. El ruido se concentra en el atornillado y el corte de perfiles.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis falsos techos para aire acondicionado por conductos?</summary><div class=\"pregunta__resp\"><p>Sí, con registros para el mantenimiento de la máquina y huecos para las rejillas.</p></div></details><details class=\"pregunta\"><summary>¿Pladur en un local de alquiler que luego hay que devolver?</summary><div class=\"pregunta__resp\"><p>Es una buena opción porque se desmonta con facilidad al acabar el contrato.</p></div></details></div></div></section>"
+}

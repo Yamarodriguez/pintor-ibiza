@@ -1,0 +1,134 @@
+=== tratamiento-humedades-moho
+title: Tratamiento de humedades y moho en Ibiza
+h1: Tratamiento de humedades y moho en Ibiza
+entradilla: Tratamos **humedades y moho en Ibiza**: condensación en dormitorios y baños, manchas en casas cerradas en invierno y humedad que sube por los muros.
+desc: Humedades y moho en Ibiza: condensación, capilaridad y filtraciones. Diagnóstico, tratamiento antimoho y pintura adecuada para que no vuelva.
+## Humedad en una isla
+Ibiza tiene un clima húmedo, sobre todo en otoño e invierno y cerca de la costa. Muchas casas y apartamentos pasan meses cerrados, sin ventilación ni calefacción, y al abrirlos aparecen manchas negras en techos, esquinas y detrás de los armarios. Antes de pintar hay que saber qué tipo de humedad es, porque cada una se trata de forma distinta.
+## Los tres tipos de humedad
+### Condensación
+El vapor del aire se condensa en las paredes frías. Da moho negro en esquinas, techos de baño y detrás de muebles pegados a la pared. Se trata limpiando, aplicando fungicida y pintura antimoho, y mejorando la ventilación.
+### Capilaridad
+El agua del terreno sube por el muro. Se ve como una franja de manchas y salitre en la parte baja de las paredes, típica de casas antiguas de piedra y de plantas bajas. La pintura sola no la arregla: necesita tratamiento del muro y acabados transpirables.
+### Filtración
+Entra agua desde fuera por una cubierta, una terraza, una fachada agrietada o una tubería. Primero se repara el origen; después se pinta. Mira [impermeabilizaciones](/impermeabilizaciones/).
+## Cómo eliminamos el moho
+- Limpieza con producto fungicida y secado.
+- Retirada de la pintura dañada.
+- Imprimación selladora si hay manchas.
+- Dos manos de pintura antimoho.
+## Casas cerradas en invierno
+Si tu casa pasa el invierno vacía, ventilar de vez en cuando o dejar un deshumidificador reduce mucho el moho. Al empezar la temporada, el repaso de pintura entra en el [mantenimiento entre temporadas](/mantenimiento-pintura-temporada/).
+## Preguntas sobre humedades
+?? ¿Por qué vuelve el moho después de pintar?
+Porque se pintó encima sin eliminar el hongo o porque la causa, normalmente la condensación, sigue ahí. Hay que tratar el moho y reducir la humedad del aire.
+?? ¿Cómo sé si mi humedad es de condensación o de filtración?
+La condensación aparece en esquinas y zonas frías y empeora en invierno; la filtración suele seguir un patrón ligado a la lluvia o a una tubería. Al verla te lo decimos.
+?? ¿Sirve la pintura antihumedad para todo?
+No. Ayuda con la condensación, pero no frena una filtración ni la humedad que sube del suelo.
+
+=== impermeabilizaciones
+title: Impermeabilizaciones en Ibiza: cubiertas y terrazas
+h1: Impermeabilizaciones en Ibiza
+entradilla: **Impermeabilizamos cubiertas, terrazas, azoteas y fachadas en Ibiza** con membranas líquidas y revestimientos que frenan las filtraciones de las lluvias de otoño.
+desc: Impermeabilización de cubiertas planas, terrazas, azoteas y fachadas en Ibiza con membranas líquidas. Reparación de filtraciones antes de pintar.
+## Las lluvias de otoño encuentran las grietas
+En Ibiza llueve poco, pero cuando llueve suele hacerlo con fuerza. Una cubierta plana con fisuras o una terraza con la junta abierta pueden pasar todo el verano sin dar problemas y empezar a filtrar con la primera tormenta. Muchas casas de la isla tienen cubierta plana y terrazas transitables, así que es un trabajo frecuente.
+@foto:F002
+## Qué impermeabilizamos
+- **Cubiertas planas y azoteas,** transitables o no.
+- **Terrazas sobre viviendas.**
+- **Fachadas** con fisuras, con revestimientos elásticos.
+- **Muros de contención y jardineras.**
+- **Depósitos y aljibes,** con productos aptos.
+## Cómo se hace
+Limpiamos, reparamos fisuras y juntas, reforzamos con malla los puntos críticos como sumideros, encuentros con muros o chimeneas, y aplicamos una membrana líquida en varias capas. En cubiertas no transitables, un acabado blanco reflectante ayuda además a reducir el calor de la vivienda.
+## Antes de pintar el techo
+Si tienes manchas en el techo bajo una terraza o cubierta, primero hay que impermeabilizar arriba. Pintar la mancha sin cortar el agua no sirve. Después se trata y se pinta el techo; mira [humedades y moho](/tratamiento-humedades-moho/).
+## Preguntas sobre impermeabilizaciones
+?? ¿Cuándo conviene impermeabilizar una cubierta en Ibiza?
+A finales del verano o al comienzo del otoño, con tiempo seco y antes de las primeras lluvias fuertes.
+?? ¿Se puede impermeabilizar una terraza sin levantar las baldosas?
+Sí, con membranas transparentes o con sistemas que se aplican sobre la baldosa, si está bien adherida. Si no, hay que levantarla.
+?? ¿Una pintura impermeabilizante es lo mismo que una membrana?
+No. La membrana líquida forma una capa más gruesa y elástica. Las pinturas impermeables sirven para fachadas y zonas sin agua estancada.
+
+=== pintar-reparar-grietas
+title: Reparar grietas y pintar en Ibiza
+h1: Reparar grietas y pintar en Ibiza
+entradilla: **Reparamos grietas y fisuras en paredes, techos y fachadas de Ibiza** antes de pintar, para que no vuelvan a aparecer a los pocos meses.
+desc: Reparar grietas en paredes, techos y fachadas en Ibiza: abrir, sellar, armar con malla y pintar. Cuándo una grieta es estética y cuándo hay que revisarla.
+## No todas las grietas son iguales
+Una fisura fina en el yeso por la retracción del material no tiene nada que ver con una grieta que crece o se abre en diagonal desde una ventana. Las primeras se reparan y se pintan; las segundas pueden indicar un movimiento de la estructura y conviene que las revise un técnico antes de taparlas.
+@foto:F126
+## Cómo reparamos una grieta
+- Abrimos la grieta en V para eliminar el material suelto.
+- Limpiamos el polvo y aplicamos una imprimación.
+- Rellenamos con masilla elástica o mortero, según dónde esté.
+- En grietas que se repiten, armamos con malla o cinta de refuerzo.
+- Lijamos, igualamos la textura y pintamos.
+## Grietas en fachada
+En exterior, una grieta deja pasar el agua de lluvia y acaba causando humedades dentro. Después de sellarla, recomendamos un revestimiento elástico en las zonas con fisuras. Lo explicamos en [fachadas](/pintores-de-fachadas/).
+## Grietas en techos de pladur y escayola
+En techos de pladur, las grietas suelen aparecer en las juntas entre placas. Se abren, se encintan de nuevo y se emplastecen. En escayola, si hay una zona hueca, hay que fijarla antes de reparar.
+## Preguntas sobre grietas
+?? ¿Una grieta en diagonal es peligrosa?
+No siempre, pero las diagonales desde esquinas de puertas y ventanas, o las que crecen con el tiempo, deben verlas un técnico antes de taparlas.
+?? ¿Por qué vuelve a salir la grieta después de pintar?
+Porque solo se rellenó en superficie o porque la pared sigue moviéndose. Abrirla, rellenarla bien y armarla con malla reduce mucho que vuelva.
+?? ¿Se puede reparar una grieta sin pintar toda la pared?
+Se puede, pero suele notarse el parche. Para que no se vea, se pinta al menos el paño entero de pared.
+
+=== pladur
+title: Pladur en Ibiza: tabiques, techos y trasdosados
+h1: Pladur en Ibiza: tabiques, techos y trasdosados
+entradilla: Montamos **pladur en Ibiza**: tabiques, falsos techos, trasdosados con aislamiento, armarios y muebles de obra, con el acabado listo para pintar.
+desc: Pladur en Ibiza: tabiques, falsos techos, trasdosados, armarios y estanterías de placa de yeso. Montaje, juntas, emplastecido y pintura incluida.
+## Reformar sin obra pesada
+El pladur o placa de yeso laminado permite dividir espacios, bajar techos, esconder instalaciones o aislar una pared sin ladrillo ni escombros. Es rápido, limpio y deja la superficie lista para pintar.
+@foto:F006
+## Qué hacemos con pladur
+- **Tabiques** para dividir una habitación o crear un vestidor.
+- **Falsos techos** para esconder instalaciones, colocar focos o mejorar el aislamiento acústico.
+- **Trasdosados** con aislamiento en paredes frías o con humedad de condensación.
+- **Armarios, hornacinas y estanterías de obra.**
+- **Placa hidrófuga** en baños y cocinas.
+## Pladur y humedad en Ibiza
+En zonas húmedas o cerca del mar usamos placa hidrófuga y perfilería protegida contra la corrosión. En baños y cocinas, la placa verde resistente a la humedad es imprescindible.
+## Del montaje a la pintura
+Montamos la estructura, atornillamos las placas, encintamos y emplastecemos las juntas, lijamos y pintamos. Al hacer todo el mismo equipo, el resultado final es más limpio.
+## Pladur por municipio
+Tenemos página de pladur para cada municipio de la isla.
+## Preguntas sobre pladur
+?? ¿El pladur aísla del ruido?
+Con lana mineral dentro y doble placa, sí, bastante. Un tabique de una sola placa sin aislamiento aísla poco.
+?? ¿Se pueden colgar muebles en una pared de pladur?
+Sí, con tacos específicos para placa o reforzando la estructura por dentro en el punto donde irá el mueble.
+?? ¿Qué diferencia hay entre pladur y escayola?
+El pladur son placas atornilladas a una estructura; la escayola es yeso moldeado. La escayola se usa más en molduras y techos decorativos. Mira [escayolista](/escayolista/).
+
+=== escayolista
+title: Escayolista en Ibiza: techos y molduras de escayola
+h1: Escayolista en Ibiza: techos y molduras de escayola
+entradilla: Trabajos de **escayola en Ibiza**: falsos techos, molduras, cornisas, foseados para luz indirecta y reparación de techos de escayola antiguos.
+desc: Escayolista en Ibiza: falsos techos, molduras, cornisas, foseados para luz indirecta y reparación de escayola antigua. Acabado listo para pintar.
+## La escayola, para el detalle
+Donde el pladur es práctico, la escayola es decorativa. Se usa en molduras de techo, cornisas, rosetones y foseados que esconden una tira de luz indirecta. En casas antiguas, muchos techos son de placas de escayola que con los años se agrietan o se descuelgan.
+@foto:F126
+## Trabajos de escayola
+- **Falsos techos** de placa lisa o desmontable.
+- **Molduras y cornisas** en el encuentro de pared y techo.
+- **Foseados** para iluminación indirecta.
+- **Rosetones** y piezas decorativas.
+- **Reparación** de techos agrietados, placas sueltas y molduras rotas.
+## Escayola en casas antiguas de Ibiza
+En pisos y casas de varias décadas es habitual encontrar techos de escayola con manchas de antiguas filtraciones o grietas en las juntas. Antes de pintar, fijamos las placas sueltas, sellamos las manchas y reparamos las juntas.
+## Escayola por municipio
+Tenemos página de escayola para cada municipio de la isla.
+## Preguntas sobre escayola
+?? ¿Se puede arreglar una moldura rota sin cambiarla entera?
+Sí. Se reconstruye la parte dañada con escayola y se le da la forma del resto, o se sustituye solo el tramo afectado.
+?? ¿Qué pintura lleva un techo de escayola?
+Primero una imprimación selladora, porque la escayola absorbe mucho, y después pintura plástica mate para techos.
+?? ¿Un techo de escayola que se ha caído en parte se puede reparar?
+Sí, si la estructura que lo sujeta está bien. Se revisan los anclajes y se repone la parte caída.

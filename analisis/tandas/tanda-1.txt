@@ -1,0 +1,169 @@
+=== home
+title: Pintor en Ibiza | Casas, villas, fachadas y comunidades
+h1: Pintor en Ibiza: casas, villas, fachadas y comunidades
+entradilla: Somos **pintores en Ibiza** y trabajamos en los cinco municipios de la isla: pisos, casas payesas, villas, apartamentos turísticos, locales y comunidades. El presupuesto es gratis y sin compromiso.
+desc: Pintores en Ibiza para pisos, casas payesas, villas, hoteles, locales y comunidades. Fachadas, encalado, pladur y escayola. Presupuesto gratis.
+## Pintores en Ibiza para viviendas, villas y negocios
+Pintamos interiores y exteriores en toda la isla: desde un piso en Ibiza ciudad hasta una villa en Sant Josep o una casa payesa en Sant Llorenç. Nos encargamos del trabajo completo: protegemos suelos y muebles, preparamos las superficies, aplicamos la pintura adecuada a cada soporte y dejamos la casa limpia.
+Además de pintar, hacemos alisados, lacados, escayola, pladur, impermeabilizaciones, tratamiento de humedades y pequeñas reformas. Así, si el trabajo necesita algo más que pintura, no tienes que buscar a otro gremio.
+## Qué pintamos
+@servicios
+## Pintar en una isla: lo que cambia en Ibiza
+Pintar en Ibiza no es igual que pintar en la península. Hay cuatro cosas que tenemos en cuenta en cada presupuesto:
+- **El salitre y el sol.** Cerca del mar la sal ataca la pintura, la madera y el metal, y el sol del verano quema los colores. En exteriores usamos pinturas y barnices pensados para ese desgaste y preparamos bien el soporte antes de pintar.
+- **La cal de las casas payesas.** Muchas casas tradicionales de la isla llevan muros encalados que necesitan respirar. Sobre la cal no vale cualquier pintura plástica: hay que seguir con cal o con una pintura transpirable compatible.
+- **La temporada turística.** En verano hay ayuntamientos que limitan las obras molestas cerca de hoteles y zonas turísticas. Por eso conviene pintar fachadas, villas y apartamentos entre octubre y mayo.
+- **El material llega en barco.** Planificamos el pedido de pintura de cada obra para no perder días esperando material.
+## Precio de un pintor en Ibiza
+@precios:vivienda
+El precio final depende de los metros de pared, del estado de las superficies y del acabado. En la página de [precios de pintura en Ibiza](/precio/) tienes más detalle, y en [cuánto cobra un pintor](/cuanto-cobra-un-pintor/) explicamos la diferencia entre cobrar por hora, por día o por metro.
+@formulario
+## Trabajamos en toda la isla
+Vamos a los cinco municipios de Ibiza: Eivissa, Santa Eulària des Riu, Sant Josep de sa Talaia, Sant Antoni de Portmany y Sant Joan de Labritja. Cada zona tiene su página con el tipo de vivienda más habitual y lo que conviene saber antes de pintar allí.
+@zonas
+## Cómo trabajamos
+### 1. Nos cuentas el trabajo
+Por el formulario nos dices qué hay que pintar, en qué zona de la isla y para cuándo. Si nos mandas fotos, el presupuesto sale más ajustado.
+### 2. Vemos la obra y te damos el presupuesto
+Medimos, miramos el estado de paredes y techos y te explicamos qué hace falta. El presupuesto llega por escrito y detallado por partidas.
+### 3. Preparamos antes de pintar
+Tapamos suelos y muebles, reparamos grietas y desconchones, lijamos y aplicamos imprimación donde haga falta. De esta preparación depende cuánto dura la pintura.
+### 4. Pintamos y lo dejamos limpio
+Aplicamos las manos necesarias, revisamos el acabado contigo y retiramos protecciones y restos antes de irnos.
+## Preguntas frecuentes sobre pintores en Ibiza
+?? ¿En qué zonas de Ibiza trabajáis?
+En toda la isla: Ibiza ciudad, Santa Eulària, Sant Josep, Sant Antoni y Sant Joan, incluidas las urbanizaciones y las casas aisladas del campo. Mira la lista de [zonas](/zonas/).
+?? ¿Pintáis villas y casas de alquiler turístico entre temporadas?
+Sí. Es uno de los trabajos más habituales en la isla: se pinta en invierno o en primavera para que la casa esté lista antes de los primeros huéspedes. Lo explicamos en [mantenimiento entre temporadas](/mantenimiento-pintura-temporada/).
+?? ¿Qué pintura conviene en una casa cerca del mar?
+En exterior, una pintura de fachada resistente a la sal y a los rayos UV, o un revestimiento elástico si hay fisuras. En carpintería y metal, esmaltes y barnices para exterior. Lo decidimos al ver el soporte.
+?? ¿Se puede pintar sobre una pared encalada?
+Depende. La cal deja respirar el muro y muchas pinturas plásticas se despegan sobre ella. Lo habitual es seguir con cal o usar una pintura de silicato o transpirable. Lo contamos en [encalado de casas payesas](/encalado-casas-payesas/).
+?? ¿El presupuesto tiene algún coste?
+No. El presupuesto es gratis y sin compromiso. Puedes pedirlo desde la página de [presupuesto](/presupuesto/).
+
+=== precio
+title: Precio de pintor en Ibiza: m², pisos y fachadas
+h1: Precio de pintor en Ibiza
+entradilla: Precios orientativos de pintura en Ibiza por metro cuadrado, por vivienda y por tipo de trabajo, **IVA no incluido**. Para tu caso concreto, el presupuesto es gratis.
+desc: Cuánto cuesta pintar en Ibiza: precio por m² de pared, pisos según tamaño, fachadas, gotelé, pladur y lacados. Precios orientativos sin IVA.
+## Precio de pintar un piso o una casa en Ibiza
+@precios:vivienda
+Estos importes son para una vivienda con paredes en buen estado, pintura plástica en dos manos y colores claros. Si hay que reparar, alisar o cambiar de un color oscuro a uno claro, el precio sube.
+## Precio por hora y por día
+@precios:pintor
+Por horas solo compensa en trabajos pequeños o difíciles de medir. Para una vivienda completa, el precio cerrado por partidas es más claro para ti y para nosotros.
+## Precio de otros trabajos
+@precios:trabajos
+## Por qué pintar en Ibiza cuesta más que en la península
+No es una impresión: el sector de la construcción de la isla lo lleva diciendo años. Las asociaciones de constructores de Ibiza y Formentera hablaban en 2026 de subidas de costes del 30 al 35 % por los recargos de las navieras y del combustible ([La Voz de Ibiza, marzo de 2026](https://lavozdeibiza.com/actualidad/la-incertidumbre-en-la-construccion-amenaza-nuevas-obras-en-ibiza-nadie-quiere-pillarse-los-dedos/)). A eso se suma el coste de la vivienda para los propios trabajadores y la alta demanda en los meses previos a la temporada.
+## Qué hace subir o bajar el precio
+- **El estado de las paredes.** Grietas, humedades, gotelé o pintura vieja que se despega piden preparación antes de pintar.
+- **Los metros reales de pared.** No es lo mismo un piso diáfano que uno con muchas habitaciones, pasillos y techos altos.
+- **El tipo de pintura.** Plástica, antimoho, cal, silicato, esmalte o barniz no cuestan lo mismo ni se aplican igual.
+- **La altura y el acceso.** En fachadas y techos altos hay que sumar andamio, plataforma o trabajos verticales.
+- **La fecha.** De marzo a mayo la demanda se dispara por la llegada de la temporada; con margen es más fácil encajar la obra.
+## Qué incluye nuestro precio
+Protección de suelos y muebles, reparación de pequeñas grietas, la pintura y su aplicación, y la limpieza final. Si hace falta algo más, como alisar, quitar gotelé o tratar humedades, lo verás en una partida aparte del presupuesto.
+## Preguntas sobre el precio de pintar en Ibiza
+?? ¿Los precios llevan IVA?
+No. Todos los precios de esta página son orientativos y sin IVA. En el presupuesto verás la base y el IVA por separado.
+?? ¿Se cobra por metro de suelo o por metro de pared?
+Para orientar se habla de metros de vivienda, pero el cálculo real se hace por metros de pared y techo pintados. Lo explicamos en [cuánto cobra un pintor](/cuanto-cobra-un-pintor/).
+?? ¿El andamio de una fachada va incluido?
+No suele ir dentro del precio por metro. Depende de la altura, del acceso y de si hay que ocupar la vía pública, así que se presupuesta aparte.
+?? ¿Es más barato pintar en invierno?
+La pintura cuesta lo mismo, pero en invierno hay más disponibilidad y se puede ajustar mejor la fecha. En primavera, con la temporada encima, hay mucha más demanda.
+
+=== cuanto-cobra-un-pintor
+title: ¿Cuánto cobra un pintor en Ibiza? Por hora, día y m²
+h1: ¿Cuánto cobra un pintor en Ibiza?
+entradilla: Un pintor puede cobrar **por hora, por jornada, por metro cuadrado o por obra cerrada**. Aquí explicamos cuándo se usa cada forma y cómo comparar presupuestos en Ibiza.
+desc: Qué cobra un pintor en Ibiza por hora, por jornada y por metro cuadrado, y cómo comparar presupuestos sin llevarte sorpresas. Precios sin IVA.
+## Las cuatro formas de cobrar de un pintor
+### Por hora
+Se usa en arreglos pequeños: retocar una pared, pintar una puerta o reparar un desconchón. Es sencillo, pero no sabes el total hasta que se acaba.
+### Por jornada
+Habitual cuando el trabajo es variado y difícil de medir, como un repaso general de un apartamento entre temporadas. Conviene pactar cuántas jornadas se calculan.
+### Por metro cuadrado
+Es la forma más usada para paredes, techos y fachadas. Lo importante es saber si se habla de metros de pared o de metros de suelo, porque no tienen nada que ver.
+### Por obra cerrada
+El precio total de un trabajo definido, desglosado por partidas. Es lo que solemos dar nosotros para una vivienda o una fachada: sabes desde el principio lo que vas a pagar.
+## Precio orientativo de un pintor en Ibiza
+@precios:pintor
+## Metro de suelo o metro de pared: la trampa más habitual
+Un piso de 90 m² de suelo tiene bastantes más metros de pared y techo. Cuanto más compartimentado está, más metros pintados salen. Por eso dos presupuestos «por metro» pueden parecer muy distintos y estar hablando de cosas diferentes. Pregunta siempre sobre qué superficie se calcula.
+## Cómo comparar dos presupuestos de pintura
+- **Que digan qué superficies incluyen:** paredes, techos, puertas, rodapiés y radiadores.
+- **Que indiquen la pintura:** tipo, marca o gama, y número de manos.
+- **Que detallen la preparación:** reparar grietas, lijar, imprimar o alisar.
+- **Que digan si llevan IVA** y si incluyen protecciones, limpieza y retirada de restos.
+- **Que fijen una fecha aproximada**, sobre todo si la obra cae en primavera, antes de la temporada.
+## Por qué en Ibiza la hora sale más cara
+El coste de vida de la isla, el traslado de material en barco y la falta de mano de obra en los meses de más trabajo empujan los precios hacia arriba. No es raro que un pintor de la isla cobre más por hora que uno de la península por el mismo trabajo.
+## Dudas sobre lo que cobra un pintor
+?? ¿Cuánto cobra un pintor en Ibiza por pintar una habitación?
+Depende del tamaño, del estado de las paredes y de si se pinta el techo. Una habitación normal suele presupuestarse como trabajo cerrado; pídenos [presupuesto](/presupuesto/) con las medidas y te damos la cifra.
+?? ¿Qué es mejor, pagar por horas o por obra cerrada?
+Para una vivienda o una fachada, por obra cerrada: sabes el total desde el principio. Por horas solo tiene sentido en arreglos pequeños.
+?? ¿El pintor pone la pintura o la compro yo?
+Lo normal es que la ponga el pintor y vaya incluida en el presupuesto. Si quieres un color o una marca concreta, nos lo dices y lo incluimos.
+?? ¿Por qué dos pintores dan precios tan distintos por el mismo piso?
+Casi siempre porque no presupuestan lo mismo: uno cuenta paredes y techos y otro solo paredes, uno incluye reparar grietas y otro no, o usan pinturas de gamas distintas. Compara partida por partida.
+
+=== empresa
+title: Empresa de pintores en Ibiza
+h1: Empresa de pintores en Ibiza
+entradilla: Somos una empresa de pintura que trabaja en toda la isla de Ibiza, para particulares, propietarios de villas, comunidades y negocios.
+desc: Quiénes somos: empresa de pintores en Ibiza para particulares, villas, alojamientos turísticos, comunidades y negocios. Cómo trabajamos y dónde.
+## Quiénes somos
+[PENDIENTE: nombre comercial, desde cuándo trabajáis en Ibiza, cuántas personas forman el equipo y dónde tenéis la base.]
+Trabajamos en los cinco municipios de la isla, en viviendas habituales, segundas residencias, villas de alquiler, apartamentos turísticos, locales, oficinas y comunidades de propietarios.
+@foto:F009
+## Qué hacemos
+Pintura de interiores y exteriores, fachadas, encalado de casas payesas, lacados y barnices, alisado de paredes, escayola, pladur, impermeabilizaciones y tratamiento de humedades. Puedes ver todos los trabajos en [servicios de pintura](/servicios-pintura/).
+## Cómo trabajamos
+- **Presupuesto por escrito y por partidas**, para que sepas qué pagas en cada cosa.
+- **Preparación antes de pintar:** reparar, lijar e imprimar es lo que hace que la pintura dure.
+- **Protección y limpieza:** tapamos suelos y muebles y dejamos la casa como estaba.
+- **Fechas pensadas para la isla:** proponemos hacer los exteriores y las casas de alquiler fuera de temporada.
+## Para propietarios que no viven en la isla
+Muchas villas y casas de Ibiza tienen dueños que pasan aquí solo parte del año. Podemos coordinar el trabajo con la persona que te lleva la casa y enviarte fotos del avance. [PENDIENTE: confirmar que ofrecéis este servicio y en qué idiomas atendéis.]
+## Datos de la empresa
+[PENDIENTE: razón social, NIF, dirección, teléfono, email, horario y seguro de responsabilidad civil si lo tenéis.]
+## Preguntas sobre nuestra empresa
+?? ¿Trabajáis para particulares y para empresas?
+Sí. Pintamos viviendas de particulares y también locales, oficinas, hoteles y comunidades de propietarios.
+?? ¿Podéis trabajar si el propietario no está en Ibiza?
+Sí, coordinando el acceso con quien lleve la casa. Te mantenemos informado durante la obra.
+?? ¿Hacéis también pequeñas reparaciones antes de pintar?
+Sí: grietas, desconchones, humedades, alisados y pequeños trabajos de escayola o pladur, para que no tengas que llamar a otro gremio.
+
+=== servicios-pintura
+title: Servicios de pintura en Ibiza: interior, exterior y más
+h1: Servicios de pintura en Ibiza
+entradilla: Todos nuestros trabajos de pintura en Ibiza, agrupados por tipo: viviendas, alojamientos turísticos, edificios y empresas, acabados, reparaciones y carpintería.
+desc: Lista completa de servicios de pintura en Ibiza: pisos, casas payesas, villas, hoteles, fachadas, comunidades, lacados, estucos, pladur y humedades.
+## Elige el servicio que necesitas
+Cada servicio tiene su página con lo que incluye, cómo lo hacemos y las dudas más habituales. Si tu trabajo mezcla varios, por ejemplo alisar y pintar un piso o reparar y pintar una fachada, lo presupuestamos todo junto.
+### Viviendas
+Pintura de [pisos](/pintor-piso/), [casas y chalets](/casas/), [interiores](/pintores-de-interiores/), [paredes y techos](/pintor-de-paredes-y-techos/) y [baños](/pintar-bano/), con trato directo para [particulares](/pintores-particulares/).
+### Ibiza: turismo y casa payesa
+Los trabajos propios de la isla: [encalado de casas payesas](/encalado-casas-payesas/), [villas y casas de alquiler turístico](/pintor-villas-alquiler-turistico/), [hoteles y apartamentos](/pintor-hoteles-apartamentos-turisticos/), [carpintería exterior expuesta al salitre](/pintura-barcos-carpinteria-exterior/) y [mantenimiento entre temporadas](/mantenimiento-pintura-temporada/).
+### Edificios y empresas
+[Comunidades de propietarios](/pintores-para-comunidades/), [fachadas](/pintores-de-fachadas/), [exteriores](/pintura-de-exteriores/), [locales y oficinas](/pintores-para-empresas/), [pintura industrial](/pintores-industriales/) y [suelos epoxi para garajes](/suelos-epoxi-garajes/).
+### Acabados y decoración
+[Quitar gotelé y alisar](/quitar-gotele-alisar-paredes/), [estucos](/pintura-decorativa-estucos/), [papel pintado](/empapelado-papel-pintado/), [barnizado](/barnizado-de-madera/), [lacados](/lacados/), [microcemento](/microcemento/), [pintura ecológica](/pintura-ecologica-antibacteriana/), [murales](/pintor-mural/) y [diseño 3D](/diseno-3d/).
+### Reparación y especialidades
+[Humedades y moho](/tratamiento-humedades-moho/), [impermeabilizaciones](/impermeabilizaciones/), [grietas](/pintar-reparar-grietas/), [pladur](/pladur/), [escayola](/escayolista/) y [piscinas](/pintor-piscinas/).
+### Carpintería, metal y pequeños trabajos
+[Muebles](/pintor-muebles/), [puertas](/pintar-puerta/), [portones](/pintar-porton/), [rejas](/pintar-rejas/), [barandillas](/pintar-barandilla/), [suelos](/pintar-suelo/) y [molduras y zócalos](/pintar-molduras-zocalos/). También hacemos [reformas](/remodelaciones-reformas-proyectos/).
+## Interior o exterior: qué cambia
+En interior manda el acabado: que la pintura sea lavable, que no amarillee y que cubra bien. En exterior manda la resistencia, y en Ibiza eso significa aguantar el sol, la lluvia de otoño y, cerca del mar, el salitre. Por eso no usamos la misma pintura en un dormitorio que en una fachada de Talamanca o en la barandilla de una terraza en Cala de Bou.
+## Preguntas sobre nuestros servicios
+?? ¿Podéis hacer varios servicios en la misma obra?
+Sí. Es lo más habitual: reparar, alisar y pintar, o lacar puertas a la vez que se pinta la casa. Va todo en un mismo presupuesto.
+?? ¿Qué servicio pido si no sé qué necesita mi pared?
+Pide presupuesto y cuéntanos qué ves: manchas, grietas, pintura que se cae o moho. Al verlo te decimos qué trabajo hace falta.
+?? ¿Pintáis también exteriores de madera y metal?
+Sí: puertas, contraventanas, pérgolas, rejas y barandillas, con esmaltes y barnices para exterior. Mira [carpintería exterior y salitre](/pintura-barcos-carpinteria-exterior/).

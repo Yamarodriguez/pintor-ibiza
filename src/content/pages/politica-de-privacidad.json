@@ -1,0 +1,17 @@
+{
+  "titulo": "Política de privacidad",
+  "url": "/politica-de-privacidad/",
+  "slug": "politica-de-privacidad",
+  "h1": "Política de privacidad",
+  "entradilla": "",
+  "cta": null,
+  "hero": null,
+  "metaTitulo": "Política de privacidad - Pintor Ibiza",
+  "metaDescripcion": "Cómo trata pintor-ibiza.com los datos que envías por el formulario de presupuesto: finalidad, base legal, plazos, destinatarios y derechos.",
+  "focusKeyword": "",
+  "imagenPrincipal": null,
+  "faq": [],
+  "estado": "BORRADOR tanda-20-legales",
+  "noindex": true,
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Responsable del tratamiento</h2><p>[PENDIENTE: razón social, NIF, dirección y email de contacto para privacidad.]</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué datos tratamos</h2><p>Los que nos envías por el formulario: nombre, email, teléfono (si lo das), localidad y la descripción del trabajo. No pedimos más datos de los necesarios para responderte.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Para qué los usamos</h2><p>Para responder a tu consulta y prepararte el presupuesto que nos pides. No los usamos para enviarte publicidad ni los cedemos a terceros para ese fin.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Base legal</h2><p>La aplicación de medidas precontractuales a petición tuya (artículo 6.1.b del Reglamento General de Protección de Datos, RGPD) y tu consentimiento al enviar el formulario (artículo 6.1.a).</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cuánto tiempo los guardamos</h2><p>Mientras se tramita tu consulta y, si contratas el trabajo, durante la relación comercial y los plazos que exige la ley. [PENDIENTE: plazo concreto si no hay contratación, por ejemplo 12 meses.]</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Quién más los trata</h2><ul><li><strong>Web3Forms</strong>, el servicio que recibe el formulario y lo reenvía a nuestro email. [PENDIENTE: revisar su política y si implica transferencia internacional de datos.]</li><li><strong>Netlify</strong>, el proveedor que aloja la web. [PENDIENTE: revisar su política y las garantías de transferencia internacional.]</li><li>[PENDIENTE: proveedor de correo electrónico.]</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Tus derechos</h2><p>Puedes pedir acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad de tus datos, y retirar tu consentimiento, escribiendo a [PENDIENTE: email]. Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p></div></div></section>"
+}

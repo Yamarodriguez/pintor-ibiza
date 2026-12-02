@@ -1,0 +1,17 @@
+{
+  "name": "pintor-ibiza",
+  "version": "1.0.0",
+  "description": "pintor-ibiza.com — web estática en Astro (plantilla de pintor-valencia.com)",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/indexnow.mjs",
+    "preview": "astro preview"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/space-grotesk": "^5.3.0",
+    "astro": "^7.2.4"
+  },
+  "type": "module"
+}

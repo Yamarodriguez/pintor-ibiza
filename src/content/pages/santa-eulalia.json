@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Santa Eulalia",
+  "url": "/santa-eulalia/",
+  "slug": "santa-eulalia",
+  "h1": "Pintor en Santa Eulalia (Santa Eulària des Riu)",
+  "entradilla": "Pintamos en <strong>Santa Eulària des Riu</strong>: pisos y comercios del pueblo, villas y urbanizaciones de la costa, casas payesas del interior y apartamentos de Es Canar y Cala Llonga.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Santa Eulalia (Santa Eulària des Riu), Ibiza",
+  "metaDescripcion": "Pintores en Santa Eulalia (Santa Eulària des Riu, Ibiza): pisos, villas, urbanizaciones, casas payesas y apartamentos. Normas de obras en zona turística.",
+  "focusKeyword": "pintor santa eulalia",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Qué colores puedo usar en una casa de campo de Santa Eulària?",
+      "respuesta": "Según lo publicado, en suelo rústico se exigen colores tradicionales como el blanco, el ocre o los tonos tierra. Confírmalo con Urbanismo antes de elegir."
+    },
+    {
+      "pregunta": "¿Puedo pintar la fachada en verano si estoy cerca de un hotel?",
+      "respuesta": "Si estás en la zona A de la ordenanza de obras en época turística, no. Hay que hacerlo antes de mayo o después de la temporada."
+    },
+    {
+      "pregunta": "¿Trabajáis en el pueblo de Santa Eulària y en las urbanizaciones?",
+      "respuesta": "Sí, en todo el municipio: el pueblo, las urbanizaciones de costa y las parroquias de interior."
+    }
+  ],
+  "estado": "BORRADOR tanda-13",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El segundo municipio de la isla</h2><p>Santa Eulària tiene 42.479 habitantes (<a href=\"https://www.ine.es/jaxiT3/Tabla.htm?t=2860\">INE 2025</a>) y reúne realidades muy distintas: el pueblo, con su paseo marítimo y el único río de las Baleares (<a href=\"https://visitsantaeulalia.com/es/pueblos-y-patrimonio/pueblos/santa-eularia\">Visit Santa Eulalia</a>); los barrios residenciales pegados a Ibiza ciudad, como Jesús y Puig d'en Valls; pueblos de interior como Santa Gertrudis y Sant Carles, y zonas turísticas de costa.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Colores tradicionales en suelo rústico</h2><p>La prensa local ha informado de expedientes del Ayuntamiento a casas de suelo rústico pintadas fuera de los colores que exige el planeamiento insular, que según esa información son el blanco, el ocre o los tonos tierra (<a href=\"https://www.periodicodeibiza.es/pitiusas/ibiza/2013/06/23/102173/santa-eularia-obligado-repintar-tres-casas-los-colores-tradicionales.html\">Periódico de Ibiza, 2013</a>). Si tu casa está en el campo, consulta el color permitido antes de pintar la fachada.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Obras en zona turística</h2><p>Santa Eulària tiene una ordenanza que paraliza las obras molestas en época turística. Su zona A incluye lo que está a menos de 50 metros de alojamientos o zonas de ocio turístico y toda la urbanización de Roca Llisa (<a href=\"https://www.santaeulariadesriu.com/images/02_documentacion/2022_modificacio_puntual_ordenanca_reguladora_normativa_paralitzacio_obres_epoca_turistica.pdf\">ordenanza municipal</a>). En esas zonas, las fachadas se pintan fuera de temporada.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Lo que pintamos en el municipio</h2><ul><li>Pisos y locales del pueblo y del paseo.</li><li>Villas y chalets de las urbanizaciones de costa.</li><li>Casas payesas del interior, a menudo encaladas.</li><li>Apartamentos y hoteles de Es Canar y Cala Llonga.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Santa Eulalia</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Qué colores puedo usar en una casa de campo de Santa Eulària?</summary><div class=\"pregunta__resp\"><p>Según lo publicado, en suelo rústico se exigen colores tradicionales como el blanco, el ocre o los tonos tierra. Confírmalo con Urbanismo antes de elegir.</p></div></details><details class=\"pregunta\"><summary>¿Puedo pintar la fachada en verano si estoy cerca de un hotel?</summary><div class=\"pregunta__resp\"><p>Si estás en la zona A de la ordenanza de obras en época turística, no. Hay que hacerlo antes de mayo o después de la temporada.</p></div></details><details class=\"pregunta\"><summary>¿Trabajáis en el pueblo de Santa Eulària y en las urbanizaciones?</summary><div class=\"pregunta__resp\"><p>Sí, en todo el municipio: el pueblo, las urbanizaciones de costa y las parroquias de interior.</p></div></details></div></div></section>"
+}

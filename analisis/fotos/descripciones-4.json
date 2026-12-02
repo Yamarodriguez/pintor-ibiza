@@ -1,0 +1,911 @@
+[
+ {
+  "id": "F313",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS LLOMBAI",
+  "aviso": "Texto visible con nombre de localidad valenciana: LLOMBAI"
+ },
+ {
+  "id": "F314",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MALILLA",
+  "aviso": "Texto visible con nombre de localidad valenciana: MALILLA"
+ },
+ {
+  "id": "F315",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MALVARROSA",
+  "aviso": "Texto visible con nombre de localidad valenciana: MALVARROSA"
+ },
+ {
+  "id": "F316",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MANISES",
+  "aviso": "Texto visible con nombre de localidad valenciana: MANISES"
+ },
+ {
+  "id": "F317",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MARINES",
+  "aviso": "Texto visible con nombre de localidad valenciana: MARINES"
+ },
+ {
+  "id": "F318",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MASSAMAGRELL",
+  "aviso": "Texto visible con nombre de localidad valenciana: MASSAMAGRELL"
+ },
+ {
+  "id": "F319",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MASSANASSA",
+  "aviso": "Texto visible con nombre de localidad valenciana: MASSANASSA"
+ },
+ {
+  "id": "F320",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MELIANA",
+  "aviso": "Texto visible con nombre de localidad valenciana: MELIANA"
+ },
+ {
+  "id": "F321",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MESTALLA",
+  "aviso": "Texto visible con nombre de localidad valenciana: MESTALLA"
+ },
+ {
+  "id": "F322",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MIRAMAR",
+  "aviso": "Texto visible con nombre de localidad valenciana: MIRAMAR"
+ },
+ {
+  "id": "F323",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MISLATA",
+  "aviso": "Texto visible con nombre de localidad valenciana: MISLATA"
+ },
+ {
+  "id": "F324",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MOIXENT",
+  "aviso": "Texto visible con nombre de localidad valenciana: MOIXENT"
+ },
+ {
+  "id": "F325",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MONCADA",
+  "aviso": "Texto visible con nombre de localidad valenciana: MONCADA"
+ },
+ {
+  "id": "F326",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MONTEOLIVETE",
+  "aviso": "Texto visible con nombre de localidad valenciana: MONTEOLIVETE"
+ },
+ {
+  "id": "F327",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MONTSERRAT",
+  "aviso": "Texto visible con nombre de localidad valenciana: MONTSERRAT"
+ },
+ {
+  "id": "F328",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS MUSEROS",
+  "aviso": "Texto visible con nombre de localidad valenciana: MUSEROS"
+ },
+ {
+  "id": "F329",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS NAQUERA",
+  "aviso": "Texto visible con nombre de localidad valenciana: NAQUERA"
+ },
+ {
+  "id": "F330",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS NOU MOLES",
+  "aviso": "Texto visible con nombre de localidad valenciana: NOU MOLES"
+ },
+ {
+  "id": "F331",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS OLIVA",
+  "aviso": "Texto visible con nombre de localidad valenciana: OLIVA"
+ },
+ {
+  "id": "F332",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS OLLERÍA",
+  "aviso": "Texto visible con nombre de localidad valenciana: OLLERÍA"
+ },
+ {
+  "id": "F333",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ONTINYENT",
+  "aviso": "Texto visible con nombre de localidad valenciana: ONTINYENT"
+ },
+ {
+  "id": "F334",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ORRIOLS",
+  "aviso": "Texto visible con nombre de localidad valenciana: ORRIOLS"
+ },
+ {
+  "id": "F335",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS PAIPORTA",
+  "aviso": "Texto visible con nombre de localidad valenciana: PAIPORTA"
+ },
+ {
+  "id": "F336",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS PATERNA",
+  "aviso": "Texto visible con nombre de localidad valenciana: PATERNA"
+ },
+ {
+  "id": "F337",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS PATRAIX",
+  "aviso": "Texto visible con nombre de localidad valenciana: PATRAIX"
+ },
+ {
+  "id": "F338",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS PICANYA",
+  "aviso": "Texto visible con nombre de localidad valenciana: PICANYA"
+ },
+ {
+  "id": "F339",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS PICASSENT",
+  "aviso": "Texto visible con nombre de localidad valenciana: PICASSENT"
+ },
+ {
+  "id": "F340",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS PILES",
+  "aviso": "Texto visible con nombre de localidad valenciana: PILES"
+ },
+ {
+  "id": "F341",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS POBLA DE FARNALS",
+  "aviso": "Texto visible con nombre de localidad valenciana: POBLA DE FARNALS"
+ },
+ {
+  "id": "F342",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS POBLA DE VALLBONA",
+  "aviso": "Texto visible con nombre de localidad valenciana: POBLA DE VALLBONA"
+ },
+ {
+  "id": "F343",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS PUIG",
+  "aviso": "Texto visible con nombre de localidad valenciana: PUIG"
+ },
+ {
+  "id": "F344",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS PUZOL",
+  "aviso": "Texto visible con nombre de localidad valenciana: PUZOL"
+ },
+ {
+  "id": "F345",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS QUART DE POBLET",
+  "aviso": "Texto visible con nombre de localidad valenciana: QUART DE POBLET"
+ },
+ {
+  "id": "F346",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS RAFELBUÑOL-RAFELBUNYOL",
+  "aviso": "Texto visible con nombre de localidad valenciana: RAFELBUÑOL-RAFELBUNYOL"
+ },
+ {
+  "id": "F347",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS REQUENA",
+  "aviso": "Texto visible con nombre de localidad valenciana: REQUENA"
+ },
+ {
+  "id": "F348",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS RIBARROJA DEL TURIA",
+  "aviso": "Texto visible con nombre de localidad valenciana: RIBARROJA DEL TURIA"
+ },
+ {
+  "id": "F349",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ROCAFORT",
+  "aviso": "Texto visible con nombre de localidad valenciana: ROCAFORT"
+ },
+ {
+  "id": "F350",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS RUZAFA",
+  "aviso": "Texto visible con nombre de localidad valenciana: RUZAFA"
+ },
+ {
+  "id": "F351",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS SAGUNTO",
+  "aviso": "Texto visible con nombre de localidad valenciana: SAGUNTO"
+ },
+ {
+  "id": "F352",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS SAN ANTONIO BENAGÉBER",
+  "aviso": "Texto visible con nombre de localidad valenciana: SAN ANTONIO BENAGÉBER"
+ },
+ {
+  "id": "F353",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS SANT PAU",
+  "aviso": "Texto visible con nombre de localidad valenciana: SANT PAU"
+ },
+ {
+  "id": "F354",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS SEDAVÍ",
+  "aviso": "Texto visible con nombre de localidad valenciana: SEDAVÍ"
+ },
+ {
+  "id": "F355",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS SILLA",
+  "aviso": "Texto visible con nombre de localidad valenciana: SILLA"
+ },
+ {
+  "id": "F356",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS SOLLANA",
+  "aviso": "Texto visible con nombre de localidad valenciana: SOLLANA"
+ },
+ {
+  "id": "F357",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS SUECA",
+  "aviso": "Texto visible con nombre de localidad valenciana: SUECA"
+ },
+ {
+  "id": "F358",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS TAVERNES BLANQUES",
+  "aviso": "Texto visible con nombre de localidad valenciana: TAVERNES BLANQUES"
+ },
+ {
+  "id": "F359",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS TAVERNES DE VALLDIGNA",
+  "aviso": "Texto visible con nombre de localidad valenciana: TAVERNES DE VALLDIGNA"
+ },
+ {
+  "id": "F360",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS TORREFIEL",
+  "aviso": "Texto visible con nombre de localidad valenciana: TORREFIEL"
+ },
+ {
+  "id": "F361",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS TORRENT",
+  "aviso": "Texto visible con nombre de localidad valenciana: TORRENT"
+ },
+ {
+  "id": "F362",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS TURÍS",
+  "aviso": "Texto visible con nombre de localidad valenciana: TURÍS"
+ },
+ {
+  "id": "F363",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS UTIEL",
+  "aviso": "Texto visible con nombre de localidad valenciana: UTIEL"
+ },
+ {
+  "id": "F364",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS VALENCIA",
+  "aviso": "Texto visible con nombre de localidad valenciana: VALENCIA"
+ },
+ {
+  "id": "F365",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS VILAMARXANT",
+  "aviso": "Texto visible con nombre de localidad valenciana: VILAMARXANT"
+ },
+ {
+  "id": "F366",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS VILLALONGA",
+  "aviso": "Texto visible con nombre de localidad valenciana: VILLALONGA"
+ },
+ {
+  "id": "F367",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS VILLANUEVA DE CASTELLÓN",
+  "aviso": "Texto visible con nombre de localidad valenciana: VILLANUEVA DE CASTELLÓN"
+ },
+ {
+  "id": "F368",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS VINALESA",
+  "aviso": "Texto visible con nombre de localidad valenciana: VINALESA"
+ },
+ {
+  "id": "F369",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS XÀTIVA",
+  "aviso": "Texto visible con nombre de localidad valenciana: XÀTIVA"
+ },
+ {
+  "id": "F370",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "fachada",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS XIRIVELLA/CHIRIVELLA",
+  "aviso": "Texto visible con nombre de localidad valenciana: XIRIVELLA/CHIRIVELLA"
+ },
+ {
+  "id": "F371",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "bano",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTAR BAÑO",
+  "aviso": ""
+ },
+ {
+  "id": "F372",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "rejas-metal",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTAR BARANDILLAS",
+  "aviso": ""
+ },
+ {
+  "id": "F373",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTAR MOLDURAS",
+  "aviso": ""
+ },
+ {
+  "id": "F374",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTAR PAREDES",
+  "aviso": ""
+ },
+ {
+  "id": "F375",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "puerta-carpinteria",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTAR PORTÓN",
+  "aviso": ""
+ },
+ {
+  "id": "F376",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "puerta-carpinteria",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTAR PUERTAS",
+  "aviso": ""
+ },
+ {
+  "id": "F377",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "rejas-metal",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTAR REJAS",
+  "aviso": ""
+ },
+ {
+  "id": "F378",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "REPARAR GRIETAS",
+  "aviso": ""
+ },
+ {
+  "id": "F379",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "suelo-epoxi",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTAR SUELOS",
+  "aviso": ""
+ },
+ {
+  "id": "F380",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "techo",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTAR TECHOS",
+  "aviso": ""
+ },
+ {
+  "id": "F381",
+  "descripcion": "Logotipo con cuatro barras de colores rojo, azul, naranja y verde que se desintegran en píxeles, con las palabras Pintores y una dirección web",
+  "tema": "logo-grafico",
+  "lugar": "otro",
+  "personas": false,
+  "texto_visible": "Pintores Pintor-Valencia.com",
+  "aviso": "Texto con la web Pintor-Valencia.com (nombra Valencia); logotipo de otra marca"
+ },
+ {
+  "id": "F382",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR AIELO DE MALFERIT",
+  "aviso": "Texto visible con nombre de localidad valenciana: AIELO DE MALFERIT"
+ },
+ {
+  "id": "F383",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR ALBALAT DELS SORELLS",
+  "aviso": "Texto visible con nombre de localidad valenciana: ALBALAT DELS SORELLS"
+ },
+ {
+  "id": "F384",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR ALBORAYA",
+  "aviso": "Texto visible con nombre de localidad valenciana: ALBORAYA"
+ },
+ {
+  "id": "F385",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR ALFARA DEL PATRIARCA",
+  "aviso": "Texto visible con nombre de localidad valenciana: ALFARA DEL PATRIARCA"
+ },
+ {
+  "id": "F386",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR ALZIRA",
+  "aviso": "Texto visible con nombre de localidad valenciana: ALZIRA"
+ },
+ {
+  "id": "F387",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR BELLREGUARD",
+  "aviso": "Texto visible con nombre de localidad valenciana: BELLREGUARD"
+ },
+ {
+  "id": "F388",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR BENIPARRELL",
+  "aviso": "Texto visible con nombre de localidad valenciana: BENIPARRELL"
+ },
+ {
+  "id": "F389",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR BOCAIRENT",
+  "aviso": "Texto visible con nombre de localidad valenciana: BOCAIRENT"
+ },
+ {
+  "id": "F390",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR BONREPÒS I MIRAMBELL",
+  "aviso": "Texto visible con nombre de localidad valenciana: BONREPÒS I MIRAMBELL"
+ },
+ {
+  "id": "F391",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR BURJASSOT",
+  "aviso": "Texto visible con nombre de localidad valenciana: BURJASSOT"
+ },
+ {
+  "id": "F392",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR CASINOS",
+  "aviso": "Texto visible con nombre de localidad valenciana: CASINOS"
+ },
+ {
+  "id": "F393",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR CATADAU",
+  "aviso": "Texto visible con nombre de localidad valenciana: CATADAU"
+ },
+ {
+  "id": "F394",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR CORBERA",
+  "aviso": "Texto visible con nombre de localidad valenciana: CORBERA"
+ },
+ {
+  "id": "F395",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR DAIMÚS",
+  "aviso": "Texto visible con nombre de localidad valenciana: DAIMÚS"
+ },
+ {
+  "id": "F396",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR GANDÍA",
+  "aviso": "Texto visible con nombre de localidad valenciana: GANDÍA"
+ },
+ {
+  "id": "F397",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR GODELLETA",
+  "aviso": "Texto visible con nombre de localidad valenciana: GODELLETA"
+ },
+ {
+  "id": "F398",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR LLOMBAI",
+  "aviso": "Texto visible con nombre de localidad valenciana: LLOMBAI"
+ },
+ {
+  "id": "F399",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR MARINES",
+  "aviso": "Texto visible con nombre de localidad valenciana: MARINES"
+ },
+ {
+  "id": "F400",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR MIRAMAR",
+  "aviso": "Texto visible con nombre de localidad valenciana: MIRAMAR"
+ },
+ {
+  "id": "F401",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR MISLATA",
+  "aviso": "Texto visible con nombre de localidad valenciana: MISLATA"
+ },
+ {
+  "id": "F402",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR MOIXENT",
+  "aviso": "Texto visible con nombre de localidad valenciana: MOIXENT"
+ },
+ {
+  "id": "F403",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR PATERNA",
+  "aviso": "Texto visible con nombre de localidad valenciana: PATERNA"
+ },
+ {
+  "id": "F404",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR PILES",
+  "aviso": "Texto visible con nombre de localidad valenciana: PILES"
+ },
+ {
+  "id": "F405",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR SAGUNTO",
+  "aviso": "Texto visible con nombre de localidad valenciana: SAGUNTO"
+ },
+ {
+  "id": "F406",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR SOLLANA",
+  "aviso": "Texto visible con nombre de localidad valenciana: SOLLANA"
+ },
+ {
+  "id": "F407",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR TORRENT",
+  "aviso": "Texto visible con nombre de localidad valenciana: TORRENT"
+ },
+ {
+  "id": "F408",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR VILLALONGA",
+  "aviso": "Texto visible con nombre de localidad valenciana: VILLALONGA"
+ },
+ {
+  "id": "F409",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PINTOR VINALESA",
+  "aviso": "Texto visible con nombre de localidad valenciana: VINALESA"
+ },
+ {
+  "id": "F410",
+  "descripcion": "Logotipo con una brocha negra plana y una mancha de pintura rosa, naranja y verde, con las palabras Pintores y una dirección web",
+  "tema": "logo-grafico",
+  "lugar": "otro",
+  "personas": false,
+  "texto_visible": "Pintores Pintor-Valencia.com",
+  "aviso": "Texto con la web Pintor-Valencia.com (nombra Valencia); marca de agua de stock sobre la brocha"
+ },
+ {
+  "id": "F411",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "PREPARAR SUPERFICIES",
+  "aviso": ""
+ },
+ {
+  "id": "F412",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "gotele-alisado",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "QUITAR GOTELÉ",
+  "aviso": ""
+ },
+ {
+  "id": "F413",
+  "descripcion": "Mano de pintor con manga azul pasando un rodillo blanco por una pared que pasa de azul claro a blanco, con una banda azul oscura con texto superpuesta abajo",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "REFORMAS PLADUR",
+  "aviso": ""
+ }
+]

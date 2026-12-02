@@ -1,0 +1,32 @@
+{
+  "titulo": "Quitar gotelé y alisar",
+  "url": "/quitar-gotele-alisar-paredes/",
+  "slug": "quitar-gotele-alisar-paredes",
+  "h1": "Quitar gotelé y alisar paredes en Ibiza",
+  "entradilla": "<strong>Quitamos el gotelé y alisamos paredes en Ibiza</strong> para dejarlas lisas y listas para pintar, o lo tapamos con un enlucido cuando no se puede rascar.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Quitar gotelé y alisar paredes en Ibiza",
+  "metaDescripcion": "Quitar el gotelé en Ibiza: rascado o tapado con pasta, alisado, lijado e imprimación. Paredes lisas y modernas, con poco polvo y la casa protegida.",
+  "focusKeyword": "quitar gotele ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede quitar el gotelé del techo?",
+      "respuesta": "Sí, con el mismo método, aunque es más trabajoso. A veces se opta por alisar paredes y dejar el techo con gotelé repintado."
+    },
+    {
+      "pregunta": "¿Quitar el gotelé hace mucho polvo?",
+      "respuesta": "El rascado en húmedo hace poco. El lijado de la pasta sí hace polvo; por eso tapamos bien y aspiramos al terminar."
+    },
+    {
+      "pregunta": "¿Cómo sé si mi gotelé se puede rascar?",
+      "respuesta": "Mojando una zona pequeña: si se ablanda en unos minutos, se puede rascar. Si no, está pintado con plástica y hay que taparlo."
+    }
+  ],
+  "estado": "BORRADOR tanda-6",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Dos formas de quitar el gotelé</h2><h3>Rascarlo</h3><p>Si el gotelé es de temple o pintura al agua, se humedece y se rasca. Queda la pared original, que después se repasa con masilla. Es la opción más limpia cuando funciona.</p><h3>Taparlo</h3><p>Si el gotelé está pintado con plástica y no sale, se tapa con varias capas finas de pasta de alisar hasta dejar una superficie plana. Después se lija y se imprima.</p><!--foto:F001--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Paso a paso</h2><ul><li>Protegemos suelos, puertas y enchufes, porque es un trabajo que mancha y hace polvo.</li><li>Probamos en una zona pequeña para saber si el gotelé se rasca o hay que taparlo.</li><li>Rascamos o damos las capas de pasta, con secado entre una y otra.</li><li>Lijamos hasta que la pared queda lisa bajo la luz rasante.</li><li>Aplicamos imprimación y dos manos de pintura.</li></ul><!--foto:F007--></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>En pisos de los años 70 y 80</h2><p>Muchos pisos de la isla construidos en esas décadas tienen gotelé en todas las paredes y techos. Es el trabajo que más cambia el aspecto de una vivienda antigua: la casa parece más grande, más luminosa y más actual.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre quitar el gotelé</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede quitar el gotelé del techo?</summary><div class=\"pregunta__resp\"><p>Sí, con el mismo método, aunque es más trabajoso. A veces se opta por alisar paredes y dejar el techo con gotelé repintado.</p></div></details><details class=\"pregunta\"><summary>¿Quitar el gotelé hace mucho polvo?</summary><div class=\"pregunta__resp\"><p>El rascado en húmedo hace poco. El lijado de la pasta sí hace polvo; por eso tapamos bien y aspiramos al terminar.</p></div></details><details class=\"pregunta\"><summary>¿Cómo sé si mi gotelé se puede rascar?</summary><div class=\"pregunta__resp\"><p>Mojando una zona pequeña: si se ablanda en unos minutos, se puede rascar. Si no, está pintado con plástica y hay que taparlo.</p></div></details></div></div></section>"
+}

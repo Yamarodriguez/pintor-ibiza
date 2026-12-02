@@ -1,0 +1,36 @@
+{
+  "titulo": "Precios",
+  "url": "/precio/",
+  "slug": "precio",
+  "h1": "Precio de pintor en Ibiza",
+  "entradilla": "Precios orientativos de pintura en Ibiza por metro cuadrado, por vivienda y por tipo de trabajo, <strong>IVA no incluido</strong>. Para tu caso concreto, el presupuesto es gratis.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Precio de pintor en Ibiza: m², pisos y fachadas",
+  "metaDescripcion": "Cuánto cuesta pintar en Ibiza: precio por m² de pared, pisos según tamaño, fachadas, gotelé, pladur y lacados. Precios orientativos sin IVA.",
+  "focusKeyword": "precio pintor ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Los precios llevan IVA?",
+      "respuesta": "No. Todos los precios de esta página son orientativos y sin IVA. En el presupuesto verás la base y el IVA por separado."
+    },
+    {
+      "pregunta": "¿Se cobra por metro de suelo o por metro de pared?",
+      "respuesta": "Para orientar se habla de metros de vivienda, pero el cálculo real se hace por metros de pared y techo pintados. Lo explicamos en cuánto cobra un pintor."
+    },
+    {
+      "pregunta": "¿El andamio de una fachada va incluido?",
+      "respuesta": "No suele ir dentro del precio por metro. Depende de la altura, del acceso y de si hay que ocupar la vía pública, así que se presupuesta aparte."
+    },
+    {
+      "pregunta": "¿Es más barato pintar en invierno?",
+      "respuesta": "La pintura cuesta lo mismo, pero en invierno hay más disponibilidad y se puede ajustar mejor la fecha. En primavera, con la temporada encima, hay mucha más demanda."
+    }
+  ],
+  "estado": "BORRADOR tanda-1",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Precio de pintar un piso o una casa en Ibiza</h2><!--precios:vivienda--><p>Estos importes son para una vivienda con paredes en buen estado, pintura plástica en dos manos y colores claros. Si hay que reparar, alisar o cambiar de un color oscuro a uno claro, el precio sube.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Precio por hora y por día</h2><!--precios:pintor--><p>Por horas solo compensa en trabajos pequeños o difíciles de medir. Para una vivienda completa, el precio cerrado por partidas es más claro para ti y para nosotros.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Precio de otros trabajos</h2><!--precios:trabajos--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Por qué pintar en Ibiza cuesta más que en la península</h2><p>No es una impresión: el sector de la construcción de la isla lo lleva diciendo años. Las asociaciones de constructores de Ibiza y Formentera hablaban en 2026 de subidas de costes del 30 al 35 % por los recargos de las navieras y del combustible (<a href=\"https://lavozdeibiza.com/actualidad/la-incertidumbre-en-la-construccion-amenaza-nuevas-obras-en-ibiza-nadie-quiere-pillarse-los-dedos/\">La Voz de Ibiza, marzo de 2026</a>). A eso se suma el coste de la vivienda para los propios trabajadores y la alta demanda en los meses previos a la temporada.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué hace subir o bajar el precio</h2><ul><li><strong>El estado de las paredes.</strong> Grietas, humedades, gotelé o pintura vieja que se despega piden preparación antes de pintar.</li><li><strong>Los metros reales de pared.</strong> No es lo mismo un piso diáfano que uno con muchas habitaciones, pasillos y techos altos.</li><li><strong>El tipo de pintura.</strong> Plástica, antimoho, cal, silicato, esmalte o barniz no cuestan lo mismo ni se aplican igual.</li><li><strong>La altura y el acceso.</strong> En fachadas y techos altos hay que sumar andamio, plataforma o trabajos verticales.</li><li><strong>La fecha.</strong> De marzo a mayo la demanda se dispara por la llegada de la temporada; con margen es más fácil encajar la obra.</li></ul></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué incluye nuestro precio</h2><p>Protección de suelos y muebles, reparación de pequeñas grietas, la pintura y su aplicación, y la limpieza final. Si hace falta algo más, como alisar, quitar gotelé o tratar humedades, lo verás en una partida aparte del presupuesto.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre el precio de pintar en Ibiza</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Los precios llevan IVA?</summary><div class=\"pregunta__resp\"><p>No. Todos los precios de esta página son orientativos y sin IVA. En el presupuesto verás la base y el IVA por separado.</p></div></details><details class=\"pregunta\"><summary>¿Se cobra por metro de suelo o por metro de pared?</summary><div class=\"pregunta__resp\"><p>Para orientar se habla de metros de vivienda, pero el cálculo real se hace por metros de pared y techo pintados. Lo explicamos en <a href=\"/cuanto-cobra-un-pintor/\">cuánto cobra un pintor</a>.</p></div></details><details class=\"pregunta\"><summary>¿El andamio de una fachada va incluido?</summary><div class=\"pregunta__resp\"><p>No suele ir dentro del precio por metro. Depende de la altura, del acceso y de si hay que ocupar la vía pública, así que se presupuesta aparte.</p></div></details><details class=\"pregunta\"><summary>¿Es más barato pintar en invierno?</summary><div class=\"pregunta__resp\"><p>La pintura cuesta lo mismo, pero en invierno hay más disponibilidad y se puede ajustar mejor la fecha. En primavera, con la temporada encima, hay mucha más demanda.</p></div></details></div></div></section>"
+}

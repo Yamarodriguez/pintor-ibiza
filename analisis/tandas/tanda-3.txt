@@ -1,0 +1,134 @@
+=== encalado-casas-payesas
+title: Encalado de casas payesas en Ibiza: pintura a la cal
+h1: Encalado y pintura a la cal de casas payesas en Ibiza
+entradilla: El **encalado** es el acabado tradicional de la casa payesa de Ibiza. Encalamos muros, fachadas y patios con cal, respetando cómo respira la construcción antigua.
+desc: Encalado de casas payesas en Ibiza: pintura a la cal en muros de piedra, fachadas y patios. Por qué la pintura plástica falla sobre la cal.
+## La cal y la casa payesa
+Las casas payesas se levantaron con muros gruesos de piedra y mortero de cal, y se blanqueaban con cal año tras año. Ese blanco no es solo estético: la cal deja que el muro expulse la humedad que sube del terreno, es ligeramente desinfectante y refleja el sol del verano. Cuando una casa de este tipo se pinta con pintura plástica, la humedad queda atrapada, aparecen bolsas y la pintura se cae a trozos.
+## Cómo encalamos
+### Limpieza del muro
+Retiramos la cal suelta, el polvo y, si las hay, las capas de pintura plástica que se estén desprendiendo. Si toda la fachada tiene plástica bien adherida, valoramos otra solución transpirable.
+### Reparación con mortero de cal
+Rellenamos huecos y juntas con mortero de cal, no de cemento: el cemento es más rígido e impermeable y acaba agrietándose junto a la piedra.
+### Aplicación de la lechada
+Damos varias manos finas de cal apagada, con brocha y humedeciendo el muro antes. Varias capas delgadas aguantan mucho mejor que una gruesa.
+## Cal, silicato o pintura plástica
+- **Cal:** la opción tradicional y la más transpirable. Hay que renovarla con más frecuencia.
+- **Pintura de silicato:** muy transpirable y más duradera; se usa cuando el muro ya no admite bien la cal.
+- **Pintura plástica:** solo en paredes de cemento o ladrillo sin humedad. Sobre piedra y cal suele dar problemas.
+## Casas payesas reformadas y villas de estilo ibicenco
+Muchas casas payesas se han ampliado con partes nuevas de bloque u hormigón. En esos casos combinamos productos: cal o silicato en los muros antiguos y pintura de fachada en los nuevos, cuidando que el blanco quede igual en toda la casa.
+## Preguntas sobre el encalado
+?? ¿Cada cuánto hay que encalar una casa?
+La cal se va lavando con la lluvia, así que necesita repasos más frecuentes que una pintura plástica. Las paredes más expuestas al viento y a la lluvia son las primeras en pedirlo.
+?? ¿Se puede encalar encima de pintura plástica?
+No directamente: la cal no se agarra bien sobre plástico. Hay que retirar la pintura o usar una imprimación y un producto compatible, como el silicato.
+?? ¿La cal mancha la ropa al rozar la pared?
+Una cal bien aplicada, en capas finas y bien fraguadas, apenas suelta polvo. Si la pared mancha mucho, suele ser por capas demasiado gruesas o por una cal de mala calidad.
+?? ¿Encaláis también interiores?
+Sí. Dentro de casa la cal da un acabado mate y natural y ayuda en paredes con humedad por capilaridad.
+
+=== pintor-villas-alquiler-turistico
+title: Pintor de villas y casas de alquiler turístico en Ibiza
+h1: Pintor de villas y casas de alquiler turístico en Ibiza
+entradilla: Pintamos **villas y casas de alquiler turístico en Ibiza** para que estén impecables al empezar la temporada: interiores, fachadas, terrazas, pérgolas y carpintería exterior.
+desc: Pintura de villas y casas de alquiler vacacional en Ibiza: puesta a punto antes de temporada, exteriores al sol y al salitre, y coordinación con la gestora.
+## Una villa se juzga por las fotos
+En una casa de alquiler vacacional, una pared con marcas, una pérgola descolorida o una puerta con la pintura levantada salen en las fotos y en las reseñas. Por eso los propietarios y las empresas que gestionan villas suelen repintar parte de la casa cada invierno. Nosotros preparamos el trabajo para que esté terminado antes de los primeros huéspedes.
+## Qué pintamos en una villa
+- Interiores: salones, dormitorios, baños y zonas de servicio.
+- Fachadas y muros, a menudo encalados o en blanco.
+- Terrazas, porches, pérgolas y celosías de madera.
+- Contraventanas, puertas exteriores, rejas y barandillas.
+- Bordes de piscina, muros de jardín y zonas de barbacoa.
+## Cuándo pintar una casa de alquiler
+El hueco bueno va de noviembre a abril. Hay que tener en cuenta que en primavera media isla quiere su villa lista a la vez, así que conviene reservar la fecha con antelación. Lo explicamos en [mantenimiento entre temporadas](/mantenimiento-pintura-temporada/).
+## Propietarios que no viven en la isla
+Muchas villas son de propietarios que pasan fuera la mayor parte del año. Podemos coordinar el acceso con la gestora o con la persona que lleva la casa y mandarte fotos del trabajo. [PENDIENTE: confirmar idiomas de atención.]
+## Exteriores que sufren
+Las villas están casi siempre en ladera, en el campo o cerca del mar: mucho sol, viento y salitre. Para la madera exterior usamos lasures y barnices con filtro solar, y para el metal, imprimaciones antioxidantes. Más detalle en [carpintería exterior y salitre](/pintura-barcos-carpinteria-exterior/).
+## Preguntas sobre pintar villas
+?? ¿Podéis pintar la villa mientras hay huéspedes?
+No es lo ideal. Si no hay más remedio, hacemos los exteriores en horarios que no molesten y dejamos los interiores para los días sin reservas.
+?? ¿Trabajáis con empresas de gestión de villas?
+Sí. Podemos presupuestar varias casas a la vez y organizar los trabajos según el calendario de reservas.
+?? ¿Qué blanco es mejor para el exterior de una villa?
+Un blanco de fachada de alta resistencia a los rayos UV o, en muros tradicionales, cal o silicato. Los blancos muy brillantes deslumbran con el sol de la isla; uno ligeramente roto queda más natural.
+
+=== pintor-hoteles-apartamentos-turisticos
+title: Pintor de hoteles y apartamentos turísticos en Ibiza
+h1: Pintor de hoteles y apartamentos turísticos en Ibiza
+entradilla: Pintamos **hoteles, hostales y apartamentos turísticos en Ibiza** fuera de temporada: habitaciones, zonas comunes, fachadas y terrazas, con plazos que encajan con la reapertura.
+desc: Pintura de hoteles y apartamentos turísticos en Ibiza: habitaciones, pasillos, fachadas y terrazas en el cierre de invierno, por fases y con plan de trabajo.
+## Pintar un hotel en el cierre de invierno
+La mayoría de hoteles y complejos de apartamentos de la isla cierran en invierno y aprovechan esos meses para el mantenimiento. Es el momento de pintar habitaciones, pasillos, recepciones y fachadas sin molestar a nadie. El problema es que muchos establecimientos lo hacen a la vez y la fecha de reapertura no se mueve. Por eso planificamos por fases y con un calendario cerrado.
+@foto:F134
+## Qué pintamos en un establecimiento turístico
+- **Habitaciones y apartamentos:** paredes, techos, puertas y marcos, con pintura lavable de alta resistencia al roce.
+- **Zonas comunes:** recepción, pasillos, escaleras, comedores y salas.
+- **Baños:** techos y paredes con pintura antimoho.
+- **Exteriores:** fachadas, barandillas de balcones, terrazas y zonas de piscina.
+- **Zonas de servicio:** cocinas, lavanderías, almacenes y garajes, con pinturas técnicas cuando hace falta.
+## Trabajo por fases
+Dividimos el edificio por plantas o bloques para que el personal de mantenimiento, los electricistas o los carpinteros puedan trabajar a la vez. Al terminar cada fase, la zona queda limpia y lista para revisar.
+## Hoteles que abren todo el año
+Si el establecimiento no cierra, pintamos por habitaciones bloqueadas y en horarios pactados, con pinturas de bajo olor y secado rápido para devolver cada habitación cuanto antes.
+## Preguntas sobre pintar hoteles
+?? ¿Qué pintura conviene en las habitaciones de un hotel?
+Una pintura plástica lavable de alta resistencia al frote, para poder limpiar las marcas de maletas y roces sin repintar cada temporada.
+?? ¿Podéis pintar un hotel abierto?
+Sí, por habitaciones o plantas bloqueadas y con horarios acordados con dirección, para que los clientes no noten la obra.
+?? ¿Pintáis también la fachada y las barandillas del hotel?
+Sí. En edificios cerca del mar recomendamos revisar el óxido de barandillas y anclajes cada invierno: es lo primero que se deteriora.
+
+=== pintura-barcos-carpinteria-exterior
+title: Carpintería exterior y salitre en Ibiza: pintar y barnizar
+h1: Pintura de carpintería exterior expuesta al salitre en Ibiza
+entradilla: Pintamos y barnizamos **puertas, contraventanas, pérgolas, tarimas y rejas** de casas y villas de Ibiza que sufren el sol y la sal del mar.
+desc: Pintar y barnizar madera y metal exterior en Ibiza: contraventanas, pérgolas, tarimas, puertas y rejas frente al salitre, el sol y el viento.
+## Lo que hace el salitre
+El aire del mar lleva sal en suspensión, que se deposita en todo lo que está al aire libre. En la madera, la sal y el sol secan y agrietan la superficie; en el metal, aceleran el óxido; y en ambos, la pintura empieza a levantarse por los bordes. En una casa a pocos metros de la costa, esto se nota en una o dos temporadas.
+@foto:F130
+## Madera exterior
+### Contraventanas y puertas
+Lijamos hasta llegar a madera sana, tratamos si hay hongos o carcoma y aplicamos esmalte o lasur para exterior. Si quieres mantener la madera vista, lasur con filtro solar; si la quieres de color, esmalte.
+### Pérgolas, celosías y tarimas
+Son las piezas que más sol reciben. Usamos lasures o aceites para exterior que penetran en la madera y se renuevan sin tener que decapar.
+## Metal exterior
+Rejas, barandillas, portones y mobiliario de terraza. Quitamos el óxido con cepillo o lija, aplicamos imprimación antioxidante y terminamos con esmalte para exterior. En zonas muy expuestas, conviene repasar cada año los puntos donde empieza el óxido.
+## Mantener en vez de restaurar
+Un repaso anual de la carpintería exterior cuesta mucho menos que tener que decaparla entera cada pocos años. Lo ideal es incluirlo en el [mantenimiento entre temporadas](/mantenimiento-pintura-temporada/).
+## Preguntas sobre carpintería exterior
+?? ¿Esmalte o lasur para las contraventanas?
+Esmalte si quieres color y máxima protección; lasur si quieres ver la veta de la madera. El lasur se renueva más fácil, sin decapar.
+?? ¿Cada cuánto hay que barnizar una pérgola cerca del mar?
+Depende de la orientación y del producto, pero en primera línea suele hacer falta un repaso cada temporada o cada dos.
+?? ¿Se puede pintar encima de una reja oxidada?
+No. El óxido sigue avanzando debajo de la pintura. Hay que eliminarlo, aplicar imprimación antioxidante y luego el esmalte.
+
+=== mantenimiento-pintura-temporada
+title: Mantenimiento de pintura entre temporadas en Ibiza
+h1: Mantenimiento de pintura entre temporadas en Ibiza
+entradilla: Repintamos y reparamos **villas, apartamentos, locales y hoteles de Ibiza entre noviembre y abril**, para que todo esté listo cuando empieza la temporada.
+desc: Mantenimiento de pintura fuera de temporada en Ibiza: repaso de interiores, fachadas, carpintería y metal de noviembre a abril, antes de los primeros clientes.
+## Por qué pintar en invierno en Ibiza
+La vida de la isla gira alrededor de la temporada. En verano, las casas están ocupadas, los negocios abiertos y muchas zonas turísticas tienen limitadas las obras molestas. En invierno ocurre lo contrario: casas vacías, locales cerrados y tiempo suficiente para trabajar con calma. Es el momento natural para el mantenimiento.
+## Qué incluye un repaso entre temporadas
+- **Interiores:** retocar golpes y marcas, repintar habitaciones con desgaste y tratar manchas de humedad del invierno.
+- **Exteriores:** revisar fachadas y muros, sellar fisuras y repintar las zonas más castigadas por el sol.
+- **Carpintería:** lijar y renovar el barniz o esmalte de contraventanas, puertas y pérgolas.
+- **Metal:** eliminar puntos de óxido en rejas y barandillas antes de que se extiendan.
+- **Piscina y terraza:** revisar bordes, muros y suelos pintados.
+## Cómo lo organizamos
+Visitamos la propiedad en otoño, hacemos una lista de lo que necesita y te damos un presupuesto por partidas, con lo urgente separado de lo que puede esperar. Después fijamos fecha antes de que llegue la avalancha de la primavera.
+## Para quién es
+Propietarios de villas y casas de alquiler, empresas de gestión de viviendas turísticas, comunidades de apartamentos, hoteles, restaurantes y locales de temporada. También para residentes que prefieren pintar cuando la isla está tranquila.
+## Restricciones de verano
+En Eivissa, el bando municipal de 2026 limitó el horario de las obras cercanas a hoteles en una amplia zona de la ciudad del 1 de junio al 30 de septiembre ([BOIB n.º 67 de 2026](https://www.caib.es/eboibfront/pdf/es/2026/67/1220271)). Otros municipios de la isla también regulan las obras en zonas turísticas durante la temporada. Pintar en invierno evita depender de esas limitaciones.
+## Preguntas sobre el mantenimiento entre temporadas
+?? ¿Cuándo hay que reservar el mantenimiento de invierno?
+Cuanto antes, mejor. Si se reserva en otoño, hay margen para elegir fecha; en marzo y abril la demanda es muy alta.
+?? ¿Se puede pintar exterior en invierno en Ibiza?
+Sí, en días secos y templados, que en la isla son frecuentes. Se evitan los días de lluvia y de mucha humedad.
+?? ¿Hacéis contratos de mantenimiento cada año?
+[PENDIENTE: confirmar si ofrecéis mantenimiento anual pactado.] Lo que sí hacemos es revisar la propiedad cada invierno y presupuestar lo que necesite.

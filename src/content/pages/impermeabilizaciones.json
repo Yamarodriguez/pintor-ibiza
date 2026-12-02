@@ -1,0 +1,32 @@
+{
+  "titulo": "Impermeabilizaciones",
+  "url": "/impermeabilizaciones/",
+  "slug": "impermeabilizaciones",
+  "h1": "Impermeabilizaciones en Ibiza",
+  "entradilla": "<strong>Impermeabilizamos cubiertas, terrazas, azoteas y fachadas en Ibiza</strong> con membranas líquidas y revestimientos que frenan las filtraciones de las lluvias de otoño.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Impermeabilizaciones en Ibiza: cubiertas y terrazas",
+  "metaDescripcion": "Impermeabilización de cubiertas planas, terrazas, azoteas y fachadas en Ibiza con membranas líquidas. Reparación de filtraciones antes de pintar.",
+  "focusKeyword": "impermeabilizacion ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cuándo conviene impermeabilizar una cubierta en Ibiza?",
+      "respuesta": "A finales del verano o al comienzo del otoño, con tiempo seco y antes de las primeras lluvias fuertes."
+    },
+    {
+      "pregunta": "¿Se puede impermeabilizar una terraza sin levantar las baldosas?",
+      "respuesta": "Sí, con membranas transparentes o con sistemas que se aplican sobre la baldosa, si está bien adherida. Si no, hay que levantarla."
+    },
+    {
+      "pregunta": "¿Una pintura impermeabilizante es lo mismo que una membrana?",
+      "respuesta": "No. La membrana líquida forma una capa más gruesa y elástica. Las pinturas impermeables sirven para fachadas y zonas sin agua estancada."
+    }
+  ],
+  "estado": "BORRADOR tanda-8",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Las lluvias de otoño encuentran las grietas</h2><p>En Ibiza llueve poco, pero cuando llueve suele hacerlo con fuerza. Una cubierta plana con fisuras o una terraza con la junta abierta pueden pasar todo el verano sin dar problemas y empezar a filtrar con la primera tormenta. Muchas casas de la isla tienen cubierta plana y terrazas transitables, así que es un trabajo frecuente.</p><!--foto:F002--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué impermeabilizamos</h2><ul><li><strong>Cubiertas planas y azoteas,</strong> transitables o no.</li><li><strong>Terrazas sobre viviendas.</strong></li><li><strong>Fachadas</strong> con fisuras, con revestimientos elásticos.</li><li><strong>Muros de contención y jardineras.</strong></li><li><strong>Depósitos y aljibes,</strong> con productos aptos.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo se hace</h2><p>Limpiamos, reparamos fisuras y juntas, reforzamos con malla los puntos críticos como sumideros, encuentros con muros o chimeneas, y aplicamos una membrana líquida en varias capas. En cubiertas no transitables, un acabado blanco reflectante ayuda además a reducir el calor de la vivienda.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Antes de pintar el techo</h2><p>Si tienes manchas en el techo bajo una terraza o cubierta, primero hay que impermeabilizar arriba. Pintar la mancha sin cortar el agua no sirve. Después se trata y se pinta el techo; mira <a href=\"/tratamiento-humedades-moho/\">humedades y moho</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre impermeabilizaciones</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cuándo conviene impermeabilizar una cubierta en Ibiza?</summary><div class=\"pregunta__resp\"><p>A finales del verano o al comienzo del otoño, con tiempo seco y antes de las primeras lluvias fuertes.</p></div></details><details class=\"pregunta\"><summary>¿Se puede impermeabilizar una terraza sin levantar las baldosas?</summary><div class=\"pregunta__resp\"><p>Sí, con membranas transparentes o con sistemas que se aplican sobre la baldosa, si está bien adherida. Si no, hay que levantarla.</p></div></details><details class=\"pregunta\"><summary>¿Una pintura impermeabilizante es lo mismo que una membrana?</summary><div class=\"pregunta__resp\"><p>No. La membrana líquida forma una capa más gruesa y elástica. Las pinturas impermeables sirven para fachadas y zonas sin agua estancada.</p></div></details></div></div></section>"
+}

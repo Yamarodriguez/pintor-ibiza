@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Sant Joan de Labritja",
+  "url": "/sant-joan-de-labritja/",
+  "slug": "sant-joan-de-labritja",
+  "h1": "Pintor en Sant Joan de Labritja (San Juan)",
+  "entradilla": "Pintamos en <strong>Sant Joan de Labritja</strong>, el municipio más rural de Ibiza: casas payesas dispersas, villas del norte, pequeños hoteles de costa y las casas de los pueblos de Sant Joan, Sant Miquel y Sant Llorenç.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Sant Joan de Labritja (San Juan), Ibiza",
+  "metaDescripcion": "Pintores en Sant Joan de Labritja (San Juan, Ibiza): casas payesas dispersas, villas del norte y hoteles de costa. Encalado y exteriores al viento.",
+  "focusKeyword": "pintor sant joan de labritja",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Trabajáis en casas aisladas del norte de Ibiza?",
+      "respuesta": "Sí, es lo más habitual en Sant Joan. Planificamos los desplazamientos y el material por adelantado."
+    },
+    {
+      "pregunta": "¿Pintáis agroturismos y hoteles pequeños?",
+      "respuesta": "Sí, en invierno o al inicio de la primavera, antes de abrir."
+    },
+    {
+      "pregunta": "¿Qué es lo más pedido en Sant Joan?",
+      "respuesta": "El encalado de casas payesas y el repaso de la carpintería exterior y las rejas."
+    }
+  ],
+  "estado": "BORRADOR tanda-15",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El norte rural</h2><p>Sant Joan es el municipio menos poblado de la isla, con 7.046 habitantes (<a href=\"https://www.ine.es/jaxiT3/Tabla.htm?t=2860\">INE 2025</a>), y casi nueve de cada diez viven en casas dispersas por el campo, no en pueblos (<a href=\"https://www.enciclopedia.cat/gran-enciclopedia-catalana/sant-joan-de-labritja\">Enciclopèdia Catalana</a>). Su costa es abrupta, con pocos hoteles, y conserva torres defensivas en Balansat, Portinatx y Balàfia.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Lo que más pintamos en Sant Joan</h2><ul><li><strong>Casas payesas</strong> antiguas o restauradas, con encalado y carpintería de madera.</li><li><strong>Villas de campo</strong> con piscina y terrazas.</li><li><strong>Pequeños hoteles y agroturismos</strong> que renuevan en invierno.</li><li><strong>Casas de los pueblos</strong> de Sant Joan, Sant Miquel y Sant Llorenç.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Distancias y planificación</h2><p>Del puerto de Ibiza a Portinatx hay casi toda la isla. En un municipio tan disperso, organizamos las obras por días completos y llevamos todo el material de una vez. No hay tiendas de pintura en cada esquina.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Normas en zona turística</h2><p>Sant Joan tiene en su ordenanza de convivencia una limitación de obras molestas en zonas turísticas durante la temporada; no hemos podido confirmar en una fuente oficial que siga vigente en su redacción actual, así que lo comprobamos con el Ayuntamiento antes de programar fachadas cerca de hoteles.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Sant Joan de Labritja</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Trabajáis en casas aisladas del norte de Ibiza?</summary><div class=\"pregunta__resp\"><p>Sí, es lo más habitual en Sant Joan. Planificamos los desplazamientos y el material por adelantado.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis agroturismos y hoteles pequeños?</summary><div class=\"pregunta__resp\"><p>Sí, en invierno o al inicio de la primavera, antes de abrir.</p></div></details><details class=\"pregunta\"><summary>¿Qué es lo más pedido en Sant Joan?</summary><div class=\"pregunta__resp\"><p>El encalado de casas payesas y el repaso de la carpintería exterior y las rejas.</p></div></details></div></div></section>"
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Pladur en Sant Josep",
+  "url": "/pladur-sant-josep/",
+  "slug": "pladur-sant-josep",
+  "h1": "Pladur en Sant Josep",
+  "entradilla": "Montamos <strong>pladur en Sant Josep de sa Talaia</strong>: tabiques y techos en apartamentos turísticos, reformas de villas de la costa y trasdosados en casas con humedad junto al mar.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pladur en Sant Josep, Ibiza: villas y apartamentos",
+  "metaDescripcion": "Pladur en Sant Josep (Ibiza): reformas rápidas de apartamentos turísticos, techos y tabiques en villas y placa hidrófuga en casas cercanas al mar.",
+  "focusKeyword": "pladur sant josep",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede reformar un apartamento turístico con pladur en invierno y alquilarlo en mayo?",
+      "respuesta": "Sí, es uno de los motivos por los que se elige: es rápido y la estancia queda lista para pintar en pocos días."
+    },
+    {
+      "pregunta": "¿Qué perfilería conviene en una casa junto al mar?",
+      "respuesta": "Perfilería galvanizada de calidad y placa hidrófuga en las zonas húmedas, para evitar óxido y deformaciones."
+    },
+    {
+      "pregunta": "¿Hacéis muebles de obra en pladur para villas?",
+      "respuesta": "Sí: bancos, estanterías, cabeceros y hornacinas, terminados en pintura o en estuco."
+    }
+  ],
+  "estado": "BORRADOR tanda-18",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Reformar entre temporadas</h2><p>En Platja d'en Bossa o en la bahía de Portmany, muchos apartamentos turísticos se reforman en invierno para volver a alquilarse en primavera. El pladur encaja en ese calendario: un tabique para separar el dormitorio, un techo nuevo en el baño o un mueble de obra se hacen en días, no en semanas.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Villas: espacios a medida</h2><p>En las villas de la costa oeste usamos placa para hornacinas, cabeceros, techos con luz indirecta y armarios integrados en la arquitectura, con un acabado liso y blanco que encaja con el estilo de la isla.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Placa hidrófuga cerca del mar</h2><p>En casas próximas a la costa o a las salinas, el ambiente es húmedo y salino. Montamos placa hidrófuga en baños, cocinas y paredes expuestas, y perfilería galvanizada que resiste mejor la corrosión.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Instalaciones escondidas</h2><p>Los techos de pladur permiten pasar conductos de climatización en villas y apartamentos sin rozas. Dejamos tapas de registro en los puntos donde habrá que hacer mantenimiento.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pladur en Sant Josep</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede reformar un apartamento turístico con pladur en invierno y alquilarlo en mayo?</summary><div class=\"pregunta__resp\"><p>Sí, es uno de los motivos por los que se elige: es rápido y la estancia queda lista para pintar en pocos días.</p></div></details><details class=\"pregunta\"><summary>¿Qué perfilería conviene en una casa junto al mar?</summary><div class=\"pregunta__resp\"><p>Perfilería galvanizada de calidad y placa hidrófuga en las zonas húmedas, para evitar óxido y deformaciones.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis muebles de obra en pladur para villas?</summary><div class=\"pregunta__resp\"><p>Sí: bancos, estanterías, cabeceros y hornacinas, terminados en pintura o en estuco.</p></div></details></div></div></section>"
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Ibiza ciudad",
+  "url": "/ibiza-ciudad/",
+  "slug": "ibiza-ciudad",
+  "h1": "Pintor en Ibiza ciudad (Eivissa)",
+  "entradilla": "Pintamos en <strong>Ibiza ciudad</strong>, el municipio de Eivissa: pisos de los ensanches, edificios de comunidad, locales del centro, casas del casco histórico y apartamentos de las playas urbanas.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Ibiza ciudad (Eivissa): pisos y edificios",
+  "metaDescripcion": "Pintores en Ibiza ciudad (Eivissa): pisos, comunidades, locales y fachadas en el casco histórico, Figueretes, Es Viver, Talamanca y los ensanches.",
+  "focusKeyword": "pintor ibiza ciudad",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Pintáis escaleras de comunidad en el centro de Ibiza?",
+      "respuesta": "Sí, es uno de los trabajos más habituales en la ciudad. Pintamos por tramos para que los vecinos puedan seguir usando la escalera."
+    },
+    {
+      "pregunta": "¿Qué pasa si mi edificio está en el casco histórico?",
+      "respuesta": "Las fachadas del casco antiguo están sujetas a un plan especial de protección. Antes de pintar hay que consultar con Urbanismo qué acabado y color se permiten."
+    },
+    {
+      "pregunta": "¿Podéis pintar un local del centro sin cerrar la tienda?",
+      "respuesta": "Sí, trabajando fuera del horario comercial o por zonas. Mira pintores para empresas y locales."
+    }
+  ],
+  "estado": "BORRADOR tanda-11",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>La parte más urbana de la isla</h2><p>Eivissa es el municipio más pequeño en superficie y el más poblado: 55.337 habitantes en poco más de 11 km² (<a href=\"https://www.ine.es/jaxiT3/Tabla.htm?t=2860\">INE 2025</a>; <a href=\"https://es.wikipedia.org/wiki/Ibiza_(ciudad\">Wikipedia</a>)). Eso se traduce en lo que más pintamos aquí: pisos en bloques de varias plantas, escaleras de comunidad, locales a pie de calle y fachadas que dan a calles estrechas donde montar un andamio exige permiso.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Barrios muy distintos entre sí</h2><ul><li><strong>El casco histórico</strong> —Dalt Vila, la Marina y sa Penya— está protegido y pide un trato especial de las fachadas.</li><li><strong>Los ensanches</strong> alrededor de Vara de Rey y las avenidas son de pisos y oficinas.</li><li><strong>Las playas urbanas</strong> de Figueretes, Es Viver y Platja d'en Bossa mezclan apartamentos turísticos, hoteles y vivienda de residentes.</li><li><strong>Talamanca</strong>, al otro lado del puerto, combina hoteles con villas frente a la bahía.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pintar en la ciudad: lo práctico</h2><p>Aparcar una furgoneta en el centro es complicado y en el casco antiguo muchas calles son peatonales, así que organizamos la descarga de material a primera hora. En edificios sin ascensor, subimos el material por la escalera protegiendo barandillas y peldaños.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Obras en verano en Eivissa</h2><p>El Ayuntamiento limitó en 2026 el horario de las obras cercanas a hoteles en buena parte de la ciudad entre el 1 de junio y el 30 de septiembre (<a href=\"https://www.caib.es/eboibfront/pdf/es/2025/136/1202961\">BOIB n.º 136 de 2025</a>, modificado en el <a href=\"https://www.caib.es/eboibfront/pdf/es/2026/67/1220271\">BOIB n.º 67 de 2026</a>). Para fachadas y trabajos ruidosos en esas zonas, lo sensato es programarlos de otoño a primavera.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Ibiza ciudad</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Pintáis escaleras de comunidad en el centro de Ibiza?</summary><div class=\"pregunta__resp\"><p>Sí, es uno de los trabajos más habituales en la ciudad. Pintamos por tramos para que los vecinos puedan seguir usando la escalera.</p></div></details><details class=\"pregunta\"><summary>¿Qué pasa si mi edificio está en el casco histórico?</summary><div class=\"pregunta__resp\"><p>Las fachadas del casco antiguo están sujetas a un plan especial de protección. Antes de pintar hay que consultar con Urbanismo qué acabado y color se permiten.</p></div></details><details class=\"pregunta\"><summary>¿Podéis pintar un local del centro sin cerrar la tienda?</summary><div class=\"pregunta__resp\"><p>Sí, trabajando fuera del horario comercial o por zonas. Mira <a href=\"/pintores-para-empresas/\">pintores para empresas y locales</a>.</p></div></details></div></div></section>"
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Santa Agnès",
+  "url": "/santa-agnes/",
+  "slug": "santa-agnes",
+  "h1": "Pintor en Santa Agnès de Corona, Ibiza",
+  "entradilla": "Pintamos <strong>casas payesas y villas en Santa Agnès de Corona</strong>, la parroquia rural del norte de Sant Antoni: casas dispersas en el Pla de Corona, caminos de tierra y paisaje protegido.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Santa Agnès de Corona (Santa Inés), Ibiza",
+  "metaDescripcion": "Pintores en Santa Agnès de Corona (Santa Inés, Ibiza): casas payesas dispersas en el Pla de Corona, caminos de tierra y encalado tradicional.",
+  "focusKeyword": "pintor santa agnès",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Por qué se ensucia de rojo la parte baja de mi fachada?",
+      "respuesta": "Por la tierra roja del Pla de Corona que levanta el viento y la lluvia. Se limpia y se repasa con cal."
+    },
+    {
+      "pregunta": "¿Trabajáis en casas con acceso por camino de tierra?",
+      "respuesta": "Sí, es lo habitual en Santa Agnès. Lo tenemos en cuenta al planificar."
+    },
+    {
+      "pregunta": "¿Puedo pintar mi casa de campo de cualquier color?",
+      "respuesta": "En suelo rústico suele exigirse una gama de colores tradicionales. Consulta con el Ayuntamiento de Sant Antoni antes de elegir."
+    }
+  ],
+  "estado": "BORRADOR tanda-15",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Campo, tierra roja y almendros</h2><p>Santa Agnès no tiene un núcleo urbano como tal: su población vive dispersa por el Pla de Corona, dentro del espacio protegido de es Amunts, entre tierra roja y almendros que florecen en enero y febrero (<a href=\"https://ca.wikipedia.org/wiki/Santa_Agnès_de_Corona\">Viquipèdia</a>). El Pla es un polje kárstico de suelos de terra rossa (<a href=\"https://intranet.caib.es/geoturfront/en/puntos_interes/71/descripcion.html\">Govern balear</a>). Son unas 400 personas (<a href=\"https://ibestat.es/edatos/apps/statistical-visualizer/visualizer/data.html?resourceType=dataset&amp;agencyId=IBESTAT&amp;resourceId=000305A_000144&amp;version=1.1\">IBESTAT 2025</a>).</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas payesas aisladas</h2><p>Aquí casi todo lo que pintamos son casas payesas, antiguas o restauradas, y alguna villa. Muros gruesos, cal, puertas de madera y patios. El encalado es el trabajo central; lo contamos en <a href=\"/encalado-casas-payesas/\">encalado de casas payesas</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El polvo rojo</h2><p>La tierra roja del Pla puede salpicar y teñir la base de los muros blancos con la lluvia y el viento. Al encalar, conviene limpiar bien esa franja y repasarla con más frecuencia que el resto de la fachada.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Llegar con el material</h2><p>Muchas casas están al final de caminos de tierra. Organizamos un solo viaje con todo el material y lo que haga falta para varios días, porque cualquier olvido supone volver a cruzar media isla.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Santa Agnès</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Por qué se ensucia de rojo la parte baja de mi fachada?</summary><div class=\"pregunta__resp\"><p>Por la tierra roja del Pla de Corona que levanta el viento y la lluvia. Se limpia y se repasa con cal.</p></div></details><details class=\"pregunta\"><summary>¿Trabajáis en casas con acceso por camino de tierra?</summary><div class=\"pregunta__resp\"><p>Sí, es lo habitual en Santa Agnès. Lo tenemos en cuenta al planificar.</p></div></details><details class=\"pregunta\"><summary>¿Puedo pintar mi casa de campo de cualquier color?</summary><div class=\"pregunta__resp\"><p>En suelo rústico suele exigirse una gama de colores tradicionales. Consulta con el Ayuntamiento de Sant Antoni antes de elegir.</p></div></details></div></div></section>"
+}

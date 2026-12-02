@@ -1,0 +1,32 @@
+{
+  "titulo": "Pladur en Santa Eulalia",
+  "url": "/pladur-santa-eulalia/",
+  "slug": "pladur-santa-eulalia",
+  "h1": "Pladur en Santa Eulalia",
+  "entradilla": "Montamos <strong>pladur en Santa Eulària des Riu</strong>: trasdosados aislantes en casas de campo, techos con foseado en villas y armarios y tabiques en pisos del pueblo.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pladur en Santa Eulalia, Ibiza: villas y casas",
+  "metaDescripcion": "Pladur en Santa Eulalia (Ibiza): trasdosados con aislamiento en casas de campo, techos con luz indirecta en villas y armarios y tabiques en pisos.",
+  "focusKeyword": "pladur santa eulalia",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede aislar una casa payesa con pladur por dentro?",
+      "respuesta": "Sí, con un trasdosado separado del muro y con aislamiento, dejando que el muro antiguo respire."
+    },
+    {
+      "pregunta": "¿Hacéis techos con luz indirecta en villas?",
+      "respuesta": "Sí, con foseados de pladur preparados para tira LED y acabados en pintura."
+    },
+    {
+      "pregunta": "¿Un armario de pladur sale más barato que uno de carpintería?",
+      "respuesta": "La estructura suele ser más económica; luego depende de las puertas y el interior que elijas."
+    }
+  ],
+  "estado": "BORRADOR tanda-17",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Aislar sin tocar el muro antiguo</h2><p>En las casas payesas reformadas de Santa Gertrudis, Sant Carles o Sant Llorenç, a veces se quiere aislar o igualar un muro interior sin perder la fachada encalada. Un trasdosado de pladur con aislamiento, separado del muro, mejora el confort sin tapar la humedad del muro: se deja ventilar la cámara entre ambos.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Villas con techos de diseño</h2><p>En las villas de la costa y las urbanizaciones, el pladur se usa para techos con foseados de luz indirecta, bandejas, cambios de altura y huecos para cortinas. Es el trabajo más decorativo que hacemos con placa, y se termina con pintura lisa.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos del pueblo y de Jesús</h2><p>En los pisos del pueblo de Santa Eulària, de Jesús o de Puig d'en Valls, los encargos más frecuentes son armarios empotrados, cabeceros, vestidores y tabiques para ganar un dormitorio.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Humedad: placa adecuada</h2><p>En casas cerca del mar o con poca ventilación usamos placa hidrófuga en baños y cocinas y dejamos ventilación en los trasdosados de muros con humedad.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pladur en Santa Eulalia</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede aislar una casa payesa con pladur por dentro?</summary><div class=\"pregunta__resp\"><p>Sí, con un trasdosado separado del muro y con aislamiento, dejando que el muro antiguo respire.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis techos con luz indirecta en villas?</summary><div class=\"pregunta__resp\"><p>Sí, con foseados de pladur preparados para tira LED y acabados en pintura.</p></div></details><details class=\"pregunta\"><summary>¿Un armario de pladur sale más barato que uno de carpintería?</summary><div class=\"pregunta__resp\"><p>La estructura suele ser más económica; luego depende de las puertas y el interior que elijas.</p></div></details></div></div></section>"
+}

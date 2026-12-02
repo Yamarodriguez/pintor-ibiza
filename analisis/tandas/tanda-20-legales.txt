@@ -1,0 +1,73 @@
+=== aviso-legal
+title: Aviso legal - Pintor Ibiza
+h1: Aviso legal
+desc: Aviso legal de pintor-ibiza.com: datos del titular de la web, condiciones de uso y propiedad intelectual.
+## Datos del titular
+En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), estos son los datos del titular de esta web:
+- **Titular:** [PENDIENTE: razón social o nombre y apellidos]
+- **NIF:** [PENDIENTE]
+- **Domicilio:** [PENDIENTE: dirección completa]
+- **Email:** [PENDIENTE]
+- **Teléfono:** [PENDIENTE]
+- **Datos registrales:** [PENDIENTE: solo si es una sociedad inscrita en el Registro Mercantil]
+## Objeto
+La web pintor-ibiza.com informa sobre los servicios de pintura del titular en la isla de Ibiza y permite pedir presupuesto mediante un formulario.
+## Condiciones de uso
+El acceso a la web es gratuito y no exige registro. Quien la usa se compromete a hacerlo de forma lícita y a no introducir datos falsos o de terceros en el formulario.
+## Propiedad intelectual
+Los textos, el diseño y el código de esta web pertenecen al titular o se usan con permiso. Las fotografías de terceros se identifican con su autor y licencia. No se permite copiar el contenido sin autorización.
+## Enlaces a otras webs
+La web enlaza a fuentes externas, como boletines oficiales o ayuntamientos, para justificar datos. El titular no responde del contenido de esas webs.
+## Responsabilidad
+Los precios y la información de esta web son orientativos. El precio de cada trabajo es el que figura en el presupuesto escrito.
+## Legislación aplicable
+Esta web se rige por la legislación española.
+
+=== politica-de-privacidad
+title: Política de privacidad - Pintor Ibiza
+h1: Política de privacidad
+desc: Cómo trata pintor-ibiza.com los datos que envías por el formulario de presupuesto: finalidad, base legal, plazos, destinatarios y derechos.
+## Responsable del tratamiento
+[PENDIENTE: razón social, NIF, dirección y email de contacto para privacidad.]
+## Qué datos tratamos
+Los que nos envías por el formulario: nombre, email, teléfono (si lo das), localidad y la descripción del trabajo. No pedimos más datos de los necesarios para responderte.
+## Para qué los usamos
+Para responder a tu consulta y prepararte el presupuesto que nos pides. No los usamos para enviarte publicidad ni los cedemos a terceros para ese fin.
+## Base legal
+La aplicación de medidas precontractuales a petición tuya (artículo 6.1.b del Reglamento General de Protección de Datos, RGPD) y tu consentimiento al enviar el formulario (artículo 6.1.a).
+## Cuánto tiempo los guardamos
+Mientras se tramita tu consulta y, si contratas el trabajo, durante la relación comercial y los plazos que exige la ley. [PENDIENTE: plazo concreto si no hay contratación, por ejemplo 12 meses.]
+## Quién más los trata
+- **Web3Forms**, el servicio que recibe el formulario y lo reenvía a nuestro email. [PENDIENTE: revisar su política y si implica transferencia internacional de datos.]
+- **Netlify**, el proveedor que aloja la web. [PENDIENTE: revisar su política y las garantías de transferencia internacional.]
+- [PENDIENTE: proveedor de correo electrónico.]
+## Tus derechos
+Puedes pedir acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad de tus datos, y retirar tu consentimiento, escribiendo a [PENDIENTE: email]. Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).
+
+=== politica-de-cookies
+title: Política de cookies - Pintor Ibiza
+h1: Política de cookies
+desc: Qué cookies usa pintor-ibiza.com. Ahora mismo la web no instala cookies ni usa herramientas de seguimiento.
+## Esta web no usa cookies
+pintor-ibiza.com no instala cookies propias ni de terceros. No tiene publicidad, no usa botones de redes sociales que rastreen y las fuentes tipográficas se sirven desde el propio dominio.
+## Si en el futuro se añade analítica
+Si se activa una herramienta de analítica que use cookies, como Google Analytics, esta página se actualizará con la lista de cookies, su finalidad y su duración, y antes de instalarlas se pedirá tu consentimiento, como exige el artículo 22.2 de la LSSI-CE.
+## Cómo borrar cookies de tu navegador
+Puedes ver y borrar las cookies de cualquier web desde la configuración de privacidad de tu navegador.
+
+=== condiciones
+title: Condiciones del servicio - Pintor Ibiza
+h1: Condiciones del servicio
+desc: Condiciones de los trabajos de pintura de pintor-ibiza.com: presupuesto, aceptación, plazos, pagos y garantías. Pendiente de completar.
+## Presupuesto
+El presupuesto es gratuito y sin compromiso. Detalla los trabajos por partidas, el tipo de pintura y el número de manos. [PENDIENTE: validez del presupuesto, por ejemplo 30 días.]
+## Aceptación y fecha de inicio
+[PENDIENTE: cómo se acepta (firma, email) y cómo se reserva la fecha.]
+## Trabajos no incluidos
+Lo que no aparece en el presupuesto no está incluido. Si durante la obra aparece algo imprevisto, como humedades ocultas o revoco suelto, se avisa y se presupuesta aparte antes de hacerlo.
+## Forma de pago
+[PENDIENTE: forma y plazos de pago. No se ha publicado ninguna condición de pago sin tu confirmación.]
+## Garantía
+[PENDIENTE: garantía que ofrecéis sobre los trabajos, si la hay.]
+## Cancelaciones y cambios de fecha
+[PENDIENTE: condiciones para cancelar o aplazar.]

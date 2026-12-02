@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayolista en San Antonio",
+  "url": "/escayolista-san-antonio/",
+  "slug": "escayolista-san-antonio",
+  "h1": "Escayolista en San Antonio",
+  "entradilla": "Trabajos de <strong>escayola en Sant Antoni de Portmany</strong>: renovación de techos en hoteles de la bahía, reparación de escayola en pisos del pueblo y techos decorativos en locales.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en San Antonio, Ibiza",
+  "metaDescripcion": "Escayolista en San Antonio (Ibiza): renovación de techos de escayola en hoteles y apartamentos, reparación en pisos del pueblo y techos para locales.",
+  "focusKeyword": "escayolista san antonio",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Merece la pena reparar los techos de escayola de un hotel antiguo?",
+      "respuesta": "Si las placas están firmes, sí: se reparan las juntas y se pinta. Si están deformadas o blandas, compensa sustituirlas."
+    },
+    {
+      "pregunta": "¿Podéis cambiar solo algunas placas del techo?",
+      "respuesta": "Sí, si conseguimos o fabricamos placas iguales. Después se pinta todo el techo para que no se note."
+    },
+    {
+      "pregunta": "¿La escayola sirve para aislar del ruido?",
+      "respuesta": "Por sí sola poco. Para aislar hace falta un techo doble con aislamiento, normalmente de pladur."
+    }
+  ],
+  "estado": "BORRADOR tanda-19",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Techos de hotel de otra época</h2><p>Muchos hoteles y apartamentos de la bahía se construyeron con techos de placas de escayola que hoy están agrietados, manchados o pasados de moda. Valoramos en cada caso si compensa reparar y pintar, o sustituir por un techo nuevo de escayola o de placa con iluminación integrada.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos del pueblo</h2><p>En las viviendas del núcleo, los trabajos más pedidos son reparar grietas del techo, cambiar placas dañadas por fugas y renovar molduras perimetrales. Lo hacemos junto con la pintura de toda la vivienda.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Locales de ocio y restauración</h2><p>En bares y restaurantes, la escayola sirve para techos con formas, cornisas y remates en barras. Combinada con pladur y aislamiento, ayuda también en la acústica del local.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Escayola frente a humedad</h2><p>En plantas bajas cercanas al mar, la humedad puede ablandar la escayola. Antes de reparar, comprobamos el estado de la placa y la causa de la humedad.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola en San Antonio</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Merece la pena reparar los techos de escayola de un hotel antiguo?</summary><div class=\"pregunta__resp\"><p>Si las placas están firmes, sí: se reparan las juntas y se pinta. Si están deformadas o blandas, compensa sustituirlas.</p></div></details><details class=\"pregunta\"><summary>¿Podéis cambiar solo algunas placas del techo?</summary><div class=\"pregunta__resp\"><p>Sí, si conseguimos o fabricamos placas iguales. Después se pinta todo el techo para que no se note.</p></div></details><details class=\"pregunta\"><summary>¿La escayola sirve para aislar del ruido?</summary><div class=\"pregunta__resp\"><p>Por sí sola poco. Para aislar hace falta un techo doble con aislamiento, normalmente de pladur.</p></div></details></div></div></section>"
+}

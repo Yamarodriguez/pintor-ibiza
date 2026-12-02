@@ -1,0 +1,207 @@
+{
+  "_nota": "Generado por scripts/fotos.py. Fotos que los textos insertan con <!--foto:ID-->; alt por página.",
+  "F001": {
+    "src": "/img/quitar-gotele-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Espátula ancha retirando el gotelé de una pared blanca para dejarla lisa",
+    "alts": {
+      "/quitar-gotele-alisar-paredes/": "Espátula ancha retirando el gotelé de una pared blanca para dejarla lisa"
+    }
+  },
+  "F002": {
+    "src": "/img/impermeabilizacion-cubierta-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Operario impermeabilizando una cubierta plana con rodillo de pértiga y pintura blanca",
+    "alts": {
+      "/impermeabilizaciones/": "Operario impermeabilizando una cubierta plana con rodillo de pértiga y pintura blanca"
+    }
+  },
+  "F003": {
+    "src": "/img/pintor-paredes-techos-ibiza.webp",
+    "ancho": 1200,
+    "alto": 675,
+    "alt": "Pintor de paredes y techos cubriendo con rodillo una pared azul claro con pintura blanca",
+    "alts": {
+      "/pintor-de-paredes-y-techos/": "Pintor de paredes y techos cubriendo con rodillo una pared azul claro con pintura blanca"
+    },
+    "estrecha": "/img/pintor-paredes-techos-ibiza-600.webp",
+    "anchoEstrecha": 600
+  },
+  "F004": {
+    "src": "/img/pintor-industrial-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Pintor industrial en plataforma elevadora pulverizando pintura blanca sobre una estructura metálica",
+    "alts": {
+      "/pintores-industriales/": "Pintor industrial en plataforma elevadora pulverizando pintura blanca sobre una estructura metálica"
+    }
+  },
+  "F006": {
+    "src": "/img/pladur-ibiza.webp",
+    "ancho": 1024,
+    "alto": 1024,
+    "alt": "Salón en obra con tabique de pladur con hornacinas y techo con foseado para luz",
+    "alts": {
+      "/pladur/": "Salón en obra con tabique de pladur con hornacinas y techo con foseado para luz",
+      "/remodelaciones-reformas-proyectos/": "Reforma de un salón con un tabique nuevo con hornacinas, listo para pintar"
+    },
+    "estrecha": "/img/pladur-ibiza-600.webp",
+    "anchoEstrecha": 600
+  },
+  "F007": {
+    "src": "/img/alisado-paredes-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Mano con guante pasando la llana de alisar por una pared lisa de color gris claro",
+    "alts": {
+      "/quitar-gotele-alisar-paredes/": "Mano con guante pasando la llana de alisar por una pared lisa de color gris claro",
+      "/microcemento/": "Llana extendiendo una capa fina de revestimiento gris sobre una superficie lisa"
+    }
+  },
+  "F008": {
+    "src": "/img/diseno-3d-pintura-ibiza.webp",
+    "ancho": 1200,
+    "alto": 852,
+    "alt": "Diseño 3D de una casa moderna de dos plantas iluminada al anochecer",
+    "alts": {
+      "/diseno-3d/": "Diseño 3D de una casa moderna de dos plantas iluminada al anochecer"
+    },
+    "estrecha": "/img/diseno-3d-pintura-ibiza-600.webp",
+    "anchoEstrecha": 600
+  },
+  "F009": {
+    "src": "/img/pintores-particulares-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Pintor arrodillado sobre un plástico protector removiendo la pintura antes de empezar",
+    "alts": {
+      "/pintores-particulares/": "Pintor arrodillado sobre un plástico protector removiendo la pintura antes de empezar",
+      "/empresa/": "Pintor con mono azul preparando la pintura sobre un plástico que protege el suelo"
+    }
+  },
+  "F010": {
+    "src": "/img/pintor-pisos-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Pintor de pisos subido a una escalera pintando con rodillo una pared gris azulada",
+    "alts": {
+      "/pintor-piso/": "Pintor de pisos subido a una escalera pintando con rodillo una pared gris azulada",
+      "/presupuesto/": "Pintor en una escalera de aluminio con rodillo y cubo de pintura en una vivienda"
+    }
+  },
+  "F126": {
+    "src": "/img/escayolista-ibiza.webp",
+    "ancho": 1080,
+    "alto": 1080,
+    "alt": "Escayolista con guante blanco sujetando una llana dentada sobre una pared de yeso",
+    "alts": {
+      "/escayolista/": "Escayolista con guante blanco sujetando una llana dentada sobre una pared de yeso",
+      "/pintar-reparar-grietas/": "Mano con guante y llana dentada sobre una pared de yeso preparada para reparar"
+    },
+    "estrecha": "/img/escayolista-ibiza-600.webp",
+    "anchoEstrecha": 600
+  },
+  "F127": {
+    "src": "/img/barnizado-madera-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Brocha aplicando barniz de tono rojizo sobre tablas de madera clara",
+    "alts": {
+      "/barnizado-de-madera/": "Brocha aplicando barniz de tono rojizo sobre tablas de madera clara",
+      "/lacados/": "Brocha de mango rojo aplicando acabado sobre tablas de madera"
+    }
+  },
+  "F129": {
+    "src": "/img/pintor-mural-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Dormitorio con un mural de montañas geométricas en grises y blancos pintado en la pared del cabecero",
+    "alts": {
+      "/pintor-mural/": "Dormitorio con un mural de montañas geométricas en grises y blancos pintado en la pared del cabecero"
+    }
+  },
+  "F130": {
+    "src": "/img/carpinteria-exterior-ibiza.webp",
+    "ancho": 1024,
+    "alto": 1024,
+    "alt": "Brocha ancha aplicando barniz oscuro sobre tablas de madera al aire libre",
+    "alts": {
+      "/pintura-barcos-carpinteria-exterior/": "Brocha ancha aplicando barniz oscuro sobre tablas de madera al aire libre",
+      "/pintor-muebles/": "Pintor de muebles barnizando tablas de madera con brocha ancha"
+    },
+    "estrecha": "/img/carpinteria-exterior-ibiza-600.webp",
+    "anchoEstrecha": 600
+  },
+  "F132": {
+    "src": "/img/pintores-interiores-ibiza.webp",
+    "ancho": 1024,
+    "alto": 1024,
+    "alt": "Pintor de interiores pintando de blanco una pared con rodillo de mango azul",
+    "alts": {
+      "/pintores-de-interiores/": "Pintor de interiores pintando de blanco una pared con rodillo de mango azul"
+    },
+    "estrecha": "/img/pintores-interiores-ibiza-600.webp",
+    "anchoEstrecha": 600
+  },
+  "F133": {
+    "src": "/img/pintor-piscinas-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Piscina vacía con la mitad de las paredes ya pintadas de azul intenso",
+    "alts": {
+      "/pintor-piscinas/": "Piscina vacía con la mitad de las paredes ya pintadas de azul intenso"
+    }
+  },
+  "F134": {
+    "src": "/img/apartamento-turistico-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Apartamento diáfano con paredes y techo blancos y cocina abierta",
+    "alts": {
+      "/pintor-hoteles-apartamentos-turisticos/": "Apartamento diáfano con paredes y techo blancos y cocina abierta"
+    }
+  },
+  "F135": {
+    "src": "/img/pintar-casas-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Casa de dos plantas con fachada blanca, tejado de teja y puertas de garaje marrones",
+    "alts": {
+      "/casas/": "Casa de dos plantas con fachada blanca, tejado de teja y puertas de garaje marrones",
+      "/pintura-de-exteriores/": "Fachada blanca de una casa de dos plantas con tejado de teja"
+    }
+  },
+  "F136": {
+    "src": "/img/fachadas-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Fachada de edificio en tono ocre con balcones de forja y contraventanas de madera",
+    "alts": {
+      "/pintores-de-fachadas/": "Fachada de edificio en tono ocre con balcones de forja y contraventanas de madera",
+      "/pintores-para-comunidades/": "Edificio de viviendas con fachada ocre y balcones de forja"
+    }
+  },
+  "F253": {
+    "src": "/img/fachada-plataforma-elevadora-ibiza.webp",
+    "ancho": 300,
+    "alto": 300,
+    "alt": "Operarios en una plataforma elevadora junto a la fachada blanca de un edificio",
+    "alts": {
+      "/pintores-para-comunidades/": "Operarios en una plataforma elevadora junto a la fachada blanca de un edificio"
+    }
+  },
+  "F254": {
+    "src": "/img/pintor-brocha-gorda-ibiza.webp",
+    "ancho": 1024,
+    "alto": 1024,
+    "alt": "Pintor de brocha gorda pasando el rodillo con pintura blanca por una pared lisa",
+    "alts": {
+      "/pintor-de-brocha-gorda/": "Pintor de brocha gorda pasando el rodillo con pintura blanca por una pared lisa",
+      "/baratos/": "Rodillo pintando de blanco una pared lisa"
+    },
+    "estrecha": "/img/pintor-brocha-gorda-ibiza-600.webp",
+    "anchoEstrecha": 600
+  }
+}

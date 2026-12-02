@@ -1,0 +1,32 @@
+{
+  "titulo": "Reformas",
+  "url": "/remodelaciones-reformas-proyectos/",
+  "slug": "remodelaciones-reformas-proyectos",
+  "h1": "Reformas y remodelaciones en Ibiza",
+  "entradilla": "Además de pintar, hacemos <strong>pequeñas reformas en Ibiza</strong>: tabiques de pladur, techos, alisados, cambios de distribución sencillos y renovación de pisos y casas antes de alquilar o vender.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Reformas y remodelaciones en Ibiza",
+  "metaDescripcion": "Reformas y remodelaciones en Ibiza con acabado de pintura incluido: pladur, techos, alisados, distribución y renovación de pisos y casas de alquiler.",
+  "focusKeyword": "reformas ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Hacéis reformas completas de baños y cocinas?",
+      "respuesta": "[PENDIENTE: confirmar si hacéis reformas completas o solo los trabajos de acabado.]"
+    },
+    {
+      "pregunta": "¿Una reforma pequeña necesita licencia en Ibiza?",
+      "respuesta": "Depende del municipio y del tipo de obra. Los trabajos interiores sin cambios de estructura suelen tener trámites más sencillos, pero hay que consultarlo con el ayuntamiento antes de empezar."
+    },
+    {
+      "pregunta": "¿Podéis coordinar la reforma si no vivo en la isla?",
+      "respuesta": "Sí. Te enviamos el presupuesto y te informamos del avance mientras dura la obra."
+    }
+  ],
+  "estado": "BORRADOR tanda-10",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Reformas que acaban en pintura</h2><p>Muchas reformas no necesitan una gran obra: abrir un hueco, levantar un tabique de pladur, bajar un techo para poner focos, quitar el gotelé y pintar. Las hacemos con el mismo equipo, de forma que no tienes que coordinar a varios gremios para un trabajo que acaba en pintura.</p><!--foto:F006--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué reformas hacemos</h2><ul><li>Tabiques, techos y trasdosados de <a href=\"/pladur/\">pladur</a>.</li><li>Techos y molduras de <a href=\"/escayolista/\">escayola</a>.</li><li><a href=\"/quitar-gotele-alisar-paredes/\">Alisado de paredes</a> y reparación de grietas.</li><li>Renovación completa de pintura y carpintería.</li><li>Pequeñas reparaciones de albañilería previas a la pintura.</li></ul><p>[PENDIENTE: confirmar qué otros oficios hacéis o subcontratáis: albañilería, electricidad, fontanería, carpintería.]</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Renovar para alquilar o vender</h2><p>Un piso o una villa que se va a alquilar o vender gana mucho con una renovación ligera: paredes lisas y blancas, puertas lacadas, techos sin manchas y carpintería exterior al día. Te ayudamos a decidir qué compensa hacer y qué no.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre reformas</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Hacéis reformas completas de baños y cocinas?</summary><div class=\"pregunta__resp\"><p>[PENDIENTE: confirmar si hacéis reformas completas o solo los trabajos de acabado.]</p></div></details><details class=\"pregunta\"><summary>¿Una reforma pequeña necesita licencia en Ibiza?</summary><div class=\"pregunta__resp\"><p>Depende del municipio y del tipo de obra. Los trabajos interiores sin cambios de estructura suelen tener trámites más sencillos, pero hay que consultarlo con el ayuntamiento antes de empezar.</p></div></details><details class=\"pregunta\"><summary>¿Podéis coordinar la reforma si no vivo en la isla?</summary><div class=\"pregunta__resp\"><p>Sí. Te enviamos el presupuesto y te informamos del avance mientras dura la obra.</p></div></details></div></div></section>"
+}

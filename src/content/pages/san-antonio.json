@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor San Antonio",
+  "url": "/san-antonio/",
+  "slug": "san-antonio",
+  "h1": "Pintor en San Antonio (Sant Antoni de Portmany)",
+  "entradilla": "Pintamos en <strong>Sant Antoni de Portmany</strong>: pisos y comunidades del pueblo, hoteles y apartamentos de la bahía, locales de ocio y casas de campo del interior.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en San Antonio (Sant Antoni de Portmany), Ibiza",
+  "metaDescripcion": "Pintores en San Antonio (Sant Antoni de Portmany, Ibiza): pisos, comunidades, hoteles, locales y casas de campo. Fachadas frente a la bahía.",
+  "focusKeyword": "pintor san antonio",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Pintáis bares y discotecas de Sant Antoni antes de la temporada?",
+      "respuesta": "Sí, en las semanas previas a la apertura, con calendario cerrado y por zonas."
+    },
+    {
+      "pregunta": "¿Hacéis fachadas de edificios de apartamentos frente a la bahía?",
+      "respuesta": "Sí, con pintura de fachada para ambiente marino y tratamiento del óxido de barandillas."
+    },
+    {
+      "pregunta": "¿Trabajáis también en el campo de Sant Antoni?",
+      "respuesta": "Sí: casas payesas y villas de Sant Rafel, Santa Agnès, Sant Mateu y Buscastell."
+    }
+  ],
+  "estado": "BORRADOR tanda-15",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Un pueblo que creció con el turismo</h2><p>Sant Antoni fue pionero del turismo en Ibiza: en 1987 ya tenía 81 establecimientos hoteleros con casi 13.000 plazas (<a href=\"https://www.enciclopedia.cat/gran-enciclopedia-catalana/sant-antoni-de-portmany\">Enciclopèdia Catalana</a>). Hoy el municipio tiene 29.132 habitantes (<a href=\"https://www.ine.es/jaxiT3/Tabla.htm?t=2860\">INE 2025</a>), casi todos en el núcleo de la bahía, entre bloques de pisos, hoteles y edificios de apartamentos de varias décadas.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Lo que más pintamos en Sant Antoni</h2><ul><li><strong>Hoteles y apartamentos</strong> que renuevan habitaciones y fachadas en invierno.</li><li><strong>Comunidades</strong> de bloques del pueblo: fachadas, escaleras y portales.</li><li><strong>Locales de ocio y restaurantes</strong> del paseo, que pintan antes de abrir.</li><li><strong>Pisos de residentes</strong>, cada vez más presentes en un pueblo que vive todo el año.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>La bahía y el interior</h2><p>Frente al mar, la fachada y el metal sufren sal y sol. Hacia el interior, en Sant Rafel, Santa Agnès, Sant Mateu o Buscastell, el municipio es de casas de campo dispersas, muchas payesas. Son dos tipos de trabajo distintos y los planificamos por separado.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Una iglesia que fue fortaleza</h2><p>La iglesia de Sant Antoni, fundada en 1385 y usada como fortaleza (<a href=\"https://ca.wikipedia.org/wiki/Sant_Antoni_de_Portmany\">Viquipèdia</a>), es Bien de Interés Cultural. Si tu casa está cerca, consulta con el Ayuntamiento si hay condiciones para la fachada.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en San Antonio</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Pintáis bares y discotecas de Sant Antoni antes de la temporada?</summary><div class=\"pregunta__resp\"><p>Sí, en las semanas previas a la apertura, con calendario cerrado y por zonas.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis fachadas de edificios de apartamentos frente a la bahía?</summary><div class=\"pregunta__resp\"><p>Sí, con pintura de fachada para ambiente marino y tratamiento del óxido de barandillas.</p></div></details><details class=\"pregunta\"><summary>¿Trabajáis también en el campo de Sant Antoni?</summary><div class=\"pregunta__resp\"><p>Sí: casas payesas y villas de Sant Rafel, Santa Agnès, Sant Mateu y Buscastell.</p></div></details></div></div></section>"
+}

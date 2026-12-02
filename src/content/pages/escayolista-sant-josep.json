@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayolista en Sant Josep",
+  "url": "/escayolista-sant-josep/",
+  "slug": "escayolista-sant-josep",
+  "h1": "Escayolista en Sant Josep",
+  "entradilla": "Trabajos de <strong>escayola en Sant Josep de sa Talaia</strong>: techos y molduras en villas, reparación de techos en apartamentos turísticos y detalles decorativos en hoteles y restaurantes.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en Sant Josep, Ibiza",
+  "metaDescripcion": "Escayolista en Sant Josep (Ibiza): molduras y techos decorativos en villas, reparación de techos en apartamentos y acabados para hoteles y restaurantes.",
+  "focusKeyword": "escayolista sant josep",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede hacer un arco de escayola entre dos estancias?",
+      "respuesta": "Sí, sobre una estructura de soporte. Queda continuo y se pinta como el resto de la pared."
+    },
+    {
+      "pregunta": "¿Por qué se abren las juntas del techo de escayola en mi apartamento?",
+      "respuesta": "Por la humedad y los cambios de temperatura cuando el piso pasa meses cerrado. Se repasan con escayola y cinta, y se pinta."
+    },
+    {
+      "pregunta": "¿Trabajáis con escayola en restaurantes de playa?",
+      "respuesta": "Sí, cuidando que estén en zonas protegidas del agua, porque la escayola no la soporta."
+    }
+  ],
+  "estado": "BORRADOR tanda-19",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Villas con detalle</h2><p>En las villas de la costa de Sant Josep, la escayola se reserva para los detalles: un techo abovedado liso, una cornisa que recoge una cortina, un arco entre salón y comedor o un nicho iluminado. Son piezas que dan carácter al interior y que se pintan en el mismo blanco que el resto de la casa.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Apartamentos que pasan el invierno cerrados</h2><p>En los apartamentos turísticos del sur y de la bahía de Portmany, los techos de escayola sufren con la humedad del invierno: aparecen manchas, se abren las juntas y la pintura se descascarilla. Antes de la temporada reparamos las juntas, sellamos las manchas y repintamos con antimoho.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Hoteles y restaurantes</h2><p>Para la restauración y la hostelería hacemos techos decorativos, molduras perimetrales y remates de barras y zonas de recepción, con perfiles a medida.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Arcos y bóvedas</h2><p>El estilo de muchas casas ibicencas incluye arcos y techos ligeramente abovedados. La escayola permite reproducir esas formas curvas en una reforma interior con un acabado continuo, sin juntas.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola en Sant Josep</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede hacer un arco de escayola entre dos estancias?</summary><div class=\"pregunta__resp\"><p>Sí, sobre una estructura de soporte. Queda continuo y se pinta como el resto de la pared.</p></div></details><details class=\"pregunta\"><summary>¿Por qué se abren las juntas del techo de escayola en mi apartamento?</summary><div class=\"pregunta__resp\"><p>Por la humedad y los cambios de temperatura cuando el piso pasa meses cerrado. Se repasan con escayola y cinta, y se pinta.</p></div></details><details class=\"pregunta\"><summary>¿Trabajáis con escayola en restaurantes de playa?</summary><div class=\"pregunta__resp\"><p>Sí, cuidando que estén en zonas protegidas del agua, porque la escayola no la soporta.</p></div></details></div></div></section>"
+}

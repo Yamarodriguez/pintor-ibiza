@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintura de exteriores",
+  "url": "/pintura-de-exteriores/",
+  "slug": "pintura-de-exteriores",
+  "h1": "Pintura de exteriores en Ibiza: terrazas, muros y pérgolas",
+  "entradilla": "Pintamos <strong>exteriores en Ibiza</strong>: terrazas, muros de jardín, porches, pérgolas, escaleras exteriores y suelos de terraza, con productos que aguantan el sol de la isla.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintura de exteriores en Ibiza: terrazas, muros y pérgolas",
+  "metaDescripcion": "Pintura de exteriores en Ibiza: muros de jardín, terrazas, porches, pérgolas y suelos exteriores con pinturas resistentes al sol, la lluvia y el salitre.",
+  "focusKeyword": "pintura exteriores ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Qué pintura uso para un muro de jardín con humedad?",
+      "respuesta": "Una pintura transpirable de exterior, después de sanear la base. Una plástica impermeable atrapa la humedad y acaba levantándose."
+    },
+    {
+      "pregunta": "¿Se puede pintar el suelo de la terraza?",
+      "respuesta": "Sí, si es de cemento. Hay pinturas específicas para suelos exteriores; cerca de la piscina conviene un acabado antideslizante."
+    },
+    {
+      "pregunta": "¿Pintáis escaleras y bancos de obra?",
+      "respuesta": "Sí, son parte del exterior y se pintan con el mismo tipo de producto que los muros o los suelos, según el uso."
+    }
+  ],
+  "estado": "BORRADOR tanda-5",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Exterior no es solo fachada</h2><p>Además de la fachada, una casa tiene muchos metros de exterior que se olvidan: el muro que separa de la carretera, la escalera que baja al jardín, el banco de obra del porche, la caseta de la depuradora o el suelo de la terraza. Son superficies muy expuestas que se ven en cuanto se entra.</p><!--foto:F135--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Muros y cerramientos</h2><p>Los muros de jardín suelen tener humedad en la base porque tocan la tierra. Hay que limpiar, sanear la parte baja y usar pintura transpirable. Si el muro es de piedra, se puede dejar vista y solo proteger, o encalar.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Terrazas y suelos exteriores</h2><p>Para suelos de terraza de cemento usamos pinturas para exterior de tráfico peatonal, con acabado antideslizante si hay piscina cerca. Las baldosas en buen estado mejor no pintarlas: pierden agarre.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Porches, pérgolas y madera</h2><p>La madera exterior se protege con lasur o esmalte con filtro solar, y se renueva antes de que se agriete. Lo contamos en <a href=\"/pintura-barcos-carpinteria-exterior/\">carpintería exterior y salitre</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cuándo pintar exteriores</h2><p>Con tiempo seco, sin viento fuerte y sin sol de mediodía en pleno verano, que seca la pintura demasiado rápido. En Ibiza, otoño y primavera son ideales.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintura de exteriores</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Qué pintura uso para un muro de jardín con humedad?</summary><div class=\"pregunta__resp\"><p>Una pintura transpirable de exterior, después de sanear la base. Una plástica impermeable atrapa la humedad y acaba levantándose.</p></div></details><details class=\"pregunta\"><summary>¿Se puede pintar el suelo de la terraza?</summary><div class=\"pregunta__resp\"><p>Sí, si es de cemento. Hay pinturas específicas para suelos exteriores; cerca de la piscina conviene un acabado antideslizante.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis escaleras y bancos de obra?</summary><div class=\"pregunta__resp\"><p>Sí, son parte del exterior y se pintan con el mismo tipo de producto que los muros o los suelos, según el uso.</p></div></details></div></div></section>"
+}

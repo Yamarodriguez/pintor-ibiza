@@ -1,0 +1,938 @@
+[
+ {
+  "id": "F209",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MONTSERRAT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: MONTSERRAT"
+ },
+ {
+  "id": "F210",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR MUSEROS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: MUSEROS"
+ },
+ {
+  "id": "F211",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR NAQUERA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: NAQUERA"
+ },
+ {
+  "id": "F212",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR NOU MOLES",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: NOU MOLES"
+ },
+ {
+  "id": "F213",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR OLIVA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: OLIVA"
+ },
+ {
+  "id": "F214",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR OLLERÍA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: OLLERÍA"
+ },
+ {
+  "id": "F215",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ONTINYENT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ONTINYENT"
+ },
+ {
+  "id": "F216",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ORRIOLS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ORRIOLS"
+ },
+ {
+  "id": "F217",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR PAIPORTA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: PAIPORTA"
+ },
+ {
+  "id": "F218",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR PATERNA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: PATERNA"
+ },
+ {
+  "id": "F219",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR PATRAIX",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: PATRAIX"
+ },
+ {
+  "id": "F220",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR PICANYA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: PICANYA"
+ },
+ {
+  "id": "F221",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR PICASSENT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: PICASSENT"
+ },
+ {
+  "id": "F222",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR PILES",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: PILES"
+ },
+ {
+  "id": "F223",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR POBLA DE FARNALS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: POBLA DE FARNALS"
+ },
+ {
+  "id": "F224",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR POBLA DE VALLBONA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: POBLA DE VALLBONA"
+ },
+ {
+  "id": "F225",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR PUIG",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: PUIG"
+ },
+ {
+  "id": "F226",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR PUZOL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: PUZOL"
+ },
+ {
+  "id": "F227",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR QUART DE POBLET",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: QUART DE POBLET"
+ },
+ {
+  "id": "F228",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR RAFELBUÑOL-RAFELBUNYOL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: RAFELBUÑOL-RAFELBUNYOL"
+ },
+ {
+  "id": "F229",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR REQUENA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: REQUENA"
+ },
+ {
+  "id": "F230",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR RIBARROJA DEL TURIA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: RIBARROJA DEL TURIA"
+ },
+ {
+  "id": "F231",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR ROCAFORT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ROCAFORT"
+ },
+ {
+  "id": "F232",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR RUZAFA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: RUZAFA"
+ },
+ {
+  "id": "F233",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR SAGUNTO",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: SAGUNTO"
+ },
+ {
+  "id": "F234",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR SAN ANTONIO BENAGÉBER",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: SAN ANTONIO BENAGÉBER"
+ },
+ {
+  "id": "F235",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR SANT PAU",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: SANT PAU"
+ },
+ {
+  "id": "F236",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR SEDAVÍ",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: SEDAVÍ"
+ },
+ {
+  "id": "F237",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR SILLA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: SILLA"
+ },
+ {
+  "id": "F238",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR SOLLANA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: SOLLANA"
+ },
+ {
+  "id": "F239",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR SUECA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: SUECA"
+ },
+ {
+  "id": "F240",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR TAVERNES BLANQUES",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: TAVERNES BLANQUES"
+ },
+ {
+  "id": "F241",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR TAVERNES DE VALLDIGNA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: TAVERNES DE VALLDIGNA"
+ },
+ {
+  "id": "F242",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR TORREFIEL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: TORREFIEL"
+ },
+ {
+  "id": "F243",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR TORRENT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: TORRENT"
+ },
+ {
+  "id": "F244",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR TURÍS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: TURÍS"
+ },
+ {
+  "id": "F245",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR UTIEL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: UTIEL"
+ },
+ {
+  "id": "F246",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR VILAMARXANT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: VILAMARXANT"
+ },
+ {
+  "id": "F247",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR VILLALONGA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: VILLALONGA"
+ },
+ {
+  "id": "F248",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR VILLANUEVA DE CASTELLÓN",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: VILLANUEVA DE CASTELLÓN"
+ },
+ {
+  "id": "F249",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR VINALESA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: VINALESA"
+ },
+ {
+  "id": "F250",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR XÀTIVA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: XÀTIVA"
+ },
+ {
+  "id": "F251",
+  "descripcion": "Salón vacío en obra con techo blanco y plafón redondo encendido, tabique de pladur con huecos y pared de ladrillo blanco, ventanas, suelo de madera y material de obra.",
+  "tema": "pladur",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "PLADUR XIRIVELLA/CHIRIVELLA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: XIRIVELLA/CHIRIVELLA"
+ },
+ {
+  "id": "F252",
+  "descripcion": "Hombre con chaleco azul marino y logotipo en el pecho sosteniendo una tableta y tocando la pantalla con el dedo, que muestra un documento con tablas.",
+  "tema": "presupuesto-documento",
+  "lugar": "otro",
+  "personas": true,
+  "texto_visible": "AXI (logotipo parcial en el chaleco)",
+  "aviso": "Logotipo de marca ajena en el chaleco; imagen de técnico no relacionado con pintura"
+ },
+ {
+  "id": "F253",
+  "descripcion": "Plataforma elevadora amarilla con operarios en la cesta junto a un edificio de fachada blanca con balcones y cornisa, bajo un cielo azul intenso.",
+  "tema": "fachada",
+  "lugar": "exterior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": "Baja resolución (300x300), figuras muy pequeñas"
+ },
+ {
+  "id": "F254",
+  "descripcion": "Mano sosteniendo un rodillo con mango azul que pinta de blanco una pared lisa blanca, con zona recién pintada visible y luz suave.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F255",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS AIELO DE MALFERIT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: AIELO DE MALFERIT"
+ },
+ {
+  "id": "F256",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALAQUÀS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALAQUÀS"
+ },
+ {
+  "id": "F257",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALBAIDA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALBAIDA"
+ },
+ {
+  "id": "F258",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALBAL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALBAL"
+ },
+ {
+  "id": "F259",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALBALAT DELS SORELLS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALBALAT DELS SORELLS"
+ },
+ {
+  "id": "F260",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALBERIC",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALBERIC"
+ },
+ {
+  "id": "F261",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALBORAYA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALBORAYA"
+ },
+ {
+  "id": "F262",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALCASSER",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALCASSER"
+ },
+ {
+  "id": "F263",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALCUDIA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALCUDIA"
+ },
+ {
+  "id": "F264",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALDAIA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALDAIA"
+ },
+ {
+  "id": "F265",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALFAFAR",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALFAFAR"
+ },
+ {
+  "id": "F266",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALFARA DEL PATRIARCA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALFARA DEL PATRIARCA"
+ },
+ {
+  "id": "F267",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALGEMESÍ",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALGEMESÍ"
+ },
+ {
+  "id": "F268",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALGINET",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALGINET"
+ },
+ {
+  "id": "F269",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALMASSERA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALMASSERA"
+ },
+ {
+  "id": "F270",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALMUSSAFES",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALMUSSAFES"
+ },
+ {
+  "id": "F271",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ALZIRA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ALZIRA"
+ },
+ {
+  "id": "F272",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ARRANCAPINS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ARRANCAPINS"
+ },
+ {
+  "id": "F273",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS AYORA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: AYORA"
+ },
+ {
+  "id": "F274",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BELLREGUARD",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BELLREGUARD"
+ },
+ {
+  "id": "F275",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BENAGUASIL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BENAGUASIL"
+ },
+ {
+  "id": "F276",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BENETÚSSER",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BENETÚSSER"
+ },
+ {
+  "id": "F277",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BENICALAP",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BENICALAP"
+ },
+ {
+  "id": "F278",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BENIFAIÓ",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BENIFAIÓ"
+ },
+ {
+  "id": "F279",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BENIMACLET",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BENIMACLET"
+ },
+ {
+  "id": "F280",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BENIMAMET",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BENIMAMET"
+ },
+ {
+  "id": "F281",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BENIPARRELL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BENIPARRELL"
+ },
+ {
+  "id": "F282",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BÉTERA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BÉTERA"
+ },
+ {
+  "id": "F283",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BLASCO IBÁÑEZ",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BLASCO IBÁÑEZ"
+ },
+ {
+  "id": "F284",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BOCAIRENT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BOCAIRENT"
+ },
+ {
+  "id": "F285",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BONREPÒS I MIRAMBELL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BONREPÒS I MIRAMBELL"
+ },
+ {
+  "id": "F286",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BUÑOL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BUÑOL"
+ },
+ {
+  "id": "F287",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS BURJASSOT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: BURJASSOT"
+ },
+ {
+  "id": "F288",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CABAÑAL",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CABAÑAL"
+ },
+ {
+  "id": "F289",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CAMPANAR",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CAMPANAR"
+ },
+ {
+  "id": "F290",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CANALS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CANALS"
+ },
+ {
+  "id": "F291",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CANET DE BERENGUER",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CANET DE BERENGUER"
+ },
+ {
+  "id": "F292",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CARCAIXENT",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CARCAIXENT"
+ },
+ {
+  "id": "F293",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CARLET",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CARLET"
+ },
+ {
+  "id": "F294",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CASINOS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CASINOS"
+ },
+ {
+  "id": "F295",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CATADAU",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CATADAU"
+ },
+ {
+  "id": "F296",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CATARROJA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CATARROJA"
+ },
+ {
+  "id": "F297",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CHESTE",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CHESTE"
+ },
+ {
+  "id": "F298",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CHIVA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CHIVA"
+ },
+ {
+  "id": "F299",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CORBERA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CORBERA"
+ },
+ {
+  "id": "F300",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS CULLERA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: CULLERA"
+ },
+ {
+  "id": "F301",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS DAIMÚS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: DAIMÚS"
+ },
+ {
+  "id": "F302",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS EL CARMEN",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: EL CARMEN"
+ },
+ {
+  "id": "F303",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS ELIANA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: ELIANA"
+ },
+ {
+  "id": "F304",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS FOIOS",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: FOIOS"
+ },
+ {
+  "id": "F305",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS GANDÍA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: GANDÍA"
+ },
+ {
+  "id": "F306",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS GODELLA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: GODELLA"
+ },
+ {
+  "id": "F307",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS GODELLETA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: GODELLETA"
+ },
+ {
+  "id": "F308",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS GUADASSUAR",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: GUADASSUAR"
+ },
+ {
+  "id": "F309",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS LA CREU DEL GRAU",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: LA CREU DEL GRAU"
+ },
+ {
+  "id": "F310",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS LA RAIOSA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: LA RAIOSA"
+ },
+ {
+  "id": "F311",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS L’HORT DE SENABRE",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: L’HORT DE SENABRE"
+ },
+ {
+  "id": "F312",
+  "descripcion": "Brazo de pintor con manga azul pasando un rodillo con pintura blanca por una pared, dejando una parte blanca y otra todavía azul celeste.",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "FACHADAS LLÍRIA",
+  "aviso": "Texto superpuesto con nombre de localidad valenciana: LLÍRIA"
+ }
+]

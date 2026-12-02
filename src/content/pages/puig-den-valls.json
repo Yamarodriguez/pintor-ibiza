@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Puig d'en Valls",
+  "url": "/puig-den-valls/",
+  "slug": "puig-den-valls",
+  "h1": "Pintor en Puig d'en Valls, Ibiza",
+  "entradilla": "Pintamos en <strong>Puig d'en Valls</strong>, el barrio residencial a dos kilómetros de Ibiza ciudad: casas de una planta, adosados y bloques de pisos de quienes viven en la isla todo el año.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Puig d'en Valls, Ibiza: pisos y adosados",
+  "metaDescripcion": "Pintores en Puig d'en Valls (Ibiza): casas de una planta, adosados y pisos de residentes junto a la ciudad. Interiores, fachadas, rejas y patios.",
+  "focusKeyword": "pintor puig d'en valls",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cuánto se tarda en pintar una casa de una planta?",
+      "respuesta": "Depende de los metros y del estado, pero una casa baja con patio suele ser un trabajo de pocos días. Te damos la duración con el presupuesto."
+    },
+    {
+      "pregunta": "¿Pintáis los muros del patio y la fachada a la vez que el interior?",
+      "respuesta": "Sí, y conviene hacerlo junto: se aprovecha el mismo desplazamiento y el mismo material."
+    },
+    {
+      "pregunta": "¿Mi casa en Puig d'en Valls es de Eivissa o de Santa Eulària?",
+      "respuesta": "Depende de la calle: el núcleo está repartido entre los dos términos. Lo comprobamos si hace falta un permiso."
+    }
+  ],
+  "estado": "BORRADOR tanda-14",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>De zona campesina a barrio dormitorio</h2><p>Puig d'en Valls fue zona de campo y se convirtió en barrio residencial a poco más de 2 km de la capital; conserva un molino de finales del siglo XVIII y su iglesia es de 1971 (<a href=\"https://visitsantaeulalia.com/es/pueblos-y-patrimonio/pueblos/puig-den-valls\">Visit Santa Eulalia</a>). El núcleo creció desde los años 70 con viviendas unifamiliares, casi todas de una planta, junto a bloques de pisos (<a href=\"https://ca.wikipedia.org/wiki/Puig_d'en_Valls\">Viquipèdia</a>).</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas de una planta: trabajo completo en pocos días</h2><p>Una casa baja con patio es un trabajo cómodo: sin andamios grandes, con todo a mano. Solemos pintarla entera de una vez: interior, fachada, muro del patio, rejas de ventanas y portón. Si las rejas tienen óxido, se tratan antes; mira <a href=\"/pintar-rejas/\">pintar rejas</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos y comunidades del barrio</h2><p>En los bloques, pintamos pisos completos y zonas comunes. Al ser vivienda de residentes, organizamos el trabajo para que puedas seguir en casa mientras pintamos.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Un barrio entre dos municipios</h2><p>Parte del núcleo cae dentro del término de Eivissa y parte en Santa Eulària des Riu. Para pintar por dentro no cambia nada, pero si hay que ocupar la acera con andamio, el permiso lo da el ayuntamiento que corresponda.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Puig d'en Valls</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cuánto se tarda en pintar una casa de una planta?</summary><div class=\"pregunta__resp\"><p>Depende de los metros y del estado, pero una casa baja con patio suele ser un trabajo de pocos días. Te damos la duración con el presupuesto.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis los muros del patio y la fachada a la vez que el interior?</summary><div class=\"pregunta__resp\"><p>Sí, y conviene hacerlo junto: se aprovecha el mismo desplazamiento y el mismo material.</p></div></details><details class=\"pregunta\"><summary>¿Mi casa en Puig d'en Valls es de Eivissa o de Santa Eulària?</summary><div class=\"pregunta__resp\"><p>Depende de la calle: el núcleo está repartido entre los dos términos. Lo comprobamos si hace falta un permiso.</p></div></details></div></div></section>"
+}

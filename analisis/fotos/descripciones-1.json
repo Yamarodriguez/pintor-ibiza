@@ -1,0 +1,938 @@
+[
+ {
+  "id": "F001",
+  "descripcion": "Mano con una espátula ancha alisando una pared blanca con acabado rugoso a la izquierda y zona ya lisa a la derecha",
+  "tema": "gotele-alisado",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F002",
+  "descripcion": "Operario con guantes y botas pasando un rodillo con pértiga roja por una cubierta plana pintada de blanco, junto a un cubo de pintura",
+  "tema": "impermeabilizacion-cubierta",
+  "lugar": "exterior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F003",
+  "descripcion": "Brazo de un pintor con camiseta azul pasando un rodillo blanco por una pared que se cubre de blanco sobre un fondo azul claro",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F004",
+  "descripcion": "Pintor con mono blanco en una plataforma elevadora amarilla pulverizando pintura blanca sobre una estructura metálica contra un cielo azul",
+  "tema": "industrial-nave",
+  "lugar": "exterior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F005",
+  "descripcion": "Collage de varias fotos: dos operarios con planos en una casa en obra, una familia con una niña y una escalera de tijera, con rótulo de pintura",
+  "tema": "logo-grafico",
+  "lugar": "otro",
+  "personas": true,
+  "texto_visible": "SERVICIOS PINTURA LO QUE TU LUGAR NECESITA",
+  "aviso": "Imagen de collage publicitario con texto superpuesto; no es una foto limpia"
+ },
+ {
+  "id": "F006",
+  "descripcion": "Salón amplio en reforma, con paredes y techo blancos, tabique con hornacinas, suelo laminado claro, restos de obra y listones en el suelo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": false,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F007",
+  "descripcion": "Mano con guante naranja pasando una llana de alisar por una superficie lisa gris claro",
+  "tema": "gotele-alisado",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F008",
+  "descripcion": "Vivienda moderna de dos plantas con voladizo y luces cálidas al anochecer, con dos coches en la entrada y el rótulo superpuesto",
+  "tema": "casa-chalet",
+  "lugar": "exterior",
+  "personas": false,
+  "texto_visible": "DISEÑO 3D",
+  "aviso": "Posible render 3D con texto superpuesto, no es una foto de obra de pintura"
+ },
+ {
+  "id": "F009",
+  "descripcion": "Pintor con gorra azul, mono azul y camiseta blanca arrodillado sobre plástico protector, removiendo pintura en un cubo blanco ante una pared gris azulada",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F010",
+  "descripcion": "Pintor con mono azul subido a una escalera de aluminio pasando un rodillo por una pared gris azulada, con cubos de pintura en el suelo",
+  "tema": "pared-interior",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "",
+  "aviso": ""
+ },
+ {
+  "id": "F011",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA AIELO DE MALFERIT",
+  "aviso": "Texto visible con topónimo valenciano: Aielo De Malferit; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F012",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALAQUÀS",
+  "aviso": "Texto visible con topónimo valenciano: Alaquàs; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F013",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALBAIDA",
+  "aviso": "Texto visible con topónimo valenciano: Albaida; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F014",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALBAL",
+  "aviso": "Texto visible con topónimo valenciano: Albal; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F015",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALBALAT DELS SORELLS",
+  "aviso": "Texto visible con topónimo valenciano: Albalat Dels Sorells; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F016",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALBERIC",
+  "aviso": "Texto visible con topónimo valenciano: Alberic; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F017",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALBORAYA",
+  "aviso": "Texto visible con topónimo valenciano: Alboraya; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F018",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALCASSER",
+  "aviso": "Texto visible con topónimo valenciano: Alcasser; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F019",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALCUDIA",
+  "aviso": "Texto visible con topónimo valenciano: Alcudia; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F020",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALDAIA",
+  "aviso": "Texto visible con topónimo valenciano: Aldaia; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F021",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALFAFAR",
+  "aviso": "Texto visible con topónimo valenciano: Alfafar; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F022",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALFARA DEL PATRIARCA",
+  "aviso": "Texto visible con topónimo valenciano: Alfara Del Patriarca; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F023",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALGEMESÍ",
+  "aviso": "Texto visible con topónimo valenciano: Algemesí; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F024",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALGINET",
+  "aviso": "Texto visible con topónimo valenciano: Alginet; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F025",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALMASSERA",
+  "aviso": "Texto visible con topónimo valenciano: Almassera; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F026",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALMUSSAFES",
+  "aviso": "Texto visible con topónimo valenciano: Almussafes; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F027",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ALZIRA",
+  "aviso": "Texto visible con topónimo valenciano: Alzira; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F028",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ARRANCAPINS",
+  "aviso": "Texto visible con topónimo valenciano: Arrancapins; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F029",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA AYORA",
+  "aviso": "Texto visible con topónimo valenciano: Ayora; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F030",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BELLREGUARD",
+  "aviso": "Texto visible con topónimo valenciano: Bellreguard; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F031",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BENAGUASIL",
+  "aviso": "Texto visible con topónimo valenciano: Benaguasil; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F032",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BENETÚSSER",
+  "aviso": "Texto visible con topónimo valenciano: Benetússer; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F033",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BENICALAP",
+  "aviso": "Texto visible con topónimo valenciano: Benicalap; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F034",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BENIFAIÓ",
+  "aviso": "Texto visible con topónimo valenciano: Benifaió; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F035",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BENIMACLET",
+  "aviso": "Texto visible con topónimo valenciano: Benimaclet; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F036",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BENIMAMET",
+  "aviso": "Texto visible con topónimo valenciano: Benimamet; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F037",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BENIPARRELL",
+  "aviso": "Texto visible con topónimo valenciano: Beniparrell; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F038",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BÉTERA",
+  "aviso": "Texto visible con topónimo valenciano: Bétera; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F039",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BLASCO IBÁÑEZ",
+  "aviso": "Texto visible con topónimo valenciano: Blasco Ibáñez; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F040",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BOCAIRENT",
+  "aviso": "Texto visible con topónimo valenciano: Bocairent; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F041",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BONREPÒS I MIRAMBELL",
+  "aviso": "Texto visible con topónimo valenciano: Bonrepòs I Mirambell; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F042",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BUÑOL",
+  "aviso": "Texto visible con topónimo valenciano: Buñol; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F043",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA BURJASSOT",
+  "aviso": "Texto visible con topónimo valenciano: Burjassot; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F044",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CABAÑAL",
+  "aviso": "Texto visible con topónimo valenciano: Cabañal; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F045",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CAMPANAR",
+  "aviso": "Texto visible con topónimo valenciano: Campanar; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F046",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CANALS",
+  "aviso": "Texto visible con topónimo valenciano: Canals; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F047",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CANET DE BERENGUER",
+  "aviso": "Texto visible con topónimo valenciano: Canet De Berenguer; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F048",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CARCAIXENT",
+  "aviso": "Texto visible con topónimo valenciano: Carcaixent; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F049",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CARLET",
+  "aviso": "Texto visible con topónimo valenciano: Carlet; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F050",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CASINOS",
+  "aviso": "Texto visible con topónimo valenciano: Casinos; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F051",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CATADAU",
+  "aviso": "Texto visible con topónimo valenciano: Catadau; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F052",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CATARROJA",
+  "aviso": "Texto visible con topónimo valenciano: Catarroja; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F053",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CHESTE",
+  "aviso": "Texto visible con topónimo valenciano: Cheste; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F054",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CHIVA",
+  "aviso": "Texto visible con topónimo valenciano: Chiva; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F055",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CORBERA",
+  "aviso": "Texto visible con topónimo valenciano: Corbera; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F056",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA CULLERA",
+  "aviso": "Texto visible con topónimo valenciano: Cullera; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F057",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA DAIMÚS",
+  "aviso": "Texto visible con topónimo valenciano: Daimús; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F058",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA EL CARMEN",
+  "aviso": "Texto visible con topónimo valenciano: El Carmen; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F059",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ELIANA",
+  "aviso": "Texto visible con topónimo valenciano: Eliana; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F060",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA FOIOS",
+  "aviso": "Texto visible con topónimo valenciano: Foios; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F061",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA GANDÍA",
+  "aviso": "Texto visible con topónimo valenciano: Gandía; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F062",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA GODELLA",
+  "aviso": "Texto visible con topónimo valenciano: Godella; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F063",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA GODELLETA",
+  "aviso": "Texto visible con topónimo valenciano: Godelleta; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F064",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA GUADASSUAR",
+  "aviso": "Texto visible con topónimo valenciano: Guadassuar; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F065",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA LA CREU DEL GRAU",
+  "aviso": "Texto visible con topónimo valenciano: La Creu Del Grau; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F066",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA LA RAIOSA",
+  "aviso": "Texto visible con topónimo valenciano: La Raiosa; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F067",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA L’HORT DE SENABRE",
+  "aviso": "Texto visible con topónimo valenciano: L’Hort De Senabre; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F068",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA LLÍRIA",
+  "aviso": "Texto visible con topónimo valenciano: Llíria; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F069",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA LLOMBAI",
+  "aviso": "Texto visible con topónimo valenciano: Llombai; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F070",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MALILLA",
+  "aviso": "Texto visible con topónimo valenciano: Malilla; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F071",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MALVARROSA",
+  "aviso": "Texto visible con topónimo valenciano: Malvarrosa; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F072",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MANISES",
+  "aviso": "Texto visible con topónimo valenciano: Manises; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F073",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MARINES",
+  "aviso": "Texto visible con topónimo valenciano: Marines; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F074",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MASSAMAGRELL",
+  "aviso": "Texto visible con topónimo valenciano: Massamagrell; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F075",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MASSANASSA",
+  "aviso": "Texto visible con topónimo valenciano: Massanassa; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F076",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MELIANA",
+  "aviso": "Texto visible con topónimo valenciano: Meliana; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F077",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MESTALLA",
+  "aviso": "Texto visible con topónimo valenciano: Mestalla; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F078",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MIRAMAR",
+  "aviso": "Texto visible con topónimo valenciano: Miramar; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F079",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MISLATA",
+  "aviso": "Texto visible con topónimo valenciano: Mislata; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F080",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MOIXENT",
+  "aviso": "Texto visible con topónimo valenciano: Moixent; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F081",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MONCADA",
+  "aviso": "Texto visible con topónimo valenciano: Moncada; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F082",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MONTEOLIVETE",
+  "aviso": "Texto visible con topónimo valenciano: Monteolivete; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F083",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MONTSERRAT",
+  "aviso": "Texto visible con topónimo valenciano: Montserrat; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F084",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA MUSEROS",
+  "aviso": "Texto visible con topónimo valenciano: Museros; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F085",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA NAQUERA",
+  "aviso": "Texto visible con topónimo valenciano: Naquera; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F086",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA NOU MOLES",
+  "aviso": "Texto visible con topónimo valenciano: Nou Moles; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F087",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA OLIVA",
+  "aviso": "Texto visible con topónimo valenciano: Oliva; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F088",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA OLLERÍA",
+  "aviso": "Texto visible con topónimo valenciano: Ollería; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F089",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ONTINYENT",
+  "aviso": "Texto visible con topónimo valenciano: Ontinyent; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F090",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA ORRIOLS",
+  "aviso": "Texto visible con topónimo valenciano: Orriols; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F091",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA PAIPORTA",
+  "aviso": "Texto visible con topónimo valenciano: Paiporta; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F092",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA PATERNA",
+  "aviso": "Texto visible con topónimo valenciano: Paterna; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F093",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA PATRAIX",
+  "aviso": "Texto visible con topónimo valenciano: Patraix; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F094",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA PICANYA",
+  "aviso": "Texto visible con topónimo valenciano: Picanya; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F095",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA PICASSENT",
+  "aviso": "Texto visible con topónimo valenciano: Picassent; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F096",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA PILES",
+  "aviso": "Texto visible con topónimo valenciano: Piles; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F097",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA POBLA DE FARNALS",
+  "aviso": "Texto visible con topónimo valenciano: Pobla De Farnals; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F098",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA POBLA DE VALLBONA",
+  "aviso": "Texto visible con topónimo valenciano: Pobla De Vallbona; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F099",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA PUIG",
+  "aviso": "Texto visible con topónimo valenciano: Puig; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F100",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA PUZOL",
+  "aviso": "Texto visible con topónimo valenciano: Puzol; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F101",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA QUART DE POBLET",
+  "aviso": "Texto visible con topónimo valenciano: Quart De Poblet; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F102",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA RAFELBUÑOL-RAFELBUNYOL",
+  "aviso": "Texto visible con topónimo valenciano: Rafelbuñol-Rafelbunyol; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F103",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA REQUENA",
+  "aviso": "Texto visible con topónimo valenciano: Requena; imagen con rótulo de localidad superpuesto"
+ },
+ {
+  "id": "F104",
+  "descripcion": "Mano con guante de lana blanco sujetando una llana dentada de mango de madera sobre una pared clara, con banda azul y texto inferior",
+  "tema": "escayola-molduras",
+  "lugar": "interior",
+  "personas": true,
+  "texto_visible": "ESCAYOLISTA RIBARROJA DEL TURIA",
+  "aviso": "Texto visible con topónimo valenciano: Ribarroja Del Turia; imagen con rótulo de localidad superpuesto"
+ }
+]

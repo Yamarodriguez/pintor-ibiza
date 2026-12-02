@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Dalt Vila",
+  "url": "/dalt-vila/",
+  "slug": "dalt-vila",
+  "h1": "Pintor en Dalt Vila, Ibiza",
+  "entradilla": "Pintamos casas y pisos en <strong>Dalt Vila</strong>, la ciudad alta amurallada de Ibiza: muros antiguos, cal, calles en cuesta sin acceso para vehículos y normas de protección del patrimonio.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Dalt Vila, Ibiza: casas del recinto amurallado",
+  "metaDescripcion": "Pintar en Dalt Vila: casas antiguas de muro grueso, cal y fachadas protegidas dentro del recinto amurallado de Ibiza. Accesos a pie y permisos.",
+  "focusKeyword": "pintor dalt vila",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Puedo pintar la fachada de mi casa en Dalt Vila del color que quiera?",
+      "respuesta": "No. El casco histórico está protegido por un plan especial y la fachada tiene que respetar sus criterios. Hay que consultar con Urbanismo de Eivissa antes de elegir color y acabado."
+    },
+    {
+      "pregunta": "¿Cómo subís el material si no entran coches?",
+      "respuesta": "Lo descargamos en el punto más cercano permitido y lo subimos a mano. Lo planificamos antes para no perder tiempo durante la obra."
+    },
+    {
+      "pregunta": "¿Qué pintura conviene en una casa antigua de Dalt Vila?",
+      "respuesta": "En muros de piedra y cal, productos transpirables como la cal o el silicato. La pintura plástica atrapa la humedad del muro."
+    }
+  ],
+  "estado": "BORRADOR tanda-11",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pintar dentro de un recinto Patrimonio Mundial</h2><p>Dalt Vila forma parte del bien inscrito por la UNESCO en 1999 como «Ibiza, Biodiversidad y Cultura» (<a href=\"https://worldheritageoutlook.iucn.org/node/1100\">IUCN World Heritage Outlook</a>), y sus murallas del siglo XVI son Bien de Interés Cultural (<a href=\"https://es.wikipedia.org/wiki/Dalt_Vila\">Wikipedia</a>). Eso significa que el aspecto exterior de los edificios está protegido: cualquier trabajo en fachada debe ajustarse al plan especial del casco histórico y consultarse con el Ayuntamiento antes de empezar.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas de muro grueso y cal</h2><p>La mayoría de las viviendas son antiguas, con muros de piedra y mortero de cal y patios interiores. Son paredes que necesitan respirar: la pintura plástica sobre ellas acaba abombándose por la humedad. Por dentro solemos trabajar con cal o pinturas minerales; lo explicamos en <a href=\"/encalado-casas-payesas/\">encalado</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Llegar con el material</h2><p>Las calles de Dalt Vila son estrechas, en cuesta y con el tráfico restringido. El material sube a mano o en carretilla desde el punto más cercano donde se puede descargar, y eso hay que preverlo en tiempo y en presupuesto. También la retirada de escombros, si hay que rascar paredes viejas.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Interiores con historia</h2><p>Techos con vigas de madera, paredes irregulares, alféizares profundos y escaleras estrechas. Aquí no buscamos una pared perfectamente lisa, sino respetar el carácter de la casa: reparar, sanear y pintar con productos compatibles con lo que ya hay.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Dalt Vila</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Puedo pintar la fachada de mi casa en Dalt Vila del color que quiera?</summary><div class=\"pregunta__resp\"><p>No. El casco histórico está protegido por un plan especial y la fachada tiene que respetar sus criterios. Hay que consultar con Urbanismo de Eivissa antes de elegir color y acabado.</p></div></details><details class=\"pregunta\"><summary>¿Cómo subís el material si no entran coches?</summary><div class=\"pregunta__resp\"><p>Lo descargamos en el punto más cercano permitido y lo subimos a mano. Lo planificamos antes para no perder tiempo durante la obra.</p></div></details><details class=\"pregunta\"><summary>¿Qué pintura conviene en una casa antigua de Dalt Vila?</summary><div class=\"pregunta__resp\"><p>En muros de piedra y cal, productos transpirables como la cal o el silicato. La pintura plástica atrapa la humedad del muro.</p></div></details></div></div></section>"
+}

@@ -1,0 +1,36 @@
+{
+  "titulo": "Encalado de casas payesas",
+  "url": "/encalado-casas-payesas/",
+  "slug": "encalado-casas-payesas",
+  "h1": "Encalado y pintura a la cal de casas payesas en Ibiza",
+  "entradilla": "El <strong>encalado</strong> es el acabado tradicional de la casa payesa de Ibiza. Encalamos muros, fachadas y patios con cal, respetando cómo respira la construcción antigua.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Encalado de casas payesas en Ibiza: pintura a la cal",
+  "metaDescripcion": "Encalado de casas payesas en Ibiza: pintura a la cal en muros de piedra, fachadas y patios. Por qué la pintura plástica falla sobre la cal.",
+  "focusKeyword": "encalado casa payesa ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cada cuánto hay que encalar una casa?",
+      "respuesta": "La cal se va lavando con la lluvia, así que necesita repasos más frecuentes que una pintura plástica. Las paredes más expuestas al viento y a la lluvia son las primeras en pedirlo."
+    },
+    {
+      "pregunta": "¿Se puede encalar encima de pintura plástica?",
+      "respuesta": "No directamente: la cal no se agarra bien sobre plástico. Hay que retirar la pintura o usar una imprimación y un producto compatible, como el silicato."
+    },
+    {
+      "pregunta": "¿La cal mancha la ropa al rozar la pared?",
+      "respuesta": "Una cal bien aplicada, en capas finas y bien fraguadas, apenas suelta polvo. Si la pared mancha mucho, suele ser por capas demasiado gruesas o por una cal de mala calidad."
+    },
+    {
+      "pregunta": "¿Encaláis también interiores?",
+      "respuesta": "Sí. Dentro de casa la cal da un acabado mate y natural y ayuda en paredes con humedad por capilaridad."
+    }
+  ],
+  "estado": "BORRADOR tanda-3",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>La cal y la casa payesa</h2><p>Las casas payesas se levantaron con muros gruesos de piedra y mortero de cal, y se blanqueaban con cal año tras año. Ese blanco no es solo estético: la cal deja que el muro expulse la humedad que sube del terreno, es ligeramente desinfectante y refleja el sol del verano. Cuando una casa de este tipo se pinta con pintura plástica, la humedad queda atrapada, aparecen bolsas y la pintura se cae a trozos.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo encalamos</h2><h3>Limpieza del muro</h3><p>Retiramos la cal suelta, el polvo y, si las hay, las capas de pintura plástica que se estén desprendiendo. Si toda la fachada tiene plástica bien adherida, valoramos otra solución transpirable.</p><h3>Reparación con mortero de cal</h3><p>Rellenamos huecos y juntas con mortero de cal, no de cemento: el cemento es más rígido e impermeable y acaba agrietándose junto a la piedra.</p><h3>Aplicación de la lechada</h3><p>Damos varias manos finas de cal apagada, con brocha y humedeciendo el muro antes. Varias capas delgadas aguantan mucho mejor que una gruesa.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cal, silicato o pintura plástica</h2><ul><li><strong>Cal:</strong> la opción tradicional y la más transpirable. Hay que renovarla con más frecuencia.</li><li><strong>Pintura de silicato:</strong> muy transpirable y más duradera; se usa cuando el muro ya no admite bien la cal.</li><li><strong>Pintura plástica:</strong> solo en paredes de cemento o ladrillo sin humedad. Sobre piedra y cal suele dar problemas.</li></ul></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas payesas reformadas y villas de estilo ibicenco</h2><p>Muchas casas payesas se han ampliado con partes nuevas de bloque u hormigón. En esos casos combinamos productos: cal o silicato en los muros antiguos y pintura de fachada en los nuevos, cuidando que el blanco quede igual en toda la casa.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre el encalado</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cada cuánto hay que encalar una casa?</summary><div class=\"pregunta__resp\"><p>La cal se va lavando con la lluvia, así que necesita repasos más frecuentes que una pintura plástica. Las paredes más expuestas al viento y a la lluvia son las primeras en pedirlo.</p></div></details><details class=\"pregunta\"><summary>¿Se puede encalar encima de pintura plástica?</summary><div class=\"pregunta__resp\"><p>No directamente: la cal no se agarra bien sobre plástico. Hay que retirar la pintura o usar una imprimación y un producto compatible, como el silicato.</p></div></details><details class=\"pregunta\"><summary>¿La cal mancha la ropa al rozar la pared?</summary><div class=\"pregunta__resp\"><p>Una cal bien aplicada, en capas finas y bien fraguadas, apenas suelta polvo. Si la pared mancha mucho, suele ser por capas demasiado gruesas o por una cal de mala calidad.</p></div></details><details class=\"pregunta\"><summary>¿Encaláis también interiores?</summary><div class=\"pregunta__resp\"><p>Sí. Dentro de casa la cal da un acabado mate y natural y ayuda en paredes con humedad por capilaridad.</p></div></details></div></div></section>"
+}

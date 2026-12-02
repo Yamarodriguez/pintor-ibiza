@@ -1,0 +1,32 @@
+{
+  "titulo": "Mantenimiento entre temporadas",
+  "url": "/mantenimiento-pintura-temporada/",
+  "slug": "mantenimiento-pintura-temporada",
+  "h1": "Mantenimiento de pintura entre temporadas en Ibiza",
+  "entradilla": "Repintamos y reparamos <strong>villas, apartamentos, locales y hoteles de Ibiza entre noviembre y abril</strong>, para que todo esté listo cuando empieza la temporada.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Mantenimiento de pintura entre temporadas en Ibiza",
+  "metaDescripcion": "Mantenimiento de pintura fuera de temporada en Ibiza: repaso de interiores, fachadas, carpintería y metal de noviembre a abril, antes de los primeros clientes.",
+  "focusKeyword": "mantenimiento pintura ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cuándo hay que reservar el mantenimiento de invierno?",
+      "respuesta": "Cuanto antes, mejor. Si se reserva en otoño, hay margen para elegir fecha; en marzo y abril la demanda es muy alta."
+    },
+    {
+      "pregunta": "¿Se puede pintar exterior en invierno en Ibiza?",
+      "respuesta": "Sí, en días secos y templados, que en la isla son frecuentes. Se evitan los días de lluvia y de mucha humedad."
+    },
+    {
+      "pregunta": "¿Hacéis contratos de mantenimiento cada año?",
+      "respuesta": "[PENDIENTE: confirmar si ofrecéis mantenimiento anual pactado.] Lo que sí hacemos es revisar la propiedad cada invierno y presupuestar lo que necesite."
+    }
+  ],
+  "estado": "BORRADOR tanda-3",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Por qué pintar en invierno en Ibiza</h2><p>La vida de la isla gira alrededor de la temporada. En verano, las casas están ocupadas, los negocios abiertos y muchas zonas turísticas tienen limitadas las obras molestas. En invierno ocurre lo contrario: casas vacías, locales cerrados y tiempo suficiente para trabajar con calma. Es el momento natural para el mantenimiento.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué incluye un repaso entre temporadas</h2><ul><li><strong>Interiores:</strong> retocar golpes y marcas, repintar habitaciones con desgaste y tratar manchas de humedad del invierno.</li><li><strong>Exteriores:</strong> revisar fachadas y muros, sellar fisuras y repintar las zonas más castigadas por el sol.</li><li><strong>Carpintería:</strong> lijar y renovar el barniz o esmalte de contraventanas, puertas y pérgolas.</li><li><strong>Metal:</strong> eliminar puntos de óxido en rejas y barandillas antes de que se extiendan.</li><li><strong>Piscina y terraza:</strong> revisar bordes, muros y suelos pintados.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo lo organizamos</h2><p>Visitamos la propiedad en otoño, hacemos una lista de lo que necesita y te damos un presupuesto por partidas, con lo urgente separado de lo que puede esperar. Después fijamos fecha antes de que llegue la avalancha de la primavera.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Para quién es</h2><p>Propietarios de villas y casas de alquiler, empresas de gestión de viviendas turísticas, comunidades de apartamentos, hoteles, restaurantes y locales de temporada. También para residentes que prefieren pintar cuando la isla está tranquila.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Restricciones de verano</h2><p>En Eivissa, el bando municipal de 2026 limitó el horario de las obras cercanas a hoteles en una amplia zona de la ciudad del 1 de junio al 30 de septiembre (<a href=\"https://www.caib.es/eboibfront/pdf/es/2026/67/1220271\">BOIB n.º 67 de 2026</a>). Otros municipios de la isla también regulan las obras en zonas turísticas durante la temporada. Pintar en invierno evita depender de esas limitaciones.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre el mantenimiento entre temporadas</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cuándo hay que reservar el mantenimiento de invierno?</summary><div class=\"pregunta__resp\"><p>Cuanto antes, mejor. Si se reserva en otoño, hay margen para elegir fecha; en marzo y abril la demanda es muy alta.</p></div></details><details class=\"pregunta\"><summary>¿Se puede pintar exterior en invierno en Ibiza?</summary><div class=\"pregunta__resp\"><p>Sí, en días secos y templados, que en la isla son frecuentes. Se evitan los días de lluvia y de mucha humedad.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis contratos de mantenimiento cada año?</summary><div class=\"pregunta__resp\"><p>[PENDIENTE: confirmar si ofrecéis mantenimiento anual pactado.] Lo que sí hacemos es revisar la propiedad cada invierno y presupuestar lo que necesite.</p></div></details></div></div></section>"
+}

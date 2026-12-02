@@ -1,0 +1,32 @@
+{
+  "titulo": "Diseño 3D",
+  "url": "/diseno-3d/",
+  "slug": "diseno-3d",
+  "h1": "Diseño 3D de pintura para tu casa en Ibiza",
+  "entradilla": "Antes de pintar, te enseñamos <strong>cómo quedará tu casa con un diseño 3D</strong>: colores, acabados y combinaciones de paredes, techos y carpintería.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Diseño 3D de pintura para tu casa en Ibiza",
+  "metaDescripcion": "Visualiza tu casa pintada antes de empezar: diseño 3D de colores y acabados para interiores y fachadas en Ibiza. Decide sin dudas y sin muestras.",
+  "focusKeyword": "diseño 3d pintura ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿El color del 3D es igual al de la pared?",
+      "respuesta": "Es muy aproximado, pero la pantalla y la luz real cambian el tono. Por eso, para el color definitivo, pintamos además una muestra en la pared."
+    },
+    {
+      "pregunta": "¿Puedo ver varias opciones de fachada?",
+      "respuesta": "Sí, es justo para lo que más se usa: comparar colores y combinaciones antes de decidir."
+    },
+    {
+      "pregunta": "¿Necesito planos para el diseño 3D?",
+      "respuesta": "No hacen falta. Con fotos y medidas aproximadas se puede preparar."
+    }
+  ],
+  "estado": "BORRADOR tanda-7",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Ver el color antes de pintar</h2><p>Elegir un color en una carta pequeña y luego verlo en una pared de cuatro metros es muy distinto. Con un diseño en 3D puedes ver cómo queda la combinación de paredes, techo, puertas y suelo antes de comprar un solo bote de pintura.</p><!--foto:F008--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué incluye</h2><ul><li>Una recreación de la estancia o de la fachada con sus medidas aproximadas.</li><li>Varias propuestas de color y acabado.</li><li>Cambios sobre la propuesta hasta que te convenza.</li></ul><p>[PENDIENTE: confirmar si ofrecéis este servicio, si tiene coste y cómo se entrega.]</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Útil sobre todo en</h2><p>Fachadas, donde un error de color es caro de corregir; salones grandes y espacios abiertos; locales comerciales con colores de marca, y villas que se reforman antes de alquilar.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre el diseño 3D</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿El color del 3D es igual al de la pared?</summary><div class=\"pregunta__resp\"><p>Es muy aproximado, pero la pantalla y la luz real cambian el tono. Por eso, para el color definitivo, pintamos además una muestra en la pared.</p></div></details><details class=\"pregunta\"><summary>¿Puedo ver varias opciones de fachada?</summary><div class=\"pregunta__resp\"><p>Sí, es justo para lo que más se usa: comparar colores y combinaciones antes de decidir.</p></div></details><details class=\"pregunta\"><summary>¿Necesito planos para el diseño 3D?</summary><div class=\"pregunta__resp\"><p>No hacen falta. Con fotos y medidas aproximadas se puede preparar.</p></div></details></div></div></section>"
+}

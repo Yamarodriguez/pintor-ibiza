@@ -1,0 +1,32 @@
+{
+  "titulo": "Humedades y moho",
+  "url": "/tratamiento-humedades-moho/",
+  "slug": "tratamiento-humedades-moho",
+  "h1": "Tratamiento de humedades y moho en Ibiza",
+  "entradilla": "Tratamos <strong>humedades y moho en Ibiza</strong>: condensación en dormitorios y baños, manchas en casas cerradas en invierno y humedad que sube por los muros.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Tratamiento de humedades y moho en Ibiza",
+  "metaDescripcion": "Humedades y moho en Ibiza: condensación, capilaridad y filtraciones. Diagnóstico, tratamiento antimoho y pintura adecuada para que no vuelva.",
+  "focusKeyword": "humedades ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Por qué vuelve el moho después de pintar?",
+      "respuesta": "Porque se pintó encima sin eliminar el hongo o porque la causa, normalmente la condensación, sigue ahí. Hay que tratar el moho y reducir la humedad del aire."
+    },
+    {
+      "pregunta": "¿Cómo sé si mi humedad es de condensación o de filtración?",
+      "respuesta": "La condensación aparece en esquinas y zonas frías y empeora en invierno; la filtración suele seguir un patrón ligado a la lluvia o a una tubería. Al verla te lo decimos."
+    },
+    {
+      "pregunta": "¿Sirve la pintura antihumedad para todo?",
+      "respuesta": "No. Ayuda con la condensación, pero no frena una filtración ni la humedad que sube del suelo."
+    }
+  ],
+  "estado": "BORRADOR tanda-8",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Humedad en una isla</h2><p>Ibiza tiene un clima húmedo, sobre todo en otoño e invierno y cerca de la costa. Muchas casas y apartamentos pasan meses cerrados, sin ventilación ni calefacción, y al abrirlos aparecen manchas negras en techos, esquinas y detrás de los armarios. Antes de pintar hay que saber qué tipo de humedad es, porque cada una se trata de forma distinta.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Los tres tipos de humedad</h2><h3>Condensación</h3><p>El vapor del aire se condensa en las paredes frías. Da moho negro en esquinas, techos de baño y detrás de muebles pegados a la pared. Se trata limpiando, aplicando fungicida y pintura antimoho, y mejorando la ventilación.</p><h3>Capilaridad</h3><p>El agua del terreno sube por el muro. Se ve como una franja de manchas y salitre en la parte baja de las paredes, típica de casas antiguas de piedra y de plantas bajas. La pintura sola no la arregla: necesita tratamiento del muro y acabados transpirables.</p><h3>Filtración</h3><p>Entra agua desde fuera por una cubierta, una terraza, una fachada agrietada o una tubería. Primero se repara el origen; después se pinta. Mira <a href=\"/impermeabilizaciones/\">impermeabilizaciones</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo eliminamos el moho</h2><ul><li>Limpieza con producto fungicida y secado.</li><li>Retirada de la pintura dañada.</li><li>Imprimación selladora si hay manchas.</li><li>Dos manos de pintura antimoho.</li></ul></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas cerradas en invierno</h2><p>Si tu casa pasa el invierno vacía, ventilar de vez en cuando o dejar un deshumidificador reduce mucho el moho. Al empezar la temporada, el repaso de pintura entra en el <a href=\"/mantenimiento-pintura-temporada/\">mantenimiento entre temporadas</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre humedades</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Por qué vuelve el moho después de pintar?</summary><div class=\"pregunta__resp\"><p>Porque se pintó encima sin eliminar el hongo o porque la causa, normalmente la condensación, sigue ahí. Hay que tratar el moho y reducir la humedad del aire.</p></div></details><details class=\"pregunta\"><summary>¿Cómo sé si mi humedad es de condensación o de filtración?</summary><div class=\"pregunta__resp\"><p>La condensación aparece en esquinas y zonas frías y empeora en invierno; la filtración suele seguir un patrón ligado a la lluvia o a una tubería. Al verla te lo decimos.</p></div></details><details class=\"pregunta\"><summary>¿Sirve la pintura antihumedad para todo?</summary><div class=\"pregunta__resp\"><p>No. Ayuda con la condensación, pero no frena una filtración ni la humedad que sube del suelo.</p></div></details></div></div></section>"
+}

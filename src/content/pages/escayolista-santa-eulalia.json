@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayolista en Santa Eulalia",
+  "url": "/escayolista-santa-eulalia/",
+  "slug": "escayolista-santa-eulalia",
+  "h1": "Escayolista en Santa Eulalia",
+  "entradilla": "Trabajos de <strong>escayola en Santa Eulària des Riu</strong>: foseados con luz indirecta en villas, cornisas en casas de estilo mediterráneo y reparación de techos en pisos del pueblo.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en Santa Eulalia, Ibiza",
+  "metaDescripcion": "Escayolista en Santa Eulalia (Ibiza): foseados de luz indirecta en villas, cornisas, molduras a medida y reparación de techos de escayola en pisos.",
+  "focusKeyword": "escayolista santa eulalia",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Un foseado de luz se hace en escayola o en pladur?",
+      "respuesta": "Se puede hacer en los dos. La escayola permite formas más finas y curvas; el pladur es más rápido en tramos rectos largos."
+    },
+    {
+      "pregunta": "¿Se puede poner escayola en el techo de un baño?",
+      "respuesta": "Se puede, pero no es lo ideal. Si se pone, hay que protegerla con pintura antimoho y ventilar bien."
+    },
+    {
+      "pregunta": "¿Hacéis cornisas a medida?",
+      "respuesta": "Sí, reproduciendo un perfil existente o diseñando uno nuevo para la casa."
+    }
+  ],
+  "estado": "BORRADOR tanda-18",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Luz indirecta en villas</h2><p>En las villas de las urbanizaciones de costa y del interior del municipio, la escayola se usa sobre todo para foseados perimetrales que esconden una tira de luz y dan un techo flotante. Con un acabado de pintura mate, la luz se reparte suave por la estancia.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cornisas y remates</h2><p>En casas de estilo mediterráneo, una cornisa sencilla de escayola en el encuentro de pared y techo da un acabado más cuidado que una arista viva. Hacemos perfiles a medida o elegimos uno de catálogo.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos del pueblo</h2><p>En los pisos del núcleo de Santa Eulària, de Jesús o de Puig d'en Valls, reparamos techos de escayola agrietados, sustituimos placas dañadas y pintamos.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Escayola y humedad</h2><p>La escayola no aguanta el agua. En baños, mejor un techo de placa hidrófuga que uno de escayola; si ya es de escayola, hay que pintarlo con antimoho y asegurar una buena ventilación.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola en Santa Eulalia</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Un foseado de luz se hace en escayola o en pladur?</summary><div class=\"pregunta__resp\"><p>Se puede hacer en los dos. La escayola permite formas más finas y curvas; el pladur es más rápido en tramos rectos largos.</p></div></details><details class=\"pregunta\"><summary>¿Se puede poner escayola en el techo de un baño?</summary><div class=\"pregunta__resp\"><p>Se puede, pero no es lo ideal. Si se pone, hay que protegerla con pintura antimoho y ventilar bien.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis cornisas a medida?</summary><div class=\"pregunta__resp\"><p>Sí, reproduciendo un perfil existente o diseñando uno nuevo para la casa.</p></div></details></div></div></section>"
+}

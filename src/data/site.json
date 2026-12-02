@@ -1,0 +1,466 @@
+{
+  "nombre": "Pintor Ibiza",
+  "dominio": "https://pintor-ibiza.com",
+  "idioma": "es",
+  "email": "PENDIENTE-EMAIL-DE-CONTACTO",
+  "contacto": {
+    "telefono": "PENDIENTE",
+    "whatsapp": "PENDIENTE"
+  },
+  "direccion": {
+    "localidad": "PENDIENTE",
+    "calle": "PENDIENTE",
+    "cp": "PENDIENTE"
+  },
+  "idiomas": [
+    "es"
+  ],
+  "logo": "/img/pintor-ibiza.webp",
+  "logoAlt": "Pintor Ibiza",
+  "_comentario_baseImagenes": "Dejar SIEMPRE en cadena vacia para produccion.",
+  "baseImagenes": "",
+  "analytics": {
+    "_nota": "ID de Google Analytics (G-XXXXXXX). Vacío = no se inserta.",
+    "google": ""
+  },
+  "verificaciones": {
+    "google": "PENDIENTE",
+    "bing": "PENDIENTE"
+  },
+  "formulario": {
+    "proveedor": "Web3Forms",
+    "endpoint": "https://api.web3forms.com/submit",
+    "accessKey": "PENDIENTE",
+    "asunto": "Nueva consulta desde pintor-ibiza.com",
+    "redireccion": "https://pintor-ibiza.com/gracias/"
+  },
+  "navegacion": [
+    {
+      "texto": "Pintor Ibiza",
+      "url": "/"
+    },
+    {
+      "texto": "Empresa",
+      "url": "/empresa/"
+    },
+    {
+      "texto": "Precios",
+      "url": "/precio/",
+      "hijos": [
+        {
+          "texto": "Cuánto cobra un pintor",
+          "url": "/cuanto-cobra-un-pintor/"
+        },
+        {
+          "texto": "Pintores baratos",
+          "url": "/baratos/"
+        }
+      ]
+    },
+    {
+      "texto": "Servicios",
+      "url": "/servicios-pintura/",
+      "hijos": [
+        {
+          "texto": "Pintar pisos",
+          "url": "/pintor-piso/"
+        },
+        {
+          "texto": "Pintar casas y chalets",
+          "url": "/casas/"
+        },
+        {
+          "texto": "Pintura de interiores",
+          "url": "/pintores-de-interiores/"
+        },
+        {
+          "texto": "Paredes y techos",
+          "url": "/pintor-de-paredes-y-techos/"
+        },
+        {
+          "texto": "Pintores para particulares",
+          "url": "/pintores-particulares/"
+        },
+        {
+          "texto": "Pintar baños",
+          "url": "/pintar-bano/"
+        },
+        {
+          "texto": "Encalado de casas payesas",
+          "url": "/encalado-casas-payesas/"
+        },
+        {
+          "texto": "Villas y alquiler turístico",
+          "url": "/pintor-villas-alquiler-turistico/"
+        },
+        {
+          "texto": "Hoteles y apartamentos",
+          "url": "/pintor-hoteles-apartamentos-turisticos/"
+        },
+        {
+          "texto": "Carpintería exterior y salitre",
+          "url": "/pintura-barcos-carpinteria-exterior/"
+        },
+        {
+          "texto": "Mantenimiento entre temporadas",
+          "url": "/mantenimiento-pintura-temporada/"
+        },
+        {
+          "texto": "Comunidades de propietarios",
+          "url": "/pintores-para-comunidades/"
+        },
+        {
+          "texto": "Fachadas",
+          "url": "/pintores-de-fachadas/"
+        },
+        {
+          "texto": "Pintura de exteriores",
+          "url": "/pintura-de-exteriores/"
+        },
+        {
+          "texto": "Empresas, locales y oficinas",
+          "url": "/pintores-para-empresas/"
+        },
+        {
+          "texto": "Pintura industrial",
+          "url": "/pintores-industriales/"
+        },
+        {
+          "texto": "Suelos epoxi para garajes",
+          "url": "/suelos-epoxi-garajes/"
+        },
+        {
+          "texto": "Quitar gotelé y alisar",
+          "url": "/quitar-gotele-alisar-paredes/"
+        },
+        {
+          "texto": "Estucos y pintura decorativa",
+          "url": "/pintura-decorativa-estucos/"
+        },
+        {
+          "texto": "Papel pintado",
+          "url": "/empapelado-papel-pintado/"
+        },
+        {
+          "texto": "Barnizado de madera",
+          "url": "/barnizado-de-madera/"
+        },
+        {
+          "texto": "Lacados",
+          "url": "/lacados/"
+        },
+        {
+          "texto": "Microcemento",
+          "url": "/microcemento/"
+        },
+        {
+          "texto": "Pintura ecológica",
+          "url": "/pintura-ecologica-antibacteriana/"
+        },
+        {
+          "texto": "Murales",
+          "url": "/pintor-mural/"
+        },
+        {
+          "texto": "Diseño 3D",
+          "url": "/diseno-3d/"
+        },
+        {
+          "texto": "Humedades y moho",
+          "url": "/tratamiento-humedades-moho/"
+        },
+        {
+          "texto": "Impermeabilizaciones",
+          "url": "/impermeabilizaciones/"
+        },
+        {
+          "texto": "Reparar grietas",
+          "url": "/pintar-reparar-grietas/"
+        },
+        {
+          "texto": "Pladur",
+          "url": "/pladur/"
+        },
+        {
+          "texto": "Escayola",
+          "url": "/escayolista/"
+        },
+        {
+          "texto": "Piscinas",
+          "url": "/pintor-piscinas/"
+        },
+        {
+          "texto": "Muebles",
+          "url": "/pintor-muebles/"
+        },
+        {
+          "texto": "Puertas",
+          "url": "/pintar-puerta/"
+        },
+        {
+          "texto": "Portones",
+          "url": "/pintar-porton/"
+        },
+        {
+          "texto": "Rejas",
+          "url": "/pintar-rejas/"
+        },
+        {
+          "texto": "Barandillas",
+          "url": "/pintar-barandilla/"
+        },
+        {
+          "texto": "Suelos",
+          "url": "/pintar-suelo/"
+        },
+        {
+          "texto": "Molduras y zócalos",
+          "url": "/pintar-molduras-zocalos/"
+        },
+        {
+          "texto": "Reformas",
+          "url": "/remodelaciones-reformas-proyectos/"
+        },
+        {
+          "texto": "Pintor de brocha gorda",
+          "url": "/pintor-de-brocha-gorda/"
+        }
+      ]
+    },
+    {
+      "texto": "Zonas",
+      "url": "/zonas/",
+      "hijos": [
+        {
+          "texto": "Ibiza ciudad",
+          "url": "/ibiza-ciudad/",
+          "hijos": [
+            {
+              "texto": "Dalt Vila",
+              "url": "/dalt-vila/"
+            },
+            {
+              "texto": "La Marina y Sa Penya",
+              "url": "/la-marina-sa-penya/"
+            },
+            {
+              "texto": "Figueretes",
+              "url": "/figueretes/"
+            },
+            {
+              "texto": "Es Viver",
+              "url": "/es-viver/"
+            },
+            {
+              "texto": "Talamanca",
+              "url": "/talamanca/"
+            }
+          ]
+        },
+        {
+          "texto": "Santa Eulalia",
+          "url": "/santa-eulalia/",
+          "hijos": [
+            {
+              "texto": "Jesús",
+              "url": "/jesus/"
+            },
+            {
+              "texto": "Puig d'en Valls",
+              "url": "/puig-den-valls/"
+            },
+            {
+              "texto": "Sant Carles",
+              "url": "/sant-carles/"
+            },
+            {
+              "texto": "Santa Gertrudis",
+              "url": "/santa-gertrudis/"
+            },
+            {
+              "texto": "Es Canar",
+              "url": "/es-canar/"
+            },
+            {
+              "texto": "Cala Llonga",
+              "url": "/cala-llonga/"
+            },
+            {
+              "texto": "Roca Llisa",
+              "url": "/roca-llisa/"
+            }
+          ]
+        },
+        {
+          "texto": "Sant Josep",
+          "url": "/sant-josep/",
+          "hijos": [
+            {
+              "texto": "Playa d'en Bossa",
+              "url": "/playa-den-bossa/"
+            },
+            {
+              "texto": "Cala de Bou",
+              "url": "/cala-de-bou/"
+            },
+            {
+              "texto": "Sant Jordi",
+              "url": "/sant-jordi/"
+            },
+            {
+              "texto": "Cala Vedella",
+              "url": "/cala-vedella/"
+            },
+            {
+              "texto": "Cala Tarida",
+              "url": "/cala-tarida/"
+            },
+            {
+              "texto": "Es Cubells",
+              "url": "/es-cubells/"
+            }
+          ]
+        },
+        {
+          "texto": "San Antonio",
+          "url": "/san-antonio/",
+          "hijos": [
+            {
+              "texto": "Sant Rafel",
+              "url": "/sant-rafel/"
+            },
+            {
+              "texto": "Santa Agnès",
+              "url": "/santa-agnes/"
+            }
+          ]
+        },
+        {
+          "texto": "Sant Joan de Labritja",
+          "url": "/sant-joan-de-labritja/",
+          "hijos": [
+            {
+              "texto": "Sant Miquel",
+              "url": "/sant-miquel/"
+            },
+            {
+              "texto": "Sant Llorenç",
+              "url": "/sant-llorenc/"
+            },
+            {
+              "texto": "Portinatx",
+              "url": "/portinatx/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "texto": "Fachadas",
+      "url": "/pintores-de-fachadas/",
+      "hijos": [
+        {
+          "texto": "Fachadas en Ibiza ciudad",
+          "url": "/fachadas-ibiza-ciudad/"
+        },
+        {
+          "texto": "Fachadas en Santa Eulalia",
+          "url": "/fachadas-santa-eulalia/"
+        },
+        {
+          "texto": "Fachadas en Sant Josep",
+          "url": "/fachadas-sant-josep/"
+        },
+        {
+          "texto": "Fachadas en San Antonio",
+          "url": "/fachadas-san-antonio/"
+        },
+        {
+          "texto": "Fachadas en Sant Joan de Labritja",
+          "url": "/fachadas-sant-joan-de-labritja/"
+        }
+      ]
+    },
+    {
+      "texto": "Escayola",
+      "url": "/escayolista/",
+      "hijos": [
+        {
+          "texto": "Escayolista en Ibiza ciudad",
+          "url": "/escayolista-ibiza-ciudad/"
+        },
+        {
+          "texto": "Escayolista en Santa Eulalia",
+          "url": "/escayolista-santa-eulalia/"
+        },
+        {
+          "texto": "Escayolista en Sant Josep",
+          "url": "/escayolista-sant-josep/"
+        },
+        {
+          "texto": "Escayolista en San Antonio",
+          "url": "/escayolista-san-antonio/"
+        },
+        {
+          "texto": "Escayolista en Sant Joan de Labritja",
+          "url": "/escayolista-sant-joan-de-labritja/"
+        }
+      ]
+    },
+    {
+      "texto": "Pladur",
+      "url": "/pladur/",
+      "hijos": [
+        {
+          "texto": "Pladur en Ibiza ciudad",
+          "url": "/pladur-ibiza-ciudad/"
+        },
+        {
+          "texto": "Pladur en Santa Eulalia",
+          "url": "/pladur-santa-eulalia/"
+        },
+        {
+          "texto": "Pladur en Sant Josep",
+          "url": "/pladur-sant-josep/"
+        },
+        {
+          "texto": "Pladur en San Antonio",
+          "url": "/pladur-san-antonio/"
+        },
+        {
+          "texto": "Pladur en Sant Joan de Labritja",
+          "url": "/pladur-sant-joan-de-labritja/"
+        }
+      ]
+    },
+    {
+      "texto": "Presupuesto",
+      "url": "/presupuesto/"
+    },
+    {
+      "texto": "Contacto",
+      "url": "/contacto/"
+    }
+  ],
+  "pie": {
+    "copyright": "Pintor Ibiza",
+    "enlaces": [
+      {
+        "texto": "Aviso legal",
+        "url": "/aviso-legal/"
+      },
+      {
+        "texto": "Política de privacidad",
+        "url": "/politica-de-privacidad/"
+      },
+      {
+        "texto": "Política de cookies",
+        "url": "/politica-de-cookies/"
+      },
+      {
+        "texto": "Condiciones",
+        "url": "/condiciones/"
+      }
+    ]
+  }
+}

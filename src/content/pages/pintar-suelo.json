@@ -1,0 +1,32 @@
+{
+  "titulo": "Suelos",
+  "url": "/pintar-suelo/",
+  "slug": "pintar-suelo",
+  "h1": "Pintar suelos en Ibiza",
+  "entradilla": "<strong>Pintamos suelos en Ibiza</strong>: suelos de cemento interiores y exteriores, terrazas, trasteros, talleres y garajes, con pintura de suelos o resinas.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintar suelos en Ibiza: cemento, terrazas y garajes",
+  "metaDescripcion": "Pintar suelos de cemento en Ibiza: terrazas, trasteros, talleres y garajes. Pintura de suelos, acabado antideslizante y resinas para tráfico intenso.",
+  "focusKeyword": "pintar suelo ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cuánto tarda en poder pisarse un suelo pintado?",
+      "respuesta": "Se puede pisar con cuidado en pocas horas, pero para uso normal conviene esperar al día siguiente o más, según el producto."
+    },
+    {
+      "pregunta": "¿La pintura de suelos resbala?",
+      "respuesta": "Algunas sí cuando están mojadas. En exteriores y zonas de piscina añadimos un aditivo antideslizante."
+    },
+    {
+      "pregunta": "¿Se puede pintar un suelo con humedad?",
+      "respuesta": "No. Primero hay que saber de dónde viene la humedad y resolverla, o la pintura se ampollará."
+    }
+  ],
+  "estado": "BORRADOR tanda-10",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Un suelo de cemento no tiene por qué quedarse gris</h2><p>Un suelo de hormigón o cemento sin tratar suelta polvo, se mancha y se ve descuidado. Pintado con el producto adecuado queda uniforme, se limpia con facilidad y dura años.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué suelos pintamos</h2><ul><li><strong>Terrazas y porches de cemento,</strong> con pintura para exterior y antideslizante.</li><li><strong>Trasteros y cuartos de instalaciones.</strong></li><li><strong>Talleres y almacenes pequeños.</strong></li><li><strong>Garajes particulares;</strong> para tráfico de coches, mejor epoxi: mira <a href=\"/suelos-epoxi-garajes/\">suelos epoxi para garajes</a>.</li><li><strong>Zonas alrededor de la piscina,</strong> con acabado que no resbale con los pies mojados.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>La clave: preparar el soporte</h2><p>El suelo tiene que estar limpio, seco y sin grasa. Si está muy liso, se lija o se trata para abrir el poro; si tiene grietas, se reparan. La pintura de suelos sobre hormigón sin preparar se levanta en pocas semanas.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué suelos no conviene pintar</h2><p>Las baldosas cerámicas en buen estado y los suelos de madera, que se barnizan o se aceitan. Pintar una baldosa esmaltada exige una preparación especial y su duración es menor.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar suelos</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cuánto tarda en poder pisarse un suelo pintado?</summary><div class=\"pregunta__resp\"><p>Se puede pisar con cuidado en pocas horas, pero para uso normal conviene esperar al día siguiente o más, según el producto.</p></div></details><details class=\"pregunta\"><summary>¿La pintura de suelos resbala?</summary><div class=\"pregunta__resp\"><p>Algunas sí cuando están mojadas. En exteriores y zonas de piscina añadimos un aditivo antideslizante.</p></div></details><details class=\"pregunta\"><summary>¿Se puede pintar un suelo con humedad?</summary><div class=\"pregunta__resp\"><p>No. Primero hay que saber de dónde viene la humedad y resolverla, o la pintura se ampollará.</p></div></details></div></div></section>"
+}

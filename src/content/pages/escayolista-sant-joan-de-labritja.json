@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayolista en Sant Joan de Labritja",
+  "url": "/escayolista-sant-joan-de-labritja/",
+  "slug": "escayolista-sant-joan-de-labritja",
+  "h1": "Escayolista en Sant Joan de Labritja",
+  "entradilla": "Trabajos de <strong>escayola en Sant Joan de Labritja</strong>: remates y detalles en casas payesas rehabilitadas, villas de campo y pequeños hoteles del norte de Ibiza.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en Sant Joan de Labritja, Ibiza",
+  "metaDescripcion": "Escayolista en Sant Joan de Labritja (Ibiza): remates en casas payesas rehabilitadas, techos y molduras en villas de campo y hoteles del norte.",
+  "focusKeyword": "escayolista sant joan de labritja",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede usar escayola en una casa payesa?",
+      "respuesta": "Sí, para remates y detalles interiores, sin sustituir los elementos originales como las vigas o los muros de piedra."
+    },
+    {
+      "pregunta": "¿Con qué se repara un enlucido antiguo de cal?",
+      "respuesta": "Con mortero o pasta de cal, compatible con el soporte. Las masillas plásticas acaban despegándose."
+    },
+    {
+      "pregunta": "¿Hacéis molduras para agroturismos?",
+      "respuesta": "Sí, sencillas y a medida, pensadas para el estilo rural de la casa."
+    }
+  ],
+  "estado": "BORRADOR tanda-19",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Escayola y casa payesa: con mesura</h2><p>En una casa payesa rehabilitada, la escayola tiene un papel discreto: rematar el encuentro entre un techo nuevo y un muro antiguo, igualar un paño irregular o hacer una hornacina. Lo importante es no imitar lo que no es: si el techo es de vigas y tablero, se deja visto.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Villas de campo y agroturismos</h2><p>En villas y alojamientos rurales del norte, hacemos techos lisos con foseado de luz, molduras sencillas y arcos de paso, siempre con un acabado blanco y mate que encaja con el estilo de la isla.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Yeso y cal en casas antiguas</h2><p>En casas muy antiguas, algunos enlucidos interiores son de yeso o de cal tradicional. Para reparar, usamos materiales compatibles, no masillas plásticas que se despegan del soporte.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Lejos de la ciudad</h2><p>La escayola se trabaja fresca y no admite improvisaciones. En un municipio tan extenso, preparamos las piezas prefabricadas antes y llevamos todo lo necesario para trabajar sin interrupciones.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola en Sant Joan de Labritja</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede usar escayola en una casa payesa?</summary><div class=\"pregunta__resp\"><p>Sí, para remates y detalles interiores, sin sustituir los elementos originales como las vigas o los muros de piedra.</p></div></details><details class=\"pregunta\"><summary>¿Con qué se repara un enlucido antiguo de cal?</summary><div class=\"pregunta__resp\"><p>Con mortero o pasta de cal, compatible con el soporte. Las masillas plásticas acaban despegándose.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis molduras para agroturismos?</summary><div class=\"pregunta__resp\"><p>Sí, sencillas y a medida, pensadas para el estilo rural de la casa.</p></div></details></div></div></section>"
+}

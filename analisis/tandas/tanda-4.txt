@@ -1,0 +1,122 @@
+=== presupuesto
+title: Presupuesto de pintor en Ibiza gratis y sin compromiso
+h1: Presupuesto de pintor en Ibiza, gratis y sin compromiso
+entradilla: Rellena el formulario y te preparamos un **presupuesto de pintura en Ibiza** detallado por partidas. No tiene coste ni te compromete a nada.
+desc: Pide presupuesto gratis a un pintor en Ibiza: pisos, villas, fachadas y comunidades. Qué datos enviar para que el presupuesto sea exacto.
+## Qué datos nos ayudan a darte un precio ajustado
+- **Dónde está la casa o el local:** municipio y zona, y si el acceso tiene alguna dificultad.
+- **Qué hay que pintar:** habitaciones, techos, fachada, puertas, rejas…
+- **Medidas aproximadas** o los metros de la vivienda.
+- **El estado actual:** grietas, humedades, gotelé o pintura que se despega.
+- **Para cuándo lo necesitas**, sobre todo si tiene que estar antes de la temporada.
+- **Fotos**, si puedes: con ellas el primer precio se acerca mucho al final.
+@foto:F010
+## Qué recibirás
+Un presupuesto por escrito con cada partida separada: preparación, pintura de paredes, techos, carpintería y extras. Así puedes ver qué incluye cada cosa y decidir si haces todo ahora o una parte.
+## Antes de pedir varios presupuestos
+Para comparar bien, pide a todos lo mismo: las mismas estancias, el mismo número de manos y la misma preparación. En [cuánto cobra un pintor](/cuanto-cobra-un-pintor/) tienes una lista de lo que debe aparecer en un presupuesto serio.
+## Preguntas sobre el presupuesto
+?? ¿Venís a ver la obra antes de dar el precio?
+En trabajos grandes, sí: medimos y vemos el estado de las superficies. En trabajos pequeños, con fotos y medidas suele bastar para un precio orientativo.
+?? ¿El presupuesto incluye la pintura?
+Sí, salvo que prefieras comprarla tú. Indicamos el tipo de pintura y el número de manos de cada partida.
+?? ¿Puedo pedir presupuesto si no estoy en Ibiza?
+Sí. Con fotos y medidas te damos una primera cifra, y podemos ver la casa con la persona que te la lleva.
+
+=== contacto
+title: Contacto: pintor en Ibiza
+h1: Contacto con tu pintor en Ibiza
+entradilla: Escríbenos por el formulario para cualquier consulta sobre pintura en Ibiza: presupuestos, dudas sobre un trabajo o disponibilidad de fechas.
+desc: Contacta con nuestros pintores en Ibiza por el formulario web. Consultas sobre trabajos de pintura, fechas y presupuestos en toda la isla.
+## Cómo contactar
+El formulario de esta página es la forma más rápida. Cuéntanos qué necesitas y en qué zona de la isla, y te respondemos por email o por teléfono si nos lo dejas.
+[PENDIENTE: teléfono, WhatsApp, email y horario de atención.]
+## Dónde trabajamos
+Cubrimos la isla entera, del puerto de Eivissa a Portinatx y de Sant Antoni a Sant Carles, incluidas las casas de campo con acceso por camino. En la página de [zonas](/zonas/) tienes cada localidad con lo que conviene saber de ella.
+## Preguntas sobre el contacto
+?? ¿En cuánto tiempo respondéis?
+[PENDIENTE: plazo de respuesta habitual.] Si es urgente, indícalo en el mensaje.
+?? ¿Puedo mandar fotos del trabajo?
+Sí. Dinos en el mensaje que tienes fotos y te indicamos cómo enviarlas al contestarte.
+?? ¿Atendéis consultas de empresas y administradores de fincas?
+Sí. Hoteles, gestoras de villas, administradores de comunidades y negocios pueden escribirnos por el mismo formulario.
+
+=== tienda-pinturas
+title: Tiendas de pintura en Ibiza: qué comprar y qué preguntar
+h1: Tiendas de pintura en Ibiza
+entradilla: Si vas a pintar tú o quieres elegir el producto, te explicamos **qué pintura comprar en Ibiza** para cada superficie y qué preguntar en la tienda.
+desc: Guía para comprar pintura en Ibiza: qué producto pedir para interior, fachada, cal, madera y metal, y qué preguntar en la tienda antes de pagar.
+## Qué pedir en la tienda según la superficie
+- **Paredes interiores:** pintura plástica mate o satinada; lavable en cocina y pasillos; antimoho en baños.
+- **Fachadas de cemento:** pintura de fachada o revestimiento elástico si hay fisuras.
+- **Muros antiguos de piedra y cal:** cal apagada o pintura de silicato, nunca una plástica cualquiera.
+- **Madera exterior:** lasur o esmalte para exterior con filtro solar.
+- **Hierro:** imprimación antioxidante y esmalte; en la costa, mejor productos específicos para ambiente marino.
+- **Piscinas:** pintura específica de piscina, compatible con la que ya tiene el vaso.
+## Qué preguntar antes de comprar
+- ¿Sirve para esta superficie y para exterior o interior?
+- ¿Cuántos metros cubre por litro y cuántas manos necesita?
+- ¿Necesita imprimación?
+- ¿Cuánto tiempo hay entre mano y mano?
+- ¿Aguanta la humedad o el salitre, si es para la costa?
+## Tiendas de pintura en la isla
+[PENDIENTE: lista de tiendas de pintura de Ibiza comprobadas, con nombre y localidad. No se publican datos de negocios sin comprobarlos.]
+## Comprar tú la pintura o dejar que la ponga el pintor
+Si contratas a un pintor, lo normal es que él ponga la pintura: conoce el producto, sabe cuánto hace falta y responde del resultado. Si prefieres una marca o un color concreto, díselo y que lo incluya en el presupuesto.
+## Preguntas sobre comprar pintura
+?? ¿Cuánta pintura necesito para una habitación?
+Calcula los metros de pared y techo, multiplica por el número de manos y divide por el rendimiento por litro que indica el envase. Compra un poco de más para retoques.
+?? ¿Puedo usar pintura de interior en una terraza?
+No. En exterior la pintura de interior se decolora y se cuartea en pocos meses. Usa siempre productos para exterior.
+?? ¿Es mejor la pintura cara?
+No siempre, pero una pintura de buena gama cubre mejor, necesita menos manos y dura más, sobre todo en exterior.
+
+=== pintores-para-comunidades
+title: Pintores para comunidades de propietarios en Ibiza
+h1: Pintores para comunidades de propietarios en Ibiza
+entradilla: Pintamos **edificios y comunidades de propietarios en Ibiza**: fachadas, escaleras, portales, patios, garajes y zonas comunes de urbanizaciones.
+desc: Pintura de comunidades en Ibiza: fachadas, escaleras, portales, garajes y zonas comunes. Presupuesto por partidas para la junta de propietarios.
+## Zonas comunes que pintamos
+- **Fachadas y patios de luces**, con andamio, plataforma o trabajos verticales.
+- **Escaleras, rellanos y portales**, con pintura lavable de alta resistencia.
+- **Garajes y trasteros:** paredes, columnas, señalización y suelos.
+- **Urbanizaciones:** muros perimetrales, zonas de piscina, barandillas y casetas.
+@foto:F253
+## Presupuesto pensado para la junta
+Preparamos el presupuesto con las partidas separadas: fachada, escalera, garaje y extras. Así la junta puede votar cada parte o repartir la obra en varios años. Si el administrador lo necesita, adaptamos el formato.
+## Molestar lo mínimo a los vecinos
+Organizamos el trabajo por tramos para que la escalera y el portal sigan siendo transitables, avisamos con carteles de lo que se pinta cada día y usamos pinturas de secado rápido en zonas de paso.
+## Comunidades en Ibiza: edificios y urbanizaciones
+En Ibiza ciudad y Sant Antoni hay muchos bloques de viviendas de varias plantas con fachadas a la calle y patios interiores. En la costa abundan las urbanizaciones y los complejos de apartamentos turísticos, con muros, piscinas comunitarias y mucha carpintería exterior. Son trabajos distintos y los presupuestamos de forma distinta.
+## Preguntas de comunidades de propietarios
+?? ¿Podéis presentar el presupuesto en la junta?
+Podemos explicárselo al administrador o al presidente para que lo presente con todos los detalles. [PENDIENTE: confirmar si asistís a juntas.]
+?? ¿Se puede pintar la escalera sin cortar el paso?
+Sí. Pintamos por tramos y usamos pintura de secado rápido para que se pueda pasar el mismo día.
+?? ¿Pintáis también las rayas y la señalización del garaje?
+Sí: plazas, flechas, columnas y zócalos, con pintura para suelos de tráfico. Si el suelo está muy gastado, mira [suelos epoxi para garajes](/suelos-epoxi-garajes/).
+
+=== pintor-de-paredes-y-techos
+title: Pintor de paredes y techos en Ibiza
+h1: Pintor de paredes y techos en Ibiza
+entradilla: Pintamos **paredes y techos en Ibiza**: techos altos, vigas, techos de baño con moho y paredes con grietas o marcas que hay que reparar antes de pintar.
+desc: Pintar paredes y techos en Ibiza: techos altos y abovedados, techos de baño con moho, vigas de madera y paredes con grietas. Acabado liso y uniforme.
+## Techos: la parte más difícil de pintar bien
+Pintar un techo cansa, mancha y deja a la vista cualquier marca de rodillo con la luz de la ventana. Trabajamos con andamios ligeros o alargadores, protegemos todo lo que hay debajo y damos las manos en cruz para que el acabado sea uniforme.
+@foto:F003
+## Techos que vemos mucho en Ibiza
+### Techos altos y de doble altura
+En villas y casas reformadas es habitual el salón a doble altura. Requieren andamio interior y más tiempo, pero el resultado cambia por completo la estancia.
+### Techos con vigas
+Vigas de madera vistas o de hormigón con bovedilla. Pintar entre vigas es un trabajo de brocha y paciencia; la madera se puede barnizar aparte.
+### Techos de baño y cocina
+El vapor y la falta de ventilación crían moho en las esquinas. Lo limpiamos, aplicamos un tratamiento fungicida y pintamos con antimoho.
+## Paredes: reparar antes de pintar
+Agujeros de tacos, grietas finas, desconchones y marcas de humedad. Los reparamos con masilla, lijamos y aplicamos imprimación donde hace falta. Si la pared tiene gotelé y la quieres lisa, hay que [alisarla](/quitar-gotele-alisar-paredes/) antes.
+## Preguntas sobre pintar paredes y techos
+?? ¿Qué se pinta primero, el techo o las paredes?
+Primero el techo, porque al pintarlo siempre cae alguna gota. Después las paredes, cortando limpio en la unión.
+?? ¿De qué color pinto el techo?
+Casi siempre blanco, que refleja la luz y hace la habitación más alta. En techos muy altos, un tono algo más oscuro que las paredes puede hacerlos más acogedores.
+?? ¿Se puede pintar un techo con gotelé?
+Sí, aunque cuesta más que uno liso porque el relieve absorbe más pintura. Si el gotelé está suelto, conviene rascarlo antes.

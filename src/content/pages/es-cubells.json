@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Es Cubells",
+  "url": "/es-cubells/",
+  "slug": "es-cubells",
+  "h1": "Pintor en Es Cubells, Ibiza",
+  "entradilla": "Pintamos <strong>villas y casas en Es Cubells</strong>, el pequeño pueblo sobre los acantilados del sur de Sant Josep: casas dispersas, accesos por camino y fachadas muy expuestas.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Es Cubells, Ibiza: villas sobre el acantilado",
+  "metaDescripcion": "Pintores en Es Cubells (Ibiza): villas sobre el acantilado, casas dispersas con acceso por camino, fachadas encaladas y carpintería expuesta al mar.",
+  "focusKeyword": "pintor es cubells",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Llegáis a villas con acceso por camino de tierra en Es Cubells?",
+      "respuesta": "Sí. Lo tenemos en cuenta al planificar el transporte de material y el andamio."
+    },
+    {
+      "pregunta": "¿Por qué la pintura se estropea tan rápido en una casa sobre el acantilado?",
+      "respuesta": "Por el viento, el sol y la sal sin ningún abrigo. Hacen falta productos de exterior resistentes y repasos más frecuentes."
+    },
+    {
+      "pregunta": "¿Encaláis casas en Es Cubells?",
+      "respuesta": "Sí, en muros antiguos o de piedra, donde la cal funciona mejor que la pintura plástica."
+    }
+  ],
+  "estado": "BORRADOR tanda-13",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Un pueblo mínimo sobre el mar</h2><p>Es Cubells es de los pueblos más pequeños de la isla: una iglesia y un par de bares al borde de un gran acantilado (<a href=\"https://www.santjosep.net/en/what-to-see/areas/south-west/\">Sant Josep</a>). La iglesia, encalada y con contrafuertes, se inauguró en 1864 y la población vive dispersa por el campo, con pequeñas calas de pescadores al pie (<a href=\"https://www.santjosep.net/de/sehen/dorfer/es-cubells/\">Sant Josep</a>).</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Villas aisladas: logística antes que pintura</h2><p>Las casas están repartidas por la zona, muchas al final de caminos estrechos. Antes de empezar, organizamos cómo llega el material y dónde se deja, porque no hay tienda de pintura cerca y cualquier olvido cuesta un viaje. Para villas grandes, planificamos el trabajo por fachadas.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Exposición total</h2><p>En lo alto del acantilado no hay nada que frene el viento ni el sol. Las fachadas se cuartean antes, las contraventanas se secan y las barandillas se oxidan rápido. Aquí compensa usar productos de exterior de gama alta y hacer un repaso cada invierno; mira <a href=\"/mantenimiento-pintura-temporada/\">mantenimiento entre temporadas</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Blanco de casa ibicenca</h2><p>Muchas casas de la zona siguen el estilo tradicional, con muros blancos de aspecto encalado. Si la casa es antigua o de piedra, lo correcto suele ser cal o silicato; lo contamos en <a href=\"/encalado-casas-payesas/\">encalado de casas payesas</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Es Cubells</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Llegáis a villas con acceso por camino de tierra en Es Cubells?</summary><div class=\"pregunta__resp\"><p>Sí. Lo tenemos en cuenta al planificar el transporte de material y el andamio.</p></div></details><details class=\"pregunta\"><summary>¿Por qué la pintura se estropea tan rápido en una casa sobre el acantilado?</summary><div class=\"pregunta__resp\"><p>Por el viento, el sol y la sal sin ningún abrigo. Hacen falta productos de exterior resistentes y repasos más frecuentes.</p></div></details><details class=\"pregunta\"><summary>¿Encaláis casas en Es Cubells?</summary><div class=\"pregunta__resp\"><p>Sí, en muros antiguos o de piedra, donde la cal funciona mejor que la pintura plástica.</p></div></details></div></div></section>"
+}

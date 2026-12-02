@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import ContactForm from '../components/ContactForm.astro';
+import { sustituirFaltantes } from '../utils/imagenes.js';
+import { aplicarBloques } from '../utils/bloques.js';
+import { puesta } from '../utils/negocio.js';
+import pagina from '../content/pages/home.json';
+import site from '../data/site.json';
+
+const htmlBruto = site.baseImagenes
+  ? pagina.html.replaceAll('src="/wp-content/', `src="${site.baseImagenes}/wp-content/`)
+  : pagina.html;
+
+/* home.json marca con <!--formulario--> dónde va el bloque de presupuesto
+   (después de los precios). Si falta la marca, el formulario va al final. */
+const [antes, despues = ''] = aplicarBloques(sustituirFaltantes(htmlBruto), pagina.url).split('<!--formulario-->');
+
+/* El teléfono solo aparece cuando site.json lo tenga rellenado. */
+const telefono = puesta(site.contacto?.telefono) ? site.contacto.telefono : null;
+---
+<Base pagina={pagina} baseImagenes={site.baseImagenes}>
+  <Fragment set:html={antes} />
+  <section class="seccion seccion--alt" id="presupuesto">
+    <div class="contenedor">
+      <div class="prosa">
+        <h2>Pide presupuesto gratis a un pintor en Ibiza</h2>
+        <p>
+          Dinos qué hay que pintar, en qué zona de la isla y para cuándo. Te
+          contestamos con el presupuesto, gratis y sin compromiso.
+          {telefono && (
+            <>Si lo prefieres, llámanos al{' '}
+            <a href={`tel:${telefono.replace(/\s+/g, '')}`}><strong>{telefono}</strong></a>.</>
+          )}
+        </p>
+      </div>
+      <ContactForm />
+    </div>
+  </section>
+  <Fragment set:html={despues} />
+</Base>

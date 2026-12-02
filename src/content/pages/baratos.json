@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintores baratos",
+  "url": "/baratos/",
+  "slug": "baratos",
+  "h1": "Pintores baratos en Ibiza",
+  "entradilla": "¿Buscas <strong>pintores baratos en Ibiza</strong>? Te contamos cómo bajar el precio de la pintura sin que el trabajo salga mal y tengas que repetirlo.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintores baratos en Ibiza: cómo ahorrar sin perder calidad",
+  "metaDescripcion": "Cómo conseguir un pintor barato en Ibiza sin perder calidad: qué partidas ajustar, cuándo pintar y en qué no conviene ahorrar. Presupuesto gratis.",
+  "focusKeyword": "pintores baratos ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Por qué un pintor es mucho más barato que otro?",
+      "respuesta": "Porque no incluye lo mismo: menos manos, sin preparar las paredes, sin pintar techos o con pintura de gama baja. Pide siempre el detalle de cada partida."
+    },
+    {
+      "pregunta": "¿Puedo comprar yo la pintura para que salga más barato?",
+      "respuesta": "Se puede, pero la diferencia suele ser pequeña y si el producto no es el adecuado el resultado se resiente. Preferimos aconsejarte la pintura e incluirla."
+    },
+    {
+      "pregunta": "¿Hacéis trabajos pequeños, como pintar una sola habitación?",
+      "respuesta": "Sí. Los trabajos pequeños se adaptan a huecos entre obras grandes, así que con un poco de flexibilidad de fecha es más fácil encajarlos."
+    }
+  ],
+  "estado": "BORRADOR tanda-2",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Barato no es lo mismo que mal hecho</h2><p>En una isla con costes altos, un presupuesto muy por debajo de los demás suele esconder algo: menos manos de pintura, ninguna preparación o una pintura que no aguanta. Lo barato sale caro cuando hay que volver a pintar al año. Lo que sí se puede hacer es ajustar el trabajo para pagar solo lo necesario.</p><!--foto:F254--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Siete formas de ahorrar al pintar</h2><ul><li><strong>Pinta fuera de temporada.</strong> De octubre a febrero hay más disponibilidad y es más fácil encajar la obra en la fecha que te conviene.</li><li><strong>Elige colores claros.</strong> Cubren antes y suelen ahorrar una mano.</li><li><strong>Deja la casa despejada.</strong> Menos muebles que mover y tapar es menos tiempo de trabajo.</li><li><strong>Agrupa trabajos.</strong> Pintar interior y puertas en la misma obra cuesta menos que hacerlo por separado.</li><li><strong>Prioriza.</strong> Si no da para todo, pinta primero lo que más se ve o lo que más se deteriora.</li><li><strong>No pintes de más.</strong> Si los techos están bien, quizá solo hace falta pintar paredes.</li><li><strong>Pide un presupuesto por partidas.</strong> Así ves qué puedes quitar sin afectar al resultado.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>En qué no conviene ahorrar</h2><p>En la preparación de las paredes y en la pintura de exteriores. Una fachada mal preparada o pintada con un producto de interior se estropea en un verano, y entonces el ahorro desaparece. Lo mismo con la humedad: pintar encima de una mancha sin tratarla solo la tapa unas semanas.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Precio orientativo</h2><!--precios:vivienda--><p>Más detalle en la página de <a href=\"/precio/\">precios de pintura</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintores económicos</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Por qué un pintor es mucho más barato que otro?</summary><div class=\"pregunta__resp\"><p>Porque no incluye lo mismo: menos manos, sin preparar las paredes, sin pintar techos o con pintura de gama baja. Pide siempre el detalle de cada partida.</p></div></details><details class=\"pregunta\"><summary>¿Puedo comprar yo la pintura para que salga más barato?</summary><div class=\"pregunta__resp\"><p>Se puede, pero la diferencia suele ser pequeña y si el producto no es el adecuado el resultado se resiente. Preferimos aconsejarte la pintura e incluirla.</p></div></details><details class=\"pregunta\"><summary>¿Hacéis trabajos pequeños, como pintar una sola habitación?</summary><div class=\"pregunta__resp\"><p>Sí. Los trabajos pequeños se adaptan a huecos entre obras grandes, así que con un poco de flexibilidad de fecha es más fácil encajarlos.</p></div></details></div></div></section>"
+}

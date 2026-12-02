@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Sant Miquel",
+  "url": "/sant-miquel/",
+  "slug": "sant-miquel",
+  "h1": "Pintor en Sant Miquel, Ibiza",
+  "entradilla": "Pintamos en <strong>Sant Miquel de Balansat y Port de Sant Miquel</strong>: casas del pueblo, casas payesas del valle, villas y los hoteles de la cala.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Sant Miquel de Balansat, Ibiza",
+  "metaDescripcion": "Pintores en Sant Miquel de Balansat y Port de Sant Miquel (Ibiza): casas del pueblo, casas payesas, villas y hoteles en la ladera de la cala.",
+  "focusKeyword": "pintor sant miquel",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Pintáis hoteles en Port de Sant Miquel?",
+      "respuesta": "Sí, en temporada baja: habitaciones, zonas comunes, fachadas y terrazas, por fases."
+    },
+    {
+      "pregunta": "¿Trabajáis en casas payesas del valle de Balansat?",
+      "respuesta": "Sí, con cal o pinturas transpirables en los muros antiguos y productos de exterior en la carpintería."
+    },
+    {
+      "pregunta": "¿Organizáis de otra forma las obras en Sant Miquel?",
+      "respuesta": "Sí: al ser una de las zonas más alejadas de la capital, trabajamos por jornadas completas y con todo el material desde el primer día."
+    }
+  ],
+  "estado": "BORRADOR tanda-16",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El pueblo del Puig de Missa</h2><p>Sant Miquel se levanta alrededor de su iglesia fortificada del siglo XVI, en lo alto del Puig de Missa, con muros gruesos que guardan pinturas murales (<a href=\"https://illesbalears.travel/en/ibiza/church-sant-miquel-de-balansat\">Illes Balears Travel</a>). Es la parroquia más poblada del municipio, con 2.260 habitantes (<a href=\"https://ca.wikipedia.org/wiki/Sant_Miquel_de_Balansat\">Viquipèdia</a>).</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Port de Sant Miquel: hoteles en la ladera</h2><p>El antiguo puerto pesquero del pueblo es hoy una cala rodeada de acantilados y pinar, con los hoteles construidos en las laderas (<a href=\"https://en.wikipedia.org/wiki/Port_de_Sant_Miguel\">Wikipedia</a>). Pintar allí significa fachadas altas, terrazas escalonadas y salitre, con el trabajo concentrado en invierno.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas payesas del valle</h2><p>Entre el pueblo y la costa, el valle de Balansat está salpicado de casas payesas y villas de campo. Cal en los muros antiguos, esmalte o lasur en la carpintería y antioxidante en las rejas: el trabajo de siempre en el norte.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas del pueblo</h2><p>En el núcleo hay casas de dos plantas con patio y alguna vivienda nueva. Para ellas, interiores, fachadas y rejas en un mismo encargo. Si la casa es antigua, revisamos la humedad de los muros antes de pintar.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Sant Miquel</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Pintáis hoteles en Port de Sant Miquel?</summary><div class=\"pregunta__resp\"><p>Sí, en temporada baja: habitaciones, zonas comunes, fachadas y terrazas, por fases.</p></div></details><details class=\"pregunta\"><summary>¿Trabajáis en casas payesas del valle de Balansat?</summary><div class=\"pregunta__resp\"><p>Sí, con cal o pinturas transpirables en los muros antiguos y productos de exterior en la carpintería.</p></div></details><details class=\"pregunta\"><summary>¿Organizáis de otra forma las obras en Sant Miquel?</summary><div class=\"pregunta__resp\"><p>Sí: al ser una de las zonas más alejadas de la capital, trabajamos por jornadas completas y con todo el material desde el primer día.</p></div></details></div></div></section>"
+}

@@ -1,0 +1,27 @@
+---
+import { antepasados } from '../utils/negocio.js';
+const { url, titulo } = Astro.props;
+
+/* Todas las URLs cuelgan de la raíz, así que el padre no se deduce de la
+   ruta: sale de site.navegacion (/jesus/ -> /santa-eulalia/ -> /zonas/).
+   Mismo criterio que el BreadcrumbList de Base.astro, para que la miga
+   visible y la del schema no se contradigan. */
+const migas = [{ url: '/', texto: 'Portada' }, ...antepasados(url)];
+if (url !== '/') migas.push({ url, texto: titulo, actual: true });
+---
+{migas.length > 1 && (
+  <nav class="migas" aria-label="Migas de pan">
+    <div class="contenedor">
+      <ol>
+        {migas.map((m, i) => (
+          <li>
+            {i > 0 && <span class="migas__sep" aria-hidden="true">»</span>}
+            {m.actual
+              ? <span aria-current="page">{m.texto}</span>
+              : <a href={m.url}>{m.texto}</a>}
+          </li>
+        ))}
+      </ol>
+    </div>
+  </nav>
+)}

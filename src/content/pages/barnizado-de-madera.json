@@ -1,0 +1,32 @@
+{
+  "titulo": "Barnizado de madera",
+  "url": "/barnizado-de-madera/",
+  "slug": "barnizado-de-madera",
+  "h1": "Barnizado de madera en Ibiza",
+  "entradilla": "<strong>Barnizamos y protegemos madera en Ibiza</strong>: puertas, vigas, tarimas, escaleras, muebles y madera exterior, con barnices, lasures y aceites.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Barnizado de madera en Ibiza: puertas, vigas y tarimas",
+  "metaDescripcion": "Barnizar madera en Ibiza: lijado, tinte y barniz para puertas, vigas, escaleras y tarimas, y lasur o aceite para la madera exterior al sol.",
+  "focusKeyword": "barnizar madera ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Hay que lijar siempre antes de barnizar?",
+      "respuesta": "Sí. Al menos un lijado suave para que el barniz nuevo agarre. Si el antiguo está levantado, hay que quitarlo entero."
+    },
+    {
+      "pregunta": "¿Barniz al agua o al disolvente?",
+      "respuesta": "Al agua huele menos, amarillea menos y seca rápido; al disolvente es algo más duro. Para interiores habitados solemos recomendar al agua."
+    },
+    {
+      "pregunta": "¿Se pueden barnizar vigas sin desmontar nada?",
+      "respuesta": "Sí. Se protege todo alrededor, se lija en el sitio y se barniza con brocha."
+    }
+  ],
+  "estado": "BORRADOR tanda-6",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Recuperar la madera</h2><p>La madera de vigas, puertas y escaleras se oscurece, se raya o pierde el barniz con los años. Con un buen lijado y un barniz nuevo recupera su aspecto, y si quieres cambiar el tono se puede teñir antes.</p><!--foto:F127--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Interior: puertas, vigas y escaleras</h2><p>Lijamos hasta quitar el barniz viejo, reparamos golpes con masilla para madera, aplicamos tinte si hace falta y damos barniz al agua o al disolvente, mate, satinado o brillante. En escaleras y suelos usamos barnices de alto tránsito.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Exterior: madera al sol y a la sal</h2><p>Fuera, el barniz clásico forma una capa que con el sol se agrieta y se levanta. Por eso en exterior preferimos lasures y aceites que penetran en la madera y se renuevan sin decapar. Lo explicamos en <a href=\"/pintura-barcos-carpinteria-exterior/\">carpintería exterior y salitre</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Barnizar o lacar</h2><p>Si quieres ver la veta de la madera, barniz. Si prefieres un color liso, sobre todo blanco, lacado. Mira <a href=\"/lacados/\">lacados</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre barnizar madera</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Hay que lijar siempre antes de barnizar?</summary><div class=\"pregunta__resp\"><p>Sí. Al menos un lijado suave para que el barniz nuevo agarre. Si el antiguo está levantado, hay que quitarlo entero.</p></div></details><details class=\"pregunta\"><summary>¿Barniz al agua o al disolvente?</summary><div class=\"pregunta__resp\"><p>Al agua huele menos, amarillea menos y seca rápido; al disolvente es algo más duro. Para interiores habitados solemos recomendar al agua.</p></div></details><details class=\"pregunta\"><summary>¿Se pueden barnizar vigas sin desmontar nada?</summary><div class=\"pregunta__resp\"><p>Sí. Se protege todo alrededor, se lija en el sitio y se barniza con brocha.</p></div></details></div></div></section>"
+}

@@ -1,0 +1,17 @@
+{
+  "titulo": "Condiciones del servicio",
+  "url": "/condiciones/",
+  "slug": "condiciones",
+  "h1": "Condiciones del servicio",
+  "entradilla": "",
+  "cta": null,
+  "hero": null,
+  "metaTitulo": "Condiciones del servicio - Pintor Ibiza",
+  "metaDescripcion": "Condiciones de los trabajos de pintura de pintor-ibiza.com: presupuesto, aceptación, plazos, pagos y garantías. Pendiente de completar.",
+  "focusKeyword": "",
+  "imagenPrincipal": null,
+  "faq": [],
+  "estado": "BORRADOR tanda-20-legales",
+  "noindex": true,
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Presupuesto</h2><p>El presupuesto es gratuito y sin compromiso. Detalla los trabajos por partidas, el tipo de pintura y el número de manos. [PENDIENTE: validez del presupuesto, por ejemplo 30 días.]</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Aceptación y fecha de inicio</h2><p>[PENDIENTE: cómo se acepta (firma, email) y cómo se reserva la fecha.]</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Trabajos no incluidos</h2><p>Lo que no aparece en el presupuesto no está incluido. Si durante la obra aparece algo imprevisto, como humedades ocultas o revoco suelto, se avisa y se presupuesta aparte antes de hacerlo.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Forma de pago</h2><p>[PENDIENTE: forma y plazos de pago. No se ha publicado ninguna condición de pago sin tu confirmación.]</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Garantía</h2><p>[PENDIENTE: garantía que ofrecéis sobre los trabajos, si la hay.]</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cancelaciones y cambios de fecha</h2><p>[PENDIENTE: condiciones para cancelar o aplazar.]</p></div></div></section>"
+}

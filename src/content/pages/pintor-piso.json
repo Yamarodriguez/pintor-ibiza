@@ -1,0 +1,36 @@
+{
+  "titulo": "Pintar pisos",
+  "url": "/pintor-piso/",
+  "slug": "pintor-piso",
+  "h1": "Pintor de pisos en Ibiza",
+  "entradilla": "Pintamos <strong>pisos en Ibiza</strong>: viviendas habituales, pisos de alquiler y apartamentos que hay que dejar listos antes de entrar a vivir o de volver a alquilar.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor de pisos en Ibiza: pintar tu piso completo",
+  "metaDescripcion": "Pintar un piso en Ibiza: protección, reparación de paredes, pintura de techos y puertas. Pisos para vivir, para alquilar o para vender.",
+  "focusKeyword": "pintor pisos ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Hay que vaciar el piso para pintarlo?",
+      "respuesta": "No hace falta vaciarlo. Juntamos los muebles en el centro de cada habitación y los tapamos. Solo conviene retirar objetos pequeños y cuadros."
+    },
+    {
+      "pregunta": "¿Se puede vivir en el piso mientras se pinta?",
+      "respuesta": "Sí, organizando el trabajo por habitaciones. Las pinturas plásticas actuales apenas huelen y se secan rápido."
+    },
+    {
+      "pregunta": "¿Pintáis también el techo?",
+      "respuesta": "Sí, y en muchos pisos es lo que más se nota al terminar. En baño y cocina usamos pintura antimoho para el techo."
+    },
+    {
+      "pregunta": "¿Qué pasa si hay manchas de humedad?",
+      "respuesta": "Primero hay que saber de dónde vienen. Si es condensación, se limpia, se trata con antimoho y se pinta. Si es una filtración, hay que arreglarla antes. Mira humedades y moho."
+    }
+  ],
+  "estado": "BORRADOR tanda-2",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pintar un piso de principio a fin</h2><p>Pintar un piso parece sencillo hasta que hay que vaciar habitaciones, tapar suelos, arreglar las marcas de los cuadros y decidir qué hacer con el techo del baño. Lo hacemos todo: movemos y tapamos los muebles, reparamos, pintamos y lo dejamos limpio para que puedas volver a usar la casa enseguida.</p><!--foto:F010--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Qué incluye pintar un piso</h2><ul><li>Paredes y techos de todas las estancias.</li><li>Reparación de agujeros, grietas finas y desconchones.</li><li>Pintura antimoho en baño y cocina si hace falta.</li><li>Puertas, marcos y rodapiés, si los quieres incluir.</li><li>Protección de suelos, muebles, enchufes y ventanas.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos en Ibiza: lo que más vemos</h2><p>En la isla hay mucho piso de alquiler que cambia de inquilino con frecuencia, y apartamentos que solo se usan unos meses al año y pasan el invierno cerrados. En los primeros, el problema suele ser el desgaste: marcas, agujeros y paredes sucias. En los segundos, la humedad: manchas de moho en techos y esquinas por falta de ventilación. Cada caso pide una preparación distinta antes de pintar.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pintar un piso para alquilar o vender</h2><p>Un piso recién pintado en blanco o en tonos neutros se ve más grande y luminoso en las fotos del anuncio. Si lo vas a poner en alquiler o a la venta, te recomendamos colores claros, pintura lavable y repasar puertas y rodapiés: es lo que primero se fija quien visita la casa.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Colores y acabados</h2><p>Para un piso pequeño, blancos rotos y tonos claros; en dormitorios se puede jugar con un color en la pared del cabecero. En pasillos y habitaciones de niños, mejor pintura lavable mate o satinada. Si quieres probar el color antes, pintamos una muestra en la pared.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar un piso</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Hay que vaciar el piso para pintarlo?</summary><div class=\"pregunta__resp\"><p>No hace falta vaciarlo. Juntamos los muebles en el centro de cada habitación y los tapamos. Solo conviene retirar objetos pequeños y cuadros.</p></div></details><details class=\"pregunta\"><summary>¿Se puede vivir en el piso mientras se pinta?</summary><div class=\"pregunta__resp\"><p>Sí, organizando el trabajo por habitaciones. Las pinturas plásticas actuales apenas huelen y se secan rápido.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis también el techo?</summary><div class=\"pregunta__resp\"><p>Sí, y en muchos pisos es lo que más se nota al terminar. En baño y cocina usamos pintura antimoho para el techo.</p></div></details><details class=\"pregunta\"><summary>¿Qué pasa si hay manchas de humedad?</summary><div class=\"pregunta__resp\"><p>Primero hay que saber de dónde vienen. Si es condensación, se limpia, se trata con antimoho y se pinta. Si es una filtración, hay que arreglarla antes. Mira <a href=\"/tratamiento-humedades-moho/\">humedades y moho</a>.</p></div></details></div></div></section>"
+}

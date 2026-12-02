@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Santa Gertrudis",
+  "url": "/santa-gertrudis/",
+  "slug": "santa-gertrudis",
+  "h1": "Pintor en Santa Gertrudis, Ibiza",
+  "entradilla": "Pintamos en <strong>Santa Gertrudis de Fruitera</strong>, el pueblo del centro de la isla: casas payesas restauradas, villas de interior, locales de restauración y boutiques del pueblo.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Santa Gertrudis, Ibiza: casas de interior",
+  "metaDescripcion": "Pintores en Santa Gertrudis (Ibiza): casas payesas restauradas, villas de interior, restaurantes y tiendas del pueblo. Cal, color y carpintería.",
+  "focusKeyword": "pintor santa gertrudis",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Qué acabado conviene en una casa payesa restaurada?",
+      "respuesta": "Cal o pinturas minerales en los muros antiguos, y barniz o aceite natural en la madera. Mantienen el carácter de la casa y dejan respirar la piedra."
+    },
+    {
+      "pregunta": "¿Pintáis restaurantes de Santa Gertrudis en invierno?",
+      "respuesta": "Sí, es el momento ideal: con el local cerrado se trabaja más rápido y sin molestar."
+    },
+    {
+      "pregunta": "¿Las vigas de madera se pintan o se barnizan?",
+      "respuesta": "En casas payesas lo habitual es dejarlas vistas: se limpian, se tratan si hay carcoma y se protegen con barniz o aceite."
+    }
+  ],
+  "estado": "BORRADOR tanda-14",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El centro de la isla</h2><p>Santa Gertrudis está en el centro geográfico de Ibiza, lejos del mar y casi toda por encima de 100 metros de altitud (<a href=\"https://ca.wikipedia.org/wiki/Santa_Gertrudis_de_Fruitera\">Viquipèdia</a>). Hasta los años sesenta el pueblo era la iglesia, terminada en 1797, y una docena de casas; hoy tiene un ambiente cosmopolita con restaurantes y boutiques (<a href=\"https://visitsantaeulalia.com/es/pueblos-y-patrimonio/pueblos/santa-gertrudis\">Visit Santa Eulalia</a>).</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Sin salitre, pero con humedad y frío</h2><p>Al estar en el interior, aquí no hay sal en el aire, pero en invierno las casas de piedra acusan más la humedad y las noches frías. En las casas payesas restauradas, la humedad que sube por los muros es el problema más común. Se resuelve con acabados transpirables, no tapando con plástica. Mira <a href=\"/tratamiento-humedades-moho/\">humedades y moho</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas restauradas con gusto</h2><p>Muchas casas de la zona se han restaurado respetando los muros de piedra y las vigas de madera. El trabajo de pintura aquí es más artesanal: cal, estucos de cal, barnices naturales y colores tierra. Lo contamos en <a href=\"/pintura-decorativa-estucos/\">estucos y pintura decorativa</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Restaurantes y tiendas del pueblo</h2><p>Los locales del pueblo trabajan mucho en temporada y pintan en invierno. Hacemos interiores, fachadas y terrazas con el negocio cerrado.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Santa Gertrudis</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Qué acabado conviene en una casa payesa restaurada?</summary><div class=\"pregunta__resp\"><p>Cal o pinturas minerales en los muros antiguos, y barniz o aceite natural en la madera. Mantienen el carácter de la casa y dejan respirar la piedra.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis restaurantes de Santa Gertrudis en invierno?</summary><div class=\"pregunta__resp\"><p>Sí, es el momento ideal: con el local cerrado se trabaja más rápido y sin molestar.</p></div></details><details class=\"pregunta\"><summary>¿Las vigas de madera se pintan o se barnizan?</summary><div class=\"pregunta__resp\"><p>En casas payesas lo habitual es dejarlas vistas: se limpian, se tratan si hay carcoma y se protegen con barniz o aceite.</p></div></details></div></div></section>"
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Escayolista en Ibiza ciudad",
+  "url": "/escayolista-ibiza-ciudad/",
+  "slug": "escayolista-ibiza-ciudad",
+  "h1": "Escayolista en Ibiza ciudad",
+  "entradilla": "Trabajos de <strong>escayola en Ibiza ciudad</strong>: reparación de techos de escayola en pisos antiguos, molduras de edificios del ensanche y techos decorativos en locales.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Escayolista en Ibiza ciudad: techos y molduras",
+  "metaDescripcion": "Escayolista en Ibiza ciudad: reparación de techos de escayola en pisos antiguos, molduras del ensanche, rosetones y techos decorativos en locales.",
+  "focusKeyword": "escayolista ibiza ciudad",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Se puede reparar un techo de escayola con una mancha de agua del piso de arriba?",
+      "respuesta": "Sí, cuando la fuga está resuelta: se sella la mancha con un producto antimanchas y se pinta. Si la placa está blanda, se cambia."
+    },
+    {
+      "pregunta": "¿Podéis reconstruir una moldura antigua?",
+      "respuesta": "Sí, sacando el perfil de la parte que se conserva y reproduciendo el tramo que falta."
+    },
+    {
+      "pregunta": "¿Escayola o pladur para el techo de un local?",
+      "respuesta": "Pladur si es liso y con instalaciones; escayola si buscas formas, molduras o curvas."
+    }
+  ],
+  "estado": "BORRADOR tanda-18",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pisos con techos de escayola antiguos</h2><p>En muchos pisos de la ciudad con varias décadas, los techos son de placas de escayola colgadas. Con el tiempo aparecen grietas en las juntas, manchas de antiguas fugas del vecino de arriba o zonas que ceden. Las reparamos fijando las placas, sellando juntas y manchas y repintando.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Molduras y rosetones del ensanche</h2><p>Algunos edificios del centro conservan molduras y rosetones en techos de salones y entradas. Cuando están rotos o enterrados bajo capas de pintura, los limpiamos, reconstruimos las partes que faltan y los pintamos con brocha fina para recuperar el relieve.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Locales con techos decorativos</h2><p>Restaurantes, tiendas y hoteles del centro usan escayola para techos con foseados, cornisas y elementos decorativos que el pladur no consigue. La escayola permite formas curvas y perfiles a medida.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Después de una fuga</h2><p>Si el techo de escayola se ha mojado, primero hay que comprobar que la fuga está arreglada y que la placa no ha perdido resistencia. Si se ha ablandado, se sustituye ese tramo; si solo tiene mancha, se sella y se pinta.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre escayola en Ibiza ciudad</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Se puede reparar un techo de escayola con una mancha de agua del piso de arriba?</summary><div class=\"pregunta__resp\"><p>Sí, cuando la fuga está resuelta: se sella la mancha con un producto antimanchas y se pinta. Si la placa está blanda, se cambia.</p></div></details><details class=\"pregunta\"><summary>¿Podéis reconstruir una moldura antigua?</summary><div class=\"pregunta__resp\"><p>Sí, sacando el perfil de la parte que se conserva y reproduciendo el tramo que falta.</p></div></details><details class=\"pregunta\"><summary>¿Escayola o pladur para el techo de un local?</summary><div class=\"pregunta__resp\"><p>Pladur si es liso y con instalaciones; escayola si buscas formas, molduras o curvas.</p></div></details></div></div></section>"
+}

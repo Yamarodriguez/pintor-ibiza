@@ -1,0 +1,32 @@
+{
+  "titulo": "Zonas",
+  "url": "/zonas/",
+  "slug": "zonas",
+  "h1": "Pintores en toda la isla de Ibiza: zonas de trabajo",
+  "entradilla": "Trabajamos en <strong>toda la isla de Ibiza</strong>. Elige tu municipio o tu localidad para ver qué casas son más habituales allí y qué conviene saber antes de pintar.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintores en Ibiza por zonas: los 5 municipios",
+  "metaDescripcion": "Zonas de trabajo de nuestros pintores en Ibiza: Eivissa, Santa Eulària, Sant Josep, Sant Antoni y Sant Joan, con sus pueblos, calas y urbanizaciones.",
+  "focusKeyword": "pintores ibiza zonas",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Trabajáis en casas aisladas del campo?",
+      "respuesta": "Sí. Muchas casas payesas y villas están en caminos de tierra; lo tenemos en cuenta al organizar el material y los accesos."
+    },
+    {
+      "pregunta": "¿Vuestra zona incluye Formentera?",
+      "respuesta": "[PENDIENTE: confirmar si trabajáis en Formentera.]"
+    },
+    {
+      "pregunta": "¿Mi localidad no aparece en la lista, venís igual?",
+      "respuesta": "Sí. La lista recoge las localidades principales, pero trabajamos en toda la isla. Escríbenos indicando dónde está la casa."
+    }
+  ],
+  "estado": "BORRADOR tanda-10",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Una isla, cinco municipios muy distintos</h2><p>Ibiza se divide en cinco municipios. Eivissa, la ciudad, es el más poblado y el más urbano, con barrios de edificios, el casco histórico y la zona de playas del sur. Santa Eulària des Riu combina pueblos de interior, urbanizaciones y costa. Sant Josep de sa Talaia reúne el aeropuerto, las salinas y muchas de las calas y villas de la costa oeste y sur. Sant Antoni de Portmany vive de su bahía y de los pueblos de interior. Sant Joan de Labritja, al norte, es el más rural y el menos poblado.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Habitantes por municipio</h2><p>Según el padrón del INE a 1 de enero de 2025 (<a href=\"https://www.ine.es/jaxiT3/Tabla.htm?t=2860\">INE, tabla 2860</a>):</p><ul><li>Eivissa: 55.337 habitantes.</li><li>Santa Eulària des Riu: 42.479.</li><li>Sant Josep de sa Talaia: 29.761.</li><li>Sant Antoni de Portmany: 29.132.</li><li>Sant Joan de Labritja: 7.046.</li></ul></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre nuestras zonas de trabajo</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Trabajáis en casas aisladas del campo?</summary><div class=\"pregunta__resp\"><p>Sí. Muchas casas payesas y villas están en caminos de tierra; lo tenemos en cuenta al organizar el material y los accesos.</p></div></details><details class=\"pregunta\"><summary>¿Vuestra zona incluye Formentera?</summary><div class=\"pregunta__resp\"><p>[PENDIENTE: confirmar si trabajáis en Formentera.]</p></div></details><details class=\"pregunta\"><summary>¿Mi localidad no aparece en la lista, venís igual?</summary><div class=\"pregunta__resp\"><p>Sí. La lista recoge las localidades principales, pero trabajamos en toda la isla. Escríbenos indicando dónde está la casa.</p></div></details></div></div></section>"
+}

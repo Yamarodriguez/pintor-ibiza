@@ -1,0 +1,32 @@
+{
+  "titulo": "Fachadas en Sant Josep",
+  "url": "/fachadas-sant-josep/",
+  "slug": "fachadas-sant-josep",
+  "h1": "Pintores de fachadas en Sant Josep",
+  "entradilla": "Pintamos <strong>fachadas en el municipio de Sant Josep</strong>: villas sobre las calas del oeste, edificios turísticos del sur y casas de los pueblos del interior.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintores de fachadas en Sant Josep, Ibiza",
+  "metaDescripcion": "Pintar fachadas en Sant Josep (Ibiza): villas de la costa oeste, bloques de apartamentos de Cala de Bou y Platja d'en Bossa y entornos de iglesias BIC.",
+  "focusKeyword": "pintor fachadas sant josep",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cómo sé si mi fachada está dentro de una zona protegida de Sant Josep?",
+      "respuesta": "Si vives junto a una de las iglesias históricas, es posible. Urbanismo de Sant Josep te lo confirma con la referencia catastral."
+    },
+    {
+      "pregunta": "¿Qué revestimiento conviene a una villa de la costa oeste?",
+      "respuesta": "Pintura de fachada con buena resistencia UV y, si hay microfisuras, un revestimiento elástico."
+    },
+    {
+      "pregunta": "¿Cómo se organiza la fachada de un complejo turístico grande?",
+      "respuesta": "Por bloques y en temporada baja, con un calendario pactado con la comunidad o la administración."
+    }
+  ],
+  "estado": "BORRADOR tanda-17",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Tres tipos de fachada en un mismo municipio</h2><ul><li><strong>Villas de costa</strong> sobre las calas del oeste y del suroeste: fachadas blancas, mucha terraza y exposición a poniente.</li><li><strong>Bloques y complejos turísticos</strong> del sur y de la bahía de Portmany: trabajos de comunidad con andamio o plataforma.</li><li><strong>Casas de pueblo,</strong> algunas dentro del perímetro protegido que rodea las iglesias antiguas.</li></ul></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Junto a las iglesias: control estético</h2><p>Cinco templos del municipio son Bien de Interés Cultural y sus alrededores están en proceso de protección, con normas sobre el aspecto de las fachadas; en Sant Jordi y Sant Agustí el ámbito es de unos 250 metros alrededor de la iglesia (<a href=\"https://intranet.caib.es/eboibfront/pdf/es/2024/13/1154329\">BOIB, 2024</a>). Dentro de ese radio, el color y el acabado no se eligen sin preguntar.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Poniente y salitre</h2><p>La costa oeste recibe el sol más duro de la tarde, y en el sur, Platja d'en Bossa y las salinas añaden humedad salina. En estas fachadas sellamos fisuras con masilla elástica, usamos pintura con alta resistencia UV y, si el revoco está fisurado, revestimiento elástico.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Época de trabajo</h2><p>En las zonas turísticas del municipio, las fachadas con andamio se hacen fuera de temporada para no coincidir con la ocupación de hoteles y apartamentos.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre fachadas en Sant Josep</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cómo sé si mi fachada está dentro de una zona protegida de Sant Josep?</summary><div class=\"pregunta__resp\"><p>Si vives junto a una de las iglesias históricas, es posible. Urbanismo de Sant Josep te lo confirma con la referencia catastral.</p></div></details><details class=\"pregunta\"><summary>¿Qué revestimiento conviene a una villa de la costa oeste?</summary><div class=\"pregunta__resp\"><p>Pintura de fachada con buena resistencia UV y, si hay microfisuras, un revestimiento elástico.</p></div></details><details class=\"pregunta\"><summary>¿Cómo se organiza la fachada de un complejo turístico grande?</summary><div class=\"pregunta__resp\"><p>Por bloques y en temporada baja, con un calendario pactado con la comunidad o la administración.</p></div></details></div></div></section>"
+}

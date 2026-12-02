@@ -1,0 +1,32 @@
+{
+  "titulo": "Piscinas",
+  "url": "/pintor-piscinas/",
+  "slug": "pintor-piscinas",
+  "h1": "Pintor de piscinas en Ibiza",
+  "entradilla": "<strong>Pintamos piscinas en Ibiza</strong>: vaso de hormigón, bordes, playas de piscina y muros, con pinturas de clorocaucho, acrílicas o epoxi según la que ya tenga.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor de piscinas en Ibiza: pintar el vaso y el borde",
+  "metaDescripcion": "Pintar una piscina en Ibiza: vaciado, limpieza, reparación de fisuras y pintura del vaso compatible con la anterior. Antes de la temporada de baño.",
+  "focusKeyword": "pintar piscina ibiza",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Cuándo conviene pintar la piscina en Ibiza?",
+      "respuesta": "En primavera, cuando ya no llueve tanto y antes de que empiece la temporada de baño. Así da tiempo a que cure bien."
+    },
+    {
+      "pregunta": "¿Qué pintura dura más en una piscina?",
+      "respuesta": "La epoxi suele durar más, pero es más delicada de aplicar. La clorocaucho es más sencilla de repintar. Lo importante es que sea compatible con la anterior."
+    },
+    {
+      "pregunta": "¿Pintáis piscinas de poliéster o de liner?",
+      "respuesta": "Las de liner no se pintan. Las de poliéster, sí, con productos específicos para ese material."
+    }
+  ],
+  "estado": "BORRADOR tanda-9",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Una piscina se pinta cada pocos años</h2><p>El cloro, el sol y los cambios de nivel del agua desgastan la pintura del vaso: pierde color, se vuelve rugosa y suelta polvo azul al tocarla. En villas y casas de alquiler, una piscina descolorida se nota en las fotos, así que conviene repintarla antes de la temporada.</p><!--foto:F133--></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Cómo pintamos una piscina</h2><h3>Vaciado y limpieza</h3><p>Se vacía, se limpia a presión y se eliminan algas, cal y restos de pintura suelta.</p><h3>Reparación</h3><p>Se sellan fisuras, se reparan desconchones y se revisan las juntas de focos y skimmers.</p><h3>Pintura compatible</h3><p>Hay que saber qué pintura tenía la piscina: clorocaucho, acrílica o epoxi no se mezclan bien entre sí. Si no se sabe, se hace una prueba o se lija a fondo y se cambia de sistema.</p><h3>Secado y llenado</h3><p>Se respeta el tiempo de curado del producto antes de volver a llenar. Llenar antes de tiempo es la causa más habitual de que la pintura se levante.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Bordes, playa y muros</h2><p>Los bordes de piedra artificial, la playa de la piscina y los muros cercanos también sufren. Los limpiamos, sellamos o pintamos con productos antideslizantes y resistentes al cloro.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar piscinas</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Cuándo conviene pintar la piscina en Ibiza?</summary><div class=\"pregunta__resp\"><p>En primavera, cuando ya no llueve tanto y antes de que empiece la temporada de baño. Así da tiempo a que cure bien.</p></div></details><details class=\"pregunta\"><summary>¿Qué pintura dura más en una piscina?</summary><div class=\"pregunta__resp\"><p>La epoxi suele durar más, pero es más delicada de aplicar. La clorocaucho es más sencilla de repintar. Lo importante es que sea compatible con la anterior.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis piscinas de poliéster o de liner?</summary><div class=\"pregunta__resp\"><p>Las de liner no se pintan. Las de poliéster, sí, con productos específicos para ese material.</p></div></details></div></div></section>"
+}
