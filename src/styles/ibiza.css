@@ -214,9 +214,23 @@ a { color: var(--azul-osc); }
 .zonas a:hover { border-color: var(--azul); color: var(--azul-osc); background: #f2f8fc; }
 .enlaces__todo a { color: var(--azul-osc); font-weight: 700; }
 
+/* Enlaces de servicios marcados como H3: mismo aspecto que el resto
+   de la rejilla de enlaces. */
+.enlace-servicio { margin: 0; height: 100%; font: inherit; letter-spacing: inherit; }
+
 /* ── Preguntas frecuentes ──────────────────────────────────── */
 .pregunta summary { color: var(--marino); }
 .acordeon { background: var(--papel); border: 1px solid var(--borde); border-radius: 12px; padding: .25rem 1.25rem; box-shadow: var(--sombra); }
+
+/* La pregunta es un H3 dentro del <summary>: hereda el aspecto del
+   desplegable para que no cambie nada visualmente. */
+.pregunta__titulo {
+  display: inline;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
 
 /* ── Formulario ────────────────────────────────────────────── */
 .formulario {

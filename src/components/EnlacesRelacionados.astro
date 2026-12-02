@@ -17,7 +17,7 @@ const servicio = zona ? null : enlacesDeServicio(url);
       {GRUPOS_SERVICIO.map((g) => (
         <div class="prosa"><h2 class="zonas-titulo">{g.titulo}</h2></div>
         <ul class="zonas">
-          {g.enlaces.map((e) => <li><a href={e.url}>{e.texto}</a></li>)}
+          {g.enlaces.map((e) => <li><h3 class="enlace-servicio"><a href={e.url}>{e.texto}</a></h3></li>)}
         </ul>
       ))}
     </div>
@@ -27,7 +27,7 @@ const servicio = zona ? null : enlacesDeServicio(url);
     <div class="contenedor">
       <div class="prosa"><h2>{zona.tituloServicios}</h2></div>
       <ul class="zonas">
-        {zona.servicios.map((e) => <li><a href={e.url}>{e.texto}</a></li>)}
+        {zona.servicios.map((e) => <li><h3 class="enlace-servicio"><a href={e.url}>{e.texto}</a></h3></li>)}
         <li><a href="/precio/">Precios de pintura</a></li>
       </ul>
       <div class="prosa"><h2 class="zonas-titulo">{zona.tituloCercanas}</h2></div>
@@ -42,7 +42,7 @@ const servicio = zona ? null : enlacesDeServicio(url);
     <div class="contenedor">
       <div class="prosa"><h2>Servicios relacionados</h2></div>
       <ul class="zonas">
-        {servicio.relacionados.map((e) => <li><a href={e.url}>{e.texto}</a></li>)}
+        {servicio.relacionados.map((e) => <li><h3 class="enlace-servicio"><a href={e.url}>{e.texto}</a></h3></li>)}
         <li><a href="/precio/">Precios de pintura</a></li>
       </ul>
       <p class="enlaces__todo"><a href="/servicios-pintura/">Ver todos los servicios</a></p>

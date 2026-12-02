@@ -115,7 +115,7 @@ def componer(lineas):
         acordeon = ''
         if s is secciones[-1] and faq:
             acordeon = '<div class="acordeon">' + ''.join(
-                f'<details class="pregunta"><summary>{html.escape(p, quote=False)}</summary>'
+                f'<details class="pregunta"><summary><h3 class="pregunta__titulo">{html.escape(p, quote=False)}</h3></summary>'
                 f'<div class="pregunta__resp"><p>{linea(r)}</p></div></details>' for p, r in faq) + '</div>'
         salida.append(f'<section class="{clase}"><div class="contenedor"><div class="prosa">{"".join(s)}</div>'
                       f'{acordeon}</div></section>')
