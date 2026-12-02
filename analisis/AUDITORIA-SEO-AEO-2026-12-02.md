@@ -153,6 +153,17 @@ Es una web muy ligera. Margen de mejora:
 7. **Las respuestas a los 15 PENDIENTE.**
 8. **Versión en inglés** de las páginas principales, si atendéis en inglés.
 
+## 9 bis. Aplicado el 2-12-2026
+
+- **Títulos:** los 3 cortos se han alargado y el de fachadas de Sant Joan ya lleva «Ibiza». Ya no queda ningún título fuera de 30–60 caracteres ni sin «Ibiza».
+- **`/tienda-pinturas/`:** en `noindex` y fuera del pie hasta tener tiendas comprobadas. Quedan 110 páginas indexables.
+- **Enlaces internos:**
+  - `/baratos/` pasa de 1 a 3 enlaces desde el texto;
+  - `/pintor-de-brocha-gorda/`, de 2 a 4;
+  - `/remodelaciones-reformas-proyectos/`, de 2 a 5.
+- **Imágenes de las tarjetas:** usan la variante de 600 px en vez de la de 1.024 px. La portada baja de unos 279 a unos 206 KB de imágenes.
+- **Fuentes:** no hacía falta tocarlas. El navegador solo descarga la parte latina (unos 47 KB) gracias a `unicode-range`. Los 118 KB eran la suma de todos los archivos.
+
 ## 10. Cómo medir
 
 Cuando el dominio esté apuntado y el sitemap enviado, mira en Search Console:

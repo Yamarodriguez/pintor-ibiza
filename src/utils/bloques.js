@@ -40,7 +40,10 @@ function fotoImg(id, url) {
   const f = fotos[id];
   if (!f) return '';
   const alt = f.alts?.[url] ?? f.alt;
-  return `<img src="${f.src}" width="${f.ancho}" height="${f.alto}" alt="${esc(alt)}" loading="lazy" decoding="async" />`;
+  /* En las tarjetas la foto se ve a unos 280 px: si hay variante estrecha,
+     el navegador la elige en vez de la grande. */
+  const srcset = f.estrecha ? ` srcset="${f.estrecha} ${f.anchoEstrecha}w, ${f.src} ${f.ancho}w" sizes="(max-width: 700px) 50vw, 300px"` : '';
+  return `<img src="${f.src}"${srcset} width="${f.ancho}" height="${f.alto}" alt="${esc(alt)}" loading="lazy" decoding="async" />`;
 }
 
 function servicios() {

@@ -146,7 +146,7 @@ GENERALES = [
     ('/precio/', 'precio', 'Precios', 'Precio de pintor en Ibiza', 'precio pintor ibiza', False),
     ('/cuanto-cobra-un-pintor/', 'cuanto-cobra-un-pintor', 'Cuánto cobra un pintor', '¿Cuánto cobra un pintor en Ibiza?', 'cuanto cobra un pintor en ibiza', False),
     ('/baratos/', 'baratos', 'Pintores baratos', 'Pintores baratos en Ibiza', 'pintores baratos ibiza', False),
-    ('/tienda-pinturas/', 'tienda-pinturas', 'Tiendas de pintura', 'Tiendas de pintura en Ibiza', 'tienda de pinturas ibiza', False),
+    ('/tienda-pinturas/', 'tienda-pinturas', 'Tiendas de pintura', 'Tiendas de pintura en Ibiza', 'tienda de pinturas ibiza', True),  # noindex hasta tener tiendas comprobadas
     ('/servicios-pintura/', 'servicios-pintura', 'Servicios', 'Servicios de pintura en Ibiza', 'servicios de pintura ibiza', False),
     ('/zonas/', 'zonas', 'Zonas', 'Pintores en toda la isla de Ibiza: zonas de trabajo', 'pintores ibiza zonas', False),
     ('/aviso-legal/', 'aviso-legal', 'Aviso legal', 'Aviso legal', '', True),
@@ -319,7 +319,6 @@ def main():
                 {'texto': 'Empresa', 'url': '/empresa/'},
                 {'texto': 'Presupuesto', 'url': '/presupuesto/'},
                 {'texto': 'Contacto', 'url': '/contacto/'},
-                {'texto': 'Tiendas de pintura', 'url': '/tienda-pinturas/'},
             ]},
             {'titulo': 'Servicios', 'enlaces': [
                 {'texto': 'Pintar pisos', 'url': '/pintor-piso/'},

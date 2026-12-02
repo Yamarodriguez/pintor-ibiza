@@ -24,7 +24,7 @@ Sí, salvo que prefieras comprarla tú. Indicamos el tipo de pintura y el númer
 Sí. Con fotos y medidas te damos una primera cifra, y podemos ver la casa con la persona que te la lleva.
 
 === contacto
-title: Contacto: pintor en Ibiza
+title: Contacto: pintor en Ibiza | Presupuesto y consultas
 h1: Contacto con tu pintor en Ibiza
 entradilla: Escríbenos por el formulario para cualquier consulta sobre pintura en Ibiza: presupuestos, dudas sobre un trabajo o disponibilidad de fechas.
 desc: Contacta con nuestros pintores en Ibiza por el formulario web. Consultas sobre trabajos de pintura, fechas y presupuestos en toda la isla.
@@ -102,7 +102,7 @@ h1: Pintor de paredes y techos en Ibiza
 entradilla: Pintamos **paredes y techos en Ibiza**: techos altos, vigas, techos de baño con moho y paredes con grietas o marcas que hay que reparar antes de pintar.
 desc: Pintar paredes y techos en Ibiza: techos altos y abovedados, techos de baño con moho, vigas de madera y paredes con grietas. Acabado liso y uniforme.
 ## Techos: la parte más difícil de pintar bien
-Pintar un techo cansa, mancha y deja a la vista cualquier marca de rodillo con la luz de la ventana. Trabajamos con andamios ligeros o alargadores, protegemos todo lo que hay debajo y damos las manos en cruz para que el acabado sea uniforme.
+Pintar un techo cansa, mancha y deja a la vista cualquier marca de rodillo con la luz de la ventana. Trabajamos con andamios ligeros o alargadores, protegemos todo lo que hay debajo y damos las manos en cruz para que el acabado sea uniforme: el oficio de [pintor de brocha gorda](/pintor-de-brocha-gorda/) de toda la vida.
 @foto:F003
 ## Techos que vemos mucho en Ibiza
 ### Techos altos y de doble altura
