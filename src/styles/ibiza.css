@@ -48,6 +48,22 @@ a { color: var(--azul-osc); }
 }
 .nav__cta .pildora:hover { background: #923f1b; transform: none; box-shadow: none; }
 
+/* ── Desplegables del menú ─────────────────────────────────
+   El megamenú de Servicios se coloca bajo la barra entera, así que entre
+   el enlace y el panel quedaban unos 20 px vacíos: al bajar el ratón por
+   ahí se perdía el hover y el panel se cerraba. Un «puente» invisible
+   pegado encima de cada panel cubre ese hueco. */
+@media (min-width: 1024px) {
+  .submenu::before {
+    content: "";
+    position: absolute;
+    left: 0; right: 0;
+    bottom: 100%;
+    height: 32px;
+  }
+  .submenu--mega { overflow: visible; }
+}
+
 /* ── Migas ─────────────────────────────────────────────────── */
 .migas { background: var(--papel); border-bottom: 1px solid var(--borde); }
 
