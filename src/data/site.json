@@ -30,7 +30,7 @@
   "formulario": {
     "proveedor": "Web3Forms",
     "endpoint": "https://api.web3forms.com/submit",
-    "accessKey": "PENDIENTE",
+    "accessKey": "de72136e-c4e0-488d-8e4d-47f1f348cf64",
     "asunto": "Nueva consulta desde pintor-ibiza.com",
     "redireccion": "https://pintor-ibiza.com/gracias/"
   },
