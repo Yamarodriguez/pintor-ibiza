@@ -1,0 +1,242 @@
+/* ═══════════════════════════════════════════════════════════════
+   Pintor Ibiza — rediseño (2-12-2026)
+
+   Se carga después de global.css (la plantilla heredada de Valencia)
+   y solo cambia lo visual: color, tipografía, cabecera de página,
+   tarjetas, secciones y pie. Mismas fuentes (Space Grotesk y Manrope).
+
+   Paleta mediterránea y sobria:
+   · tinta azul marino para titulares,
+   · azul de mar para botones y enlaces,
+   · terracota para los acentos,
+   · arena muy clara para las secciones alternas.
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  --marino:       #0f2438;
+  --marino-alto:  #1d3b5a;
+  --azul:         #0b6fae;
+  --azul-osc:     #075688;
+  --ambar:        #b0532a;   /* terracota */
+  --texto:        #3f4b5b;
+  --papel:        #ffffff;
+  --papel-alt:    #f6f3ee;   /* arena */
+  --borde:        #e6e0d6;
+  --borde-fuerte: #d6cdbf;
+  --sombra:       0 1px 2px rgba(15,36,56,.06), 0 8px 24px rgba(15,36,56,.06);
+  --sombra-alta:  0 2px 4px rgba(15,36,56,.08), 0 18px 44px rgba(15,36,56,.14);
+  --radio:        10px;
+}
+
+body { color: var(--texto); line-height: 1.7; }
+a { color: var(--azul-osc); }
+::selection { background: #cfe5f5; }
+
+/* ── Cabecera fija ─────────────────────────────────────────── */
+.cabecera {
+  background: rgba(255,255,255,.96);
+  border-bottom: 1px solid var(--borde);
+  box-shadow: 0 1px 0 rgba(15,36,56,.04);
+}
+.nav a { color: var(--marino); font-weight: 600; letter-spacing: -.005em; }
+.nav a:hover, .nav a[aria-current="page"] { color: var(--azul); border-bottom-color: var(--azul); }
+.nav__cta .pildora {
+  background: var(--ambar);
+  border-radius: 8px;
+  box-shadow: none;
+  padding: .6rem 1.2rem;
+}
+.nav__cta .pildora:hover { background: #923f1b; transform: none; box-shadow: none; }
+
+/* ── Migas ─────────────────────────────────────────────────── */
+.migas { background: var(--papel); border-bottom: 1px solid var(--borde); }
+
+/* ── Cabecera de página (H1 sobre la foto) ─────────────────── */
+.intro {
+  position: relative;
+  background: linear-gradient(135deg, var(--marino) 0%, var(--marino-alto) 100%);
+  color: #fff;
+  overflow: hidden;
+  isolation: isolate;
+}
+.intro__fondo {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  z-index: -2;
+}
+.intro--foto::before {
+  content: "";
+  position: absolute; inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(10,26,42,.88) 0%, rgba(10,26,42,.72) 45%, rgba(10,26,42,.35) 100%),
+    linear-gradient(0deg, rgba(10,26,42,.45) 0%, rgba(10,26,42,0) 40%);
+}
+.intro__caja {
+  padding-block: clamp(3rem, 8vw, 5.5rem);
+  text-align: left;
+}
+.intro--portada .intro__caja { padding-block: clamp(4rem, 11vw, 7.5rem); }
+.intro__antetitulo {
+  display: inline-block;
+  margin: 0 0 var(--e-2);
+  padding: .3rem .75rem;
+  font-family: var(--display);
+  font-size: var(--t-xs);
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.28);
+  border-radius: 999px;
+}
+.intro h1 {
+  font-family: var(--display);
+  color: #fff;
+  font-size: clamp(2rem, 5.4vw, 3.4rem);
+  line-height: 1.07;
+  letter-spacing: -.03em;
+  font-weight: 700;
+  margin: 0;
+  max-width: 22ch;
+  text-wrap: balance;
+}
+.intro__entradilla {
+  margin: var(--e-3) 0 0;
+  max-width: 44rem;
+  font-size: clamp(var(--t-base), 1.8vw, var(--t-lg));
+  line-height: 1.6;
+  color: rgba(255,255,255,.9);
+  text-wrap: pretty;
+}
+.intro__entradilla strong { color: #fff; font-weight: 700; }
+.intro__acciones {
+  display: flex; flex-wrap: wrap; gap: .75rem;
+  margin: var(--e-4) 0 0;
+}
+
+/* ── Botones ───────────────────────────────────────────────── */
+.boton-principal,
+.boton-secundario,
+.pildora {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: var(--t-sm);
+  letter-spacing: .01em;
+  text-decoration: none;
+  padding: .8rem 1.6rem;
+  border-radius: 8px;
+  transition: background .16s, color .16s, border-color .16s, box-shadow .16s;
+}
+.boton-principal { background: var(--ambar); color: #fff; box-shadow: 0 6px 18px rgba(176,83,42,.32); }
+.boton-principal:hover { background: #923f1b; color: #fff; }
+.boton-secundario { color: #fff; border: 1.5px solid rgba(255,255,255,.6); background: rgba(255,255,255,.06); }
+.boton-secundario:hover { background: #fff; color: var(--marino); border-color: #fff; }
+.pildora { background: var(--azul); color: #fff; box-shadow: none; }
+.pildora:hover { background: var(--azul-osc); color: #fff; transform: none; box-shadow: none; }
+.boton { border-radius: 8px; background: var(--ambar); }
+.boton:hover { background: #923f1b; transform: none; }
+
+/* ── Secciones y títulos ───────────────────────────────────── */
+.seccion { padding-block: clamp(2.75rem, 6vw, 4.75rem); }
+.seccion--alt { background: var(--papel-alt); border-block: 1px solid var(--borde); }
+.seccion h2 {
+  color: var(--marino);
+  font-size: clamp(1.6rem, 3.4vw, 2.25rem);
+  letter-spacing: -.025em;
+  margin-bottom: var(--e-3);
+}
+.seccion h2::after { width: 44px; height: 3px; background: var(--ambar); margin-top: .85rem; }
+.prosa h3 { color: var(--marino); letter-spacing: -.012em; }
+.prosa strong { color: var(--marino); }
+.prosa ul li::marker { color: var(--ambar); }
+
+/* ── Puntos clave ──────────────────────────────────────────── */
+.claves li {
+  border: 1px solid var(--borde);
+  border-left: 3px solid var(--ambar);
+  border-radius: 8px;
+  background: var(--papel);
+  box-shadow: var(--sombra);
+  padding: .9rem 1.1rem;
+}
+
+/* ── Tarjetas ──────────────────────────────────────────────── */
+.rejilla { gap: clamp(.8rem, 2vw, 1.4rem); }
+.tarjeta {
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+}
+.tarjeta:hover { border-color: var(--borde-fuerte); box-shadow: var(--sombra-alta); transform: translateY(-3px); }
+.tarjeta figure img { aspect-ratio: 3 / 2; }
+.tarjeta__texto { padding: 1.1rem 1.2rem 1.3rem; }
+.tarjeta__texto h3 { font-size: 1.06rem; color: var(--marino); }
+.tarjeta__cta .pildora {
+  background: transparent;
+  color: var(--azul-osc);
+  border: 1.5px solid var(--borde-fuerte);
+  min-height: 40px;
+  padding: .5rem 1rem;
+}
+.tarjeta:hover .tarjeta__cta .pildora { border-color: var(--azul); background: var(--azul); color: #fff; }
+
+/* ── Pasos numerados ───────────────────────────────────────── */
+.pasos { counter-reset: paso; list-style: none; padding-left: 0 !important; }
+.pasos li {
+  counter-increment: paso;
+  position: relative;
+  padding: .2rem 0 .9rem 3.1rem !important;
+  margin: 0;
+}
+.pasos li::before {
+  content: counter(paso);
+  position: absolute; left: 0; top: .1rem;
+  width: 2.1rem; height: 2.1rem;
+  display: grid; place-items: center;
+  font-family: var(--display); font-weight: 700;
+  color: #fff; background: var(--azul);
+  border-radius: 50%;
+}
+
+/* ── Listas de zonas y enlaces ─────────────────────────────── */
+.zonas a {
+  border-color: var(--borde);
+  border-radius: 8px;
+  color: var(--marino);
+  font-weight: 600;
+}
+.zonas a:hover { border-color: var(--azul); color: var(--azul-osc); background: #f2f8fc; }
+.enlaces__todo a { color: var(--azul-osc); font-weight: 700; }
+
+/* ── Preguntas frecuentes ──────────────────────────────────── */
+.pregunta summary { color: var(--marino); }
+.acordeon { background: var(--papel); border: 1px solid var(--borde); border-radius: 12px; padding: .25rem 1.25rem; box-shadow: var(--sombra); }
+
+/* ── Formulario ────────────────────────────────────────────── */
+.formulario {
+  background: var(--papel);
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  box-shadow: var(--sombra-alta);
+}
+
+/* ── Pie ───────────────────────────────────────────────────── */
+.pie { background: var(--marino); border-top: 4px solid var(--ambar); color: #b9c4d2; }
+.pie a { color: #e6edf5; }
+.pie a:hover { color: #fff; }
+
+/* ── Móvil ─────────────────────────────────────────────────── */
+@media (max-width: 700px) {
+  .intro__caja { padding-block: 2.75rem 3rem; }
+  .intro--portada .intro__caja { padding-block: 3.5rem; }
+  .intro--foto::before {
+    background: linear-gradient(180deg, rgba(10,26,42,.78) 0%, rgba(10,26,42,.86) 100%);
+  }
+  .intro__acciones { flex-direction: column; align-items: stretch; }
+}

@@ -8,6 +8,7 @@ import heroes from '../data/heroes.json';
 import '@fontsource-variable/space-grotesk';
 import '@fontsource-variable/manrope';
 import '../styles/global.css';
+import '../styles/ibiza.css';
 
 const { pagina, baseImagenes = '' } = Astro.props;
 
@@ -27,6 +28,8 @@ const heroAlto = declarado?.alto ?? 1024;
 const heroEstrecho = declarado?.estrecha && existe(declarado.estrecha) ? declarado.estrecha : null;
 const anchoEstrecho = declarado?.anchoEstrecha ?? Math.round(heroAncho / 2);
 const heroAlt = declarado?.alt ?? pagina.h1 ?? pagina.titulo;
+/* El teléfono solo sale cuando site.json lo tenga rellenado. */
+const telefono = puesta(site.contacto?.telefono) ? site.contacto.telefono : null;
 const hero = rutaHero ? baseImagenes + rutaHero : null;
 
 const canonical = site.dominio + pagina.url;
@@ -173,7 +176,7 @@ const verif = site.verificaciones ?? {};
     <link rel="icon" href="/pintor-ibiza-favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/png" href="/pintor-ibiza-favicon-96x96.png" sizes="96x96" />
     <link rel="apple-touch-icon" href="/pintor-ibiza-apple-touch-icon.png" sizes="180x180" />
-    <meta name="theme-color" content="#1f4e79" />
+    <meta name="theme-color" content="#0f2438" />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
@@ -212,10 +215,13 @@ const verif = site.verificaciones ?? {};
     <Migas url={pagina.url} titulo={pagina.h1 || pagina.titulo} />
 
     <main id="contenido">
-      {hero && (
-        <div class="hero">
+      {/* Cabecera de página: el H1, la entradilla y los botones van sobre
+          la foto, con un degradado que asegura el contraste. Sin foto,
+          la misma caja sobre fondo de color. */}
+      <section class:list={['intro', { 'intro--foto': hero, 'intro--portada': pagina.url === '/' }]}>
+        {hero && (
           <img
-            class="hero__imagen"
+            class="intro__fondo"
             src={hero}
             srcset={heroEstrecho
               ? `${baseImagenes + heroEstrecho} ${anchoEstrecho}w, ${hero} ${heroAncho}w`
@@ -227,18 +233,26 @@ const verif = site.verificaciones ?? {};
             fetchpriority="high"
             decoding="async"
           />
+        )}
+        <div class="contenedor intro__caja">
+          {pagina.url === '/' && <p class="intro__antetitulo">Pintores en toda la isla · Presupuesto gratis</p>}
+          <h1>{pagina.h1 || pagina.titulo}</h1>
+          {pagina.entradilla && (
+            <p class="intro__entradilla" set:html={pagina.entradilla} />
+          )}
+          {(pagina.cta || telefono) && (
+            <p class="intro__acciones">
+              {pagina.cta && <a class="boton-principal" href={pagina.cta.url}>{pagina.cta.texto}</a>}
+              {telefono && (
+                <a class="boton-secundario" href={`tel:${telefono.replace(/\s+/g, '')}`}>Llamar al {telefono}</a>
+              )}
+              {!telefono && pagina.url === '/' && (
+                <a class="boton-secundario" href="/servicios-pintura/">Ver servicios</a>
+              )}
+            </p>
+          )}
         </div>
-      )}
-
-      <div class="contenedor portada">
-        <h1>{pagina.h1 || pagina.titulo}</h1>
-        {pagina.entradilla && (
-          <p class="portada__entradilla" set:html={pagina.entradilla} />
-        )}
-        {pagina.cta && (
-          <p><a class="pildora" href={pagina.cta.url}>{pagina.cta.texto}</a></p>
-        )}
-      </div>
+      </section>
 
       <slot />
 
