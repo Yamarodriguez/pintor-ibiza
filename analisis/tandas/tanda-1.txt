@@ -1,7 +1,7 @@
 === precio
 title: Precio de pintor en Ibiza: m², pisos y fachadas
 h1: Precio de pintor en Ibiza
-entradilla: Precios orientativos de pintura en Ibiza por metro cuadrado, por vivienda y por tipo de trabajo, **IVA no incluido**. Para tu caso concreto, el presupuesto es gratis.
+entradilla: Pintar en Ibiza cuesta **entre 8 y 15 € por m² de pared**, un piso de 90 m² **entre 1.000 y 1.600 €** y un pintor por hora **entre 25 y 35 €**, IVA no incluido. Son precios orientativos de mercado; para tu caso, el presupuesto es gratis.
 desc: Cuánto cuesta pintar en Ibiza: precio por m² de pared, pisos según tamaño, fachadas, gotelé, pladur y lacados. Precios orientativos sin IVA.
 ## Precio de pintar un piso o una casa en Ibiza
 @precios:vivienda
@@ -21,6 +21,12 @@ No es una impresión: el sector de la construcción de la isla lo lleva diciendo
 - **La fecha.** De marzo a mayo la demanda se dispara por la llegada de la temporada; con margen es más fácil encajar la obra. Si quieres ajustar el presupuesto, mira cómo hacerlo en [pintores baratos en Ibiza](/baratos/).
 ## Qué incluye nuestro precio
 Protección de suelos y muebles, reparación de pequeñas grietas, la pintura y su aplicación, y la limpieza final. Si hace falta algo más, como alisar, quitar gotelé o tratar humedades, lo verás en una partida aparte del presupuesto.
+## De dónde salen estos precios
+Son rangos orientativos elaborados con lo que publican otras empresas y directorios para Ibiza y Baleares, ajustados al sobrecoste de trabajar en una isla. No son una tarifa cerrada: el precio de tu trabajo es el del presupuesto.
+- [Trustlocal, pintores en Eivissa](https://trustlocal.es/illes-balears/eivissa/pintor/): pintar un piso, fachadas y precio por hora.
+- [Servicios Ibiza](https://www.serviciosibiza.es/servicios/pintor): pintura interior, fachadas, alisado y lacado en la isla.
+- [Habitissimo](https://www.habitissimo.es/presupuestos/pintar-piso) y [Cronoshare](https://www.cronoshare.com/cuanto-cuesta/pintar-fachada): referencias de pisos, fachadas, gotelé, pladur y escayola.
+- [Generador de precios CYPE](https://generadordeprecios.info/rehabilitacion/Revestimientos_y_trasdosados/Pinturas_en_paramentos_exteriores/A_la_cal/RFC020_Pintura_a_la_cal_sobre_paramento_ex.html): coste de la pintura a la cal.
 ## Preguntas sobre el precio de pintar en Ibiza
 ?? ¿Los precios llevan IVA?
 No. Todos los precios de esta página son orientativos y sin IVA. En el presupuesto verás la base y el IVA por separado.
@@ -46,6 +52,7 @@ Es la forma más usada para paredes, techos y fachadas. Lo importante es saber s
 ### Por obra cerrada
 El precio total de un trabajo definido, desglosado por partidas. Es lo que solemos dar nosotros para una vivienda o una fachada: sabes desde el principio lo que vas a pagar.
 ## Precio orientativo de un pintor en Ibiza
+Según las referencias de mercado, un pintor en Ibiza cobra **entre 25 y 35 € la hora** o **entre 200 y 280 € la jornada**, IVA no incluido. Para una vivienda completa lo habitual es el precio por metro o por obra cerrada.
 @precios:pintor
 ## Metro de suelo o metro de pared: la trampa más habitual
 Un piso de 90 m² de suelo tiene bastantes más metros de pared y techo. Cuanto más compartimentado está, más metros pintados salen. Por eso dos presupuestos «por metro» pueden parecer muy distintos y estar hablando de cosas diferentes. Pregunta siempre sobre qué superficie se calcula.

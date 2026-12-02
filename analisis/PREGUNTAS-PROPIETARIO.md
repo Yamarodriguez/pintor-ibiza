@@ -18,13 +18,12 @@ Mientras quede algo de esto, la web no está lista para publicar. Los textos tie
 - Razón social, NIF y dirección fiscal, para las 4 páginas legales, que siguen sin texto y en `noindex`.
 - Seguro de responsabilidad civil: si lo tenéis.
 - Claves:
-  - web3forms (accessKey);
+  - web3forms (accessKey): **hecho el 2-12-2026**, los mensajes llegan a Hotmail;
   - Google Analytics (G-…);
   - verificación de Search Console y de Bing.
 
 ## 3. Precios
-- Aprobar, corregir o sustituir por tus precios la propuesta de `analisis/precios-ibiza.md`.
-- ¿Se publica la fuente de cada precio o solo «precios orientativos, IVA no incluido»?
+- **Resuelto el 2-12-2026:** se publican como precios orientativos de mercado, con sus fuentes. Si quieres poner tus propios precios, se cambian en `src/data/precios.json` y en las tres frases que los citan (portada, `/precio/` y `/cuanto-cobra-un-pintor/`).
 
 ## 4. Servicios que no he dado por hechos
 | Página | Pregunta |

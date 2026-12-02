@@ -1,6 +1,6 @@
 # Precios de pintura en Ibiza: fuentes y propuesta (1-12-2026)
 
-**Estado: PENDIENTE DE APROBACIÓN.** Mientras no se apruebe, la web no publica ningún precio (`src/data/precios.json`, `"aprobado": false`).
+**Estado: APROBADO el 2-12-2026.** El propietario pide usar «precios genéricos de otras webs»: se publica la propuesta del apartado 2 tal cual, como precios orientativos de mercado, con las fuentes citadas en `/precio/`. Están en `src/data/precios.json` (`"aprobado": true`).
 
 ## 1. Lo que dicen las fuentes
 

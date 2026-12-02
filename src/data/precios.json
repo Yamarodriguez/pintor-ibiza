@@ -1,8 +1,25 @@
 {
-  "_nota": "Precios orientativos de Ibiza. NO se publican hasta que el propietario apruebe la tabla con fuentes (analisis/precios-ibiza.md) y se ponga aprobado: true. Siempre IVA no incluido.",
-  "aprobado": false,
-  "nota": "Precios orientativos en Ibiza, IVA no incluido.",
-  "vivienda": [],
-  "pintor": [],
-  "trabajos": []
+  "_nota": "Precios orientativos de mercado en Ibiza, a partir de lo que publican otras empresas y directorios (fuentes en analisis/precios-ibiza.md y en la propia página /precio/). Aprobado por el propietario el 2-12-2026: «precios genéricos de otras webs». Si cambian, cambiar también las cifras que citan los textos de la portada, /precio/ y /cuanto-cobra-un-pintor/ (analisis/tandas/).",
+  "aprobado": true,
+  "nota": "Precios orientativos de mercado en Ibiza, IVA no incluido. El precio de tu trabajo es el del presupuesto.",
+  "vivienda": [
+    { "concepto": "Pintar paredes y techos (por m² de pared)", "medio": "—", "rango": "8–15 €/m²" },
+    { "concepto": "Piso de 60 m²", "medio": "—", "rango": "800–1.200 €" },
+    { "concepto": "Piso de 90 m²", "medio": "—", "rango": "1.000–1.600 €" },
+    { "concepto": "Piso de 120 m²", "medio": "—", "rango": "1.400–2.200 €" }
+  ],
+  "pintor": [
+    { "concepto": "Pintor por hora", "medio": "—", "rango": "25–35 €/h" },
+    { "concepto": "Pintor por jornada", "medio": "—", "rango": "200–280 €" }
+  ],
+  "trabajos": [
+    { "concepto": "Pintar fachada (andamio aparte)", "medio": "—", "rango": "12–25 €/m²" },
+    { "concepto": "Fachada con revestimiento elástico", "medio": "—", "rango": "15–25 €/m²" },
+    { "concepto": "Quitar gotelé y alisar", "medio": "—", "rango": "12–20 €/m²" },
+    { "concepto": "Encalado o pintura a la cal", "medio": "—", "rango": "20–30 €/m²" },
+    { "concepto": "Lacar una puerta (en obra)", "medio": "—", "rango": "90–180 €" },
+    { "concepto": "Pladur (tabique o techo)", "medio": "—", "rango": "30–45 €/m²" },
+    { "concepto": "Techo de escayola", "medio": "—", "rango": "20–35 €/m²" },
+    { "concepto": "Molduras de escayola", "medio": "—", "rango": "12–20 €/ml" }
+  ]
 }
