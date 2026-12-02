@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Sant Mateu",
+  "url": "/sant-mateu/",
+  "slug": "sant-mateu",
+  "h1": "Pintor en Sant Mateu d'Albarca, Ibiza",
+  "entradilla": "Pintamos <strong>casas payesas, villas y bodegas en Sant Mateu d'Albarca</strong>, el pueblo del interior de Sant Antoni rodeado de viñedos y tierra roja, con un conjunto histórico protegido.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Sant Mateu d'Albarca, Ibiza",
+  "metaDescripcion": "Pintores en Sant Mateu d'Albarca (Ibiza): casas payesas, villas de campo y bodegas entre viñedos. Conjunto histórico BIC y encalado tradicional.",
+  "focusKeyword": "pintor sant mateu",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Mi casa está dentro del conjunto histórico de Sant Mateu?",
+      "respuesta": "Si está junto a la iglesia, es probable. Consulta con el Ayuntamiento de Sant Antoni antes de pintar la fachada."
+    },
+    {
+      "pregunta": "¿Pintáis bodegas y naves agrícolas?",
+      "respuesta": "Sí, con pinturas lavables y transpirables para salas con humedad y cambios de temperatura."
+    },
+    {
+      "pregunta": "¿La tierra roja mancha las fachadas?",
+      "respuesta": "Con lluvia y viento puede salpicar la parte baja de los muros. Se limpia y se repasa con cal."
+    }
+  ],
+  "estado": "BORRADOR tanda-21",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El pueblo del vino</h2><p>Sant Mateu está a 13 km del centro de Sant Antoni y a 181 metros de altitud, y su núcleo creció a finales del siglo XVIII alrededor de la iglesia (<a href=\"https://ca.wikipedia.org/wiki/Sant_Mateu_d%27Albarca\">Viquipèdia</a>). El Pla d'Albarca es una llanura de tierra roja (<a href=\"https://intranet.caib.es/geoturfront/en/puntos_interes/72/descripcion.html\">Govern balear</a>) donde se cultiva viña y hay bodegas que celebran una fiesta del vino cada diciembre (<a href=\"https://www.illesbalears.travel/en/ibiza/wines-and-sunsets-in-ibiza\">Illes Balears Travel</a>).</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Conjunto histórico protegido</h2><p>El conjunto histórico de Sant Mateu es Bien de Interés Cultural desde 1996, con la iglesia en el centro (<a href=\"https://www.noudiari.es/?p=321570\">Noudiari</a>). La iglesia tiene porches cerrados con arcos y techo de vigas con paneles de sabina (<a href=\"https://www.illesbalears.travel/en/ibiza/church-san-mateo-apostol\">Illes Balears Travel</a>). Junto al conjunto, las fachadas se pintan respetando los acabados tradicionales: cal y colores sobrios, sin consultar no se cambia nada.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas payesas y bodegas</h2><p>Casi toda la población vive en casas dispersas por el campo. El trabajo aquí es de encalado, de carpintería de madera y de rejas, y en las bodegas, de naves y salas que necesitan pinturas lavables y resistentes a la humedad.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Muros de piedra seca</h2><p>Los muros de piedra seca forman parte del paisaje del pla y se han restaurado con ayuda pública. No se pintan: se respetan. Lo que sí pintamos son los muros encalados de las casas y los patios.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Sant Mateu</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Mi casa está dentro del conjunto histórico de Sant Mateu?</summary><div class=\"pregunta__resp\"><p>Si está junto a la iglesia, es probable. Consulta con el Ayuntamiento de Sant Antoni antes de pintar la fachada.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis bodegas y naves agrícolas?</summary><div class=\"pregunta__resp\"><p>Sí, con pinturas lavables y transpirables para salas con humedad y cambios de temperatura.</p></div></details><details class=\"pregunta\"><summary>¿La tierra roja mancha las fachadas?</summary><div class=\"pregunta__resp\"><p>Con lluvia y viento puede salpicar la parte baja de los muros. Se limpia y se repasa con cal.</p></div></details></div></div></section>"
+}

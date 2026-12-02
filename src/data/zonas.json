@@ -37,7 +37,8 @@
         "sant-jordi",
         "cala-vedella",
         "cala-tarida",
-        "es-cubells"
+        "es-cubells",
+        "sant-francesc"
       ]
     },
     {
@@ -46,7 +47,9 @@
       "zonas": [
         "san-antonio",
         "sant-rafel",
-        "santa-agnes"
+        "santa-agnes",
+        "sant-mateu",
+        "buscastell"
       ]
     },
     {
@@ -56,7 +59,9 @@
         "sant-joan-de-labritja",
         "sant-miquel",
         "sant-llorenc",
-        "portinatx"
+        "portinatx",
+        "sant-vicent",
+        "cala-de-sant-vicent"
       ]
     }
   ],
@@ -259,6 +264,15 @@
         "pintores"
       ]
     },
+    "sant-francesc": {
+      "nombre": "Sant Francesc",
+      "oficial": "Sant Francesc de s'Estany",
+      "tipo": "localidad",
+      "municipio": "sant-josep",
+      "familias": [
+        "pintores"
+      ]
+    },
     "san-antonio": {
       "nombre": "San Antonio",
       "oficial": "Sant Antoni de Portmany",
@@ -283,6 +297,24 @@
     "santa-agnes": {
       "nombre": "Santa Agnès",
       "oficial": "Santa Agnès de Corona",
+      "tipo": "localidad",
+      "municipio": "san-antonio",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "sant-mateu": {
+      "nombre": "Sant Mateu",
+      "oficial": "Sant Mateu d'Albarca",
+      "tipo": "localidad",
+      "municipio": "san-antonio",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "buscastell": {
+      "nombre": "Buscastell",
+      "oficial": "Buscastell",
       "tipo": "localidad",
       "municipio": "san-antonio",
       "familias": [
@@ -322,6 +354,24 @@
     "portinatx": {
       "nombre": "Portinatx",
       "oficial": "Portinatx",
+      "tipo": "localidad",
+      "municipio": "sant-joan-de-labritja",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "sant-vicent": {
+      "nombre": "Sant Vicent de sa Cala",
+      "oficial": "Sant Vicent de sa Cala",
+      "tipo": "localidad",
+      "municipio": "sant-joan-de-labritja",
+      "familias": [
+        "pintores"
+      ]
+    },
+    "cala-de-sant-vicent": {
+      "nombre": "Cala de Sant Vicent",
+      "oficial": "Cala de Sant Vicent",
       "tipo": "localidad",
       "municipio": "sant-joan-de-labritja",
       "familias": [

@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Sant Vicent de sa Cala",
+  "url": "/sant-vicent/",
+  "slug": "sant-vicent",
+  "h1": "Pintor en Sant Vicent de sa Cala, Ibiza",
+  "entradilla": "Pintamos en <strong>Sant Vicent de sa Cala</strong>, la parroquia rural del noreste de Sant Joan: casas payesas dispersas por el valle del Torrent de sa Cala y el pequeño caserío alrededor de la iglesia.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Sant Vicent de sa Cala, Ibiza",
+  "metaDescripcion": "Pintores en Sant Vicent de sa Cala (Ibiza): casas payesas dispersas del valle del noreste, encalado, carpintería y casas junto a la iglesia.",
+  "focusKeyword": "pintor sant vicent de sa cala",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Trabajáis en las casas aisladas del valle de Sant Vicent?",
+      "respuesta": "Sí. Planificamos el acceso y llevamos todo el material de una vez, porque es una de las zonas más alejadas."
+    },
+    {
+      "pregunta": "¿Qué mortero se usa para reparar un muro antiguo antes de encalar?",
+      "respuesta": "Mortero de cal, que es compatible con la piedra. El de cemento es más rígido y acaba agrietándose."
+    },
+    {
+      "pregunta": "¿Pintáis puertas antiguas de madera?",
+      "respuesta": "Sí, lijando con cuidado, reparando y protegiendo con productos que dejen respirar la madera."
+    }
+  ],
+  "estado": "BORRADOR tanda-21",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Un valle hacia el mar</h2><p>Sant Vicent de sa Cala es una parroquia muy dispersa, con un pequeño caserío junto a la iglesia, que sigue el valle del Torrent de sa Cala hasta la costa (<a href=\"https://ca.wikipedia.org/wiki/Sant_Vicent_de_sa_Cala\">Viquipèdia</a>). Viven aquí unas 500 personas, a unos 3 km valle arriba de Cala de Sant Vicent.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Una iglesia encalada y sencilla</h2><p>La iglesia, de 1827–1838, es de las más pequeñas de la isla: una sola nave, paredes encaladas, tejado de teja y porche con dos arcos (<a href=\"https://www.illesbalears.travel/tourist-resource/en/ibiza/church-sant-vicenc-de-sa-cala\">Illes Balears Travel</a>). En 2025 el Ayuntamiento licitó la mejora de su entorno (<a href=\"https://www.noudiari.es/?p=530193\">Noudiari</a>). Es el modelo del blanco que buscan las casas del valle.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas payesas del valle</h2><p>El trabajo aquí es casi siempre el mismo: encalar muros antiguos, reparar con mortero de cal, renovar puertas y ventanas de madera y tratar las rejas. Lo explicamos en <a href=\"/encalado-casas-payesas/\">encalado de casas payesas</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Patrimonio cerca</h2><p>Entre el pueblo y la cala está la Cova des Culleram, un santuario púnico declarado Bien de Interés Cultural (<a href=\"https://www.illesbalears.travel/en/ibiza/cave-open-for-visits-cuieram\">Illes Balears Travel</a>). Es un recordatorio de que en esta zona el paisaje y lo antiguo pesan mucho, y conviene consultar antes de cambiar el aspecto de una casa tradicional.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Sant Vicent de sa Cala</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Trabajáis en las casas aisladas del valle de Sant Vicent?</summary><div class=\"pregunta__resp\"><p>Sí. Planificamos el acceso y llevamos todo el material de una vez, porque es una de las zonas más alejadas.</p></div></details><details class=\"pregunta\"><summary>¿Qué mortero se usa para reparar un muro antiguo antes de encalar?</summary><div class=\"pregunta__resp\"><p>Mortero de cal, que es compatible con la piedra. El de cemento es más rígido y acaba agrietándose.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis puertas antiguas de madera?</summary><div class=\"pregunta__resp\"><p>Sí, lijando con cuidado, reparando y protegiendo con productos que dejen respirar la madera.</p></div></details></div></div></section>"
+}

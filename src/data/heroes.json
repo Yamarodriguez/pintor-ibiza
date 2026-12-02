@@ -27,41 +27,59 @@
     "alt": "Barnizado de madera en Ibiza: brocha aplicando barniz oscuro sobre tablas de madera",
     "origen": "F130"
   },
+  "/buscastell/": {
+    "imagen": "/img/pintores-buscastell.webp",
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-buscastell-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Buscastell, Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
+  },
   "/cala-de-bou/": {
     "imagen": "/img/pintores-cala-de-bou.webp",
     "ancho": 922,
     "alto": 527,
     "estrecha": "/img/pintores-cala-de-bou-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintor en Cala de Bou, Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "alt": "Pintor en Cala de Bou, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
+  },
+  "/cala-de-sant-vicent/": {
+    "imagen": "/img/pintores-cala-de-sant-vicent.webp",
+    "ancho": 1323,
+    "alto": 756,
+    "estrecha": "/img/pintores-cala-de-sant-vicent-661.webp",
+    "anchoEstrecha": 661,
+    "alt": "Pintor en Cala de Sant Vicent, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/cala-llonga/": {
     "imagen": "/img/pintores-cala-llonga.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-cala-llonga-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en Cala Llonga, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/pintores-cala-llonga-471.webp",
+    "anchoEstrecha": 471,
+    "alt": "Pintor en Cala Llonga, Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/cala-tarida/": {
     "imagen": "/img/pintores-cala-tarida.webp",
-    "ancho": 1323,
-    "alto": 756,
-    "estrecha": "/img/pintores-cala-tarida-661.webp",
-    "anchoEstrecha": 661,
-    "alt": "Pintor en Cala Tarida, Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-cala-tarida-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Cala Tarida, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/cala-vedella/": {
     "imagen": "/img/pintores-cala-vedella.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/pintores-cala-vedella-471.webp",
-    "anchoEstrecha": 471,
-    "alt": "Pintor en Cala Vedella, Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1512,
+    "alto": 864,
+    "estrecha": "/img/pintores-cala-vedella-756.webp",
+    "anchoEstrecha": 756,
+    "alt": "Pintor en Cala Vedella, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/casas/": {
     "imagen": "/img/casas-en-ibiza.webp",
@@ -69,53 +87,53 @@
     "alto": 527,
     "estrecha": "/img/casas-en-ibiza-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintar casas y chalets en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Pintar casas y chalets en Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/contacto/": {
     "imagen": "/img/contacto-en-ibiza.webp",
-    "ancho": 1512,
-    "alto": 864,
-    "estrecha": "/img/contacto-en-ibiza-756.webp",
-    "anchoEstrecha": 756,
-    "alt": "Contacto con tu pintor en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/contacto-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Contacto con tu pintor en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/cuanto-cobra-un-pintor/": {
     "imagen": "/img/cuanto-cobra-un-pintor-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/cuanto-cobra-un-pintor-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "¿Cuánto cobra un pintor en Ibiza?: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1663,
+    "alto": 950,
+    "estrecha": "/img/cuanto-cobra-un-pintor-en-ibiza-831.webp",
+    "anchoEstrecha": 831,
+    "alt": "¿Cuánto cobra un pintor en Ibiza?: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/dalt-vila/": {
     "imagen": "/img/pintores-dalt-vila.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-dalt-vila-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en Dalt Vila, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/pintores-dalt-vila-512.webp",
+    "anchoEstrecha": 512,
+    "alt": "Pintor en Dalt Vila, Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/diseno-3d/": {
     "imagen": "/img/diseno-3d-en-ibiza.webp",
-    "ancho": 1663,
-    "alto": 950,
-    "estrecha": "/img/diseno-3d-en-ibiza-831.webp",
-    "anchoEstrecha": 831,
-    "alt": "Diseño 3D de pintura para tu casa en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/diseno-3d-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Diseño 3D de pintura para tu casa en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/empapelado-papel-pintado/": {
     "imagen": "/img/empapelado-papel-pintado-en-ibiza.webp",
-    "ancho": 1024,
-    "alto": 585,
-    "estrecha": "/img/empapelado-papel-pintado-en-ibiza-512.webp",
-    "anchoEstrecha": 512,
-    "alt": "Empapelado y papel pintado en Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1606,
+    "alto": 918,
+    "estrecha": "/img/empapelado-papel-pintado-en-ibiza-803.webp",
+    "anchoEstrecha": 803,
+    "alt": "Empapelado y papel pintado en Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/empresa/": {
     "imagen": "/img/empresa-en-ibiza.webp",
@@ -123,51 +141,51 @@
     "alto": 527,
     "estrecha": "/img/empresa-en-ibiza-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Empresa de pintores en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Empresa de pintores en Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/encalado-casas-payesas/": {
     "imagen": "/img/encalado-casas-payesas-en-ibiza.webp",
-    "ancho": 1606,
-    "alto": 918,
-    "estrecha": "/img/encalado-casas-payesas-en-ibiza-803.webp",
-    "anchoEstrecha": 803,
-    "alt": "Encalado y pintura a la cal de casas payesas en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/encalado-casas-payesas-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Encalado y pintura a la cal de casas payesas en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/es-canar/": {
     "imagen": "/img/pintores-es-canar.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-es-canar-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en Es Canar, Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1323,
+    "alto": 756,
+    "estrecha": "/img/pintores-es-canar-661.webp",
+    "anchoEstrecha": 661,
+    "alt": "Pintor en Es Canar, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/es-cubells/": {
     "imagen": "/img/pintores-es-cubells.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-es-cubells-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en Es Cubells, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/pintores-es-cubells-471.webp",
+    "anchoEstrecha": 471,
+    "alt": "Pintor en Es Cubells, Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/es-viver/": {
     "imagen": "/img/pintores-es-viver.webp",
-    "ancho": 1323,
-    "alto": 756,
-    "estrecha": "/img/pintores-es-viver-661.webp",
-    "anchoEstrecha": 661,
-    "alt": "Pintor en Es Viver, Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-es-viver-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Es Viver, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/escayolista-ibiza-ciudad/": {
     "imagen": "/img/escayolista-eivissa.webp",
-    "ancho": 994,
-    "alto": 568,
-    "estrecha": "/img/escayolista-eivissa-497.webp",
-    "anchoEstrecha": 497,
+    "ancho": 972,
+    "alto": 555,
+    "estrecha": "/img/escayolista-eivissa-486.webp",
+    "anchoEstrecha": 486,
     "alt": "Escayolista en Ibiza ciudad: mano con guante y llana dentada sobre una pared de yeso",
     "origen": "F126"
   },
@@ -200,48 +218,48 @@
   },
   "/escayolista-santa-eulalia/": {
     "imagen": "/img/escayolista-santa-eularia-des-riu.webp",
-    "ancho": 972,
-    "alto": 555,
-    "estrecha": "/img/escayolista-santa-eularia-des-riu-486.webp",
-    "anchoEstrecha": 486,
+    "ancho": 1080,
+    "alto": 617,
+    "estrecha": "/img/escayolista-santa-eularia-des-riu-540.webp",
+    "anchoEstrecha": 540,
     "alt": "Escayolista en Santa Eulalia: mano con guante y llana dentada sobre una pared de yeso",
     "origen": "F126"
   },
   "/escayolista/": {
     "imagen": "/img/escayolista-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/escayolista-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Escayolista en Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1606,
+    "alto": 918,
+    "estrecha": "/img/escayolista-en-ibiza-803.webp",
+    "anchoEstrecha": 803,
+    "alt": "Escayolista en Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/fachadas-ibiza-ciudad/": {
     "imagen": "/img/fachadas-eivissa.webp",
-    "ancho": 1024,
-    "alto": 585,
-    "estrecha": "/img/fachadas-eivissa-512.webp",
-    "anchoEstrecha": 512,
-    "alt": "Pintores de fachadas en Ibiza ciudad: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/fachadas-eivissa-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintores de fachadas en Ibiza ciudad: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/fachadas-san-antonio/": {
     "imagen": "/img/fachadas-sant-antoni-de-portmany.webp",
-    "ancho": 1606,
-    "alto": 918,
-    "estrecha": "/img/fachadas-sant-antoni-de-portmany-803.webp",
-    "anchoEstrecha": 803,
-    "alt": "Pintores de fachadas en San Antonio: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/fachadas-sant-antoni-de-portmany-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintores de fachadas en San Antonio: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/fachadas-sant-joan-de-labritja/": {
     "imagen": "/img/fachadas-sant-joan-de-labritja.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/fachadas-sant-joan-de-labritja-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintores de fachadas en Sant Joan de Labritja: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1418,
+    "alto": 810,
+    "estrecha": "/img/fachadas-sant-joan-de-labritja-709.webp",
+    "anchoEstrecha": 709,
+    "alt": "Pintores de fachadas en Sant Joan de Labritja: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/fachadas-sant-josep/": {
     "imagen": "/img/fachadas-sant-josep-de-sa-talaia.webp",
@@ -249,35 +267,35 @@
     "alto": 527,
     "estrecha": "/img/fachadas-sant-josep-de-sa-talaia-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintores de fachadas en Sant Josep: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Pintores de fachadas en Sant Josep: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/fachadas-santa-eulalia/": {
     "imagen": "/img/fachadas-santa-eularia-des-riu.webp",
-    "ancho": 1418,
-    "alto": 810,
-    "estrecha": "/img/fachadas-santa-eularia-des-riu-709.webp",
-    "anchoEstrecha": 709,
-    "alt": "Pintores de fachadas en Santa Eulalia: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/fachadas-santa-eularia-des-riu-471.webp",
+    "anchoEstrecha": 471,
+    "alt": "Pintores de fachadas en Santa Eulalia: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/figueretes/": {
     "imagen": "/img/pintores-ses-figueretes.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-ses-figueretes-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en Figueretes, Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1512,
+    "alto": 864,
+    "estrecha": "/img/pintores-ses-figueretes-756.webp",
+    "anchoEstrecha": 756,
+    "alt": "Pintor en Figueretes, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/ibiza-ciudad/": {
     "imagen": "/img/pintores-eivissa.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/pintores-eivissa-471.webp",
-    "anchoEstrecha": 471,
-    "alt": "Pintor en Ibiza ciudad (Eivissa): rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-eivissa-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Ibiza ciudad (Eivissa): rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/impermeabilizaciones/": {
     "imagen": "/img/impermeabilizaciones-en-ibiza.webp",
@@ -290,28 +308,28 @@
   },
   "/jesus/": {
     "imagen": "/img/pintores-jesus.webp",
-    "ancho": 1512,
-    "alto": 864,
-    "estrecha": "/img/pintores-jesus-756.webp",
-    "anchoEstrecha": 756,
-    "alt": "Pintor en Jesús, Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-jesus-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Jesús, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/la-marina-sa-penya/": {
     "imagen": "/img/pintores-sa-marina-i-sa-penya.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-sa-marina-i-sa-penya-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en La Marina y Sa Penya, Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1663,
+    "alto": 950,
+    "estrecha": "/img/pintores-sa-marina-i-sa-penya-831.webp",
+    "anchoEstrecha": 831,
+    "alt": "Pintor en La Marina y Sa Penya, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/lacados/": {
     "imagen": "/img/lacados-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/lacados-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/lacados-en-ibiza-512.webp",
+    "anchoEstrecha": 512,
     "alt": "Lacado de puertas y muebles en Ibiza: brocha aplicando barniz oscuro sobre tablas de madera",
     "origen": "F130"
   },
@@ -326,10 +344,10 @@
   },
   "/microcemento/": {
     "imagen": "/img/microcemento-en-ibiza.webp",
-    "ancho": 1080,
-    "alto": 617,
-    "estrecha": "/img/microcemento-en-ibiza-540.webp",
-    "anchoEstrecha": 540,
+    "ancho": 972,
+    "alto": 555,
+    "estrecha": "/img/microcemento-en-ibiza-486.webp",
+    "anchoEstrecha": 486,
     "alt": "Microcemento en Ibiza: mano con guante y llana dentada sobre una pared de yeso",
     "origen": "F126"
   },
@@ -339,8 +357,8 @@
     "alto": 527,
     "estrecha": "/img/pintar-bano-en-ibiza-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintar el baño en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Pintar el baño en Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/pintar-barandilla/": {
     "imagen": "/img/pintar-barandilla-en-ibiza.webp",
@@ -362,10 +380,10 @@
   },
   "/pintar-porton/": {
     "imagen": "/img/pintar-porton-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintar-porton-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/pintar-porton-en-ibiza-471.webp",
+    "anchoEstrecha": 471,
     "alt": "Pintar portones en Ibiza: brocha aplicando barniz oscuro sobre tablas de madera",
     "origen": "F130"
   },
@@ -380,21 +398,21 @@
   },
   "/pintar-rejas/": {
     "imagen": "/img/pintar-rejas-en-ibiza.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/pintar-rejas-en-ibiza-471.webp",
-    "anchoEstrecha": 471,
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintar-rejas-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
     "alt": "Pintar rejas en Ibiza: brocha aplicando barniz oscuro sobre tablas de madera",
     "origen": "F130"
   },
   "/pintar-reparar-grietas/": {
     "imagen": "/img/pintar-reparar-grietas-en-ibiza.webp",
-    "ancho": 1512,
-    "alto": 864,
-    "estrecha": "/img/pintar-reparar-grietas-en-ibiza-756.webp",
-    "anchoEstrecha": 756,
-    "alt": "Reparar grietas y pintar en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintar-reparar-grietas-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Reparar grietas y pintar en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/pintar-suelo/": {
     "imagen": "/img/pintar-suelo-en-ibiza.webp",
@@ -407,21 +425,21 @@
   },
   "/pintor-de-brocha-gorda/": {
     "imagen": "/img/pintor-de-brocha-gorda-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintor-de-brocha-gorda-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor de brocha gorda en Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1663,
+    "alto": 950,
+    "estrecha": "/img/pintor-de-brocha-gorda-en-ibiza-831.webp",
+    "anchoEstrecha": 831,
+    "alt": "Pintor de brocha gorda en Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/pintor-de-paredes-y-techos/": {
     "imagen": "/img/pintor-de-paredes-y-techos-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintor-de-paredes-y-techos-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor de paredes y techos en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/pintor-de-paredes-y-techos-en-ibiza-512.webp",
+    "anchoEstrecha": 512,
+    "alt": "Pintor de paredes y techos en Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/pintor-hoteles-apartamentos-turisticos/": {
     "imagen": "/img/pintor-hoteles-apartamentos-turisticos-en-ibiza.webp",
@@ -434,21 +452,21 @@
   },
   "/pintor-muebles/": {
     "imagen": "/img/pintor-muebles-en-ibiza.webp",
-    "ancho": 1792,
-    "alto": 1024,
-    "estrecha": "/img/pintor-muebles-en-ibiza-896.webp",
-    "anchoEstrecha": 896,
-    "alt": "Pintor de muebles en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintor-muebles-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor de muebles en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/pintor-mural/": {
     "imagen": "/img/pintor-mural-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintor-mural-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor de murales en Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1418,
+    "alto": 810,
+    "estrecha": "/img/pintor-mural-en-ibiza-709.webp",
+    "anchoEstrecha": 709,
+    "alt": "Pintor de murales en Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/pintor-piscinas/": {
     "imagen": "/img/pintor-piscinas-en-ibiza.webp",
@@ -456,62 +474,62 @@
     "alto": 527,
     "estrecha": "/img/pintor-piscinas-en-ibiza-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintor de piscinas en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Pintor de piscinas en Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/pintor-piso/": {
     "imagen": "/img/pintor-piso-en-ibiza.webp",
-    "ancho": 1418,
-    "alto": 810,
-    "estrecha": "/img/pintor-piso-en-ibiza-709.webp",
-    "anchoEstrecha": 709,
-    "alt": "Pintor de pisos en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintor-piso-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor de pisos en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/pintor-villas-alquiler-turistico/": {
     "imagen": "/img/pintor-villas-alquiler-turistico-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintor-villas-alquiler-turistico-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/pintor-villas-alquiler-turistico-en-ibiza-471.webp",
+    "anchoEstrecha": 471,
     "alt": "Pintor de villas y casas de alquiler turístico en Ibiza: salón en obra con tabique de pladur con hornacinas",
     "origen": "F006"
   },
   "/pintores-de-fachadas/": {
     "imagen": "/img/pintores-de-fachadas-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-de-fachadas-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintores de fachadas en Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1512,
+    "alto": 864,
+    "estrecha": "/img/pintores-de-fachadas-en-ibiza-756.webp",
+    "anchoEstrecha": 756,
+    "alt": "Pintores de fachadas en Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/pintores-de-interiores/": {
     "imagen": "/img/pintores-de-interiores-en-ibiza.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/pintores-de-interiores-en-ibiza-471.webp",
-    "anchoEstrecha": 471,
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-de-interiores-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
     "alt": "Pintores de interiores en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
     "origen": "F254"
   },
   "/pintores-industriales/": {
     "imagen": "/img/pintores-industriales-en-ibiza.webp",
-    "ancho": 1512,
-    "alto": 864,
-    "estrecha": "/img/pintores-industriales-en-ibiza-756.webp",
-    "anchoEstrecha": 756,
-    "alt": "Pintores industriales en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-industriales-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintores industriales en Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/pintores-para-comunidades/": {
     "imagen": "/img/pintores-para-comunidades-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-para-comunidades-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintores para comunidades de propietarios en Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1228,
+    "alto": 702,
+    "estrecha": "/img/pintores-para-comunidades-en-ibiza-614.webp",
+    "anchoEstrecha": 614,
+    "alt": "Pintores para comunidades de propietarios en Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/pintores-para-empresas/": {
     "imagen": "/img/pintores-para-empresas-en-ibiza.webp",
@@ -519,33 +537,33 @@
     "alto": 527,
     "estrecha": "/img/pintores-para-empresas-en-ibiza-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintores para empresas, locales y oficinas en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Pintores para empresas, locales y oficinas en Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/pintores-particulares/": {
     "imagen": "/img/pintores-particulares-en-ibiza.webp",
-    "ancho": 1228,
-    "alto": 702,
-    "estrecha": "/img/pintores-particulares-en-ibiza-614.webp",
-    "anchoEstrecha": 614,
-    "alt": "Pintores para particulares en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/pintores-particulares-en-ibiza-512.webp",
+    "anchoEstrecha": 512,
+    "alt": "Pintores para particulares en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/pintura-barcos-carpinteria-exterior/": {
     "imagen": "/img/pintura-barcos-carpinteria-exterior-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintura-barcos-carpinteria-exterior-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintura de carpintería exterior expuesta al salitre en Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1606,
+    "alto": 918,
+    "estrecha": "/img/pintura-barcos-carpinteria-exterior-en-ibiza-803.webp",
+    "anchoEstrecha": 803,
+    "alt": "Pintura de carpintería exterior expuesta al salitre en Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/pintura-de-exteriores/": {
     "imagen": "/img/pintura-de-exteriores-en-ibiza.webp",
-    "ancho": 1024,
-    "alto": 585,
-    "estrecha": "/img/pintura-de-exteriores-en-ibiza-512.webp",
-    "anchoEstrecha": 512,
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintura-de-exteriores-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
     "alt": "Pintura de exteriores en Ibiza: brocha aplicando barniz oscuro sobre tablas de madera",
     "origen": "F130"
   },
@@ -564,8 +582,8 @@
     "alto": 527,
     "estrecha": "/img/pintura-ecologica-antibacteriana-en-ibiza-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintura ecológica y antibacteriana en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Pintura ecológica y antibacteriana en Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/pladur-ibiza-ciudad/": {
     "imagen": "/img/pladur-eivissa.webp",
@@ -578,10 +596,10 @@
   },
   "/pladur-san-antonio/": {
     "imagen": "/img/pladur-sant-antoni-de-portmany.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pladur-sant-antoni-de-portmany-461.webp",
-    "anchoEstrecha": 461,
+    "ancho": 942,
+    "alto": 538,
+    "estrecha": "/img/pladur-sant-antoni-de-portmany-471.webp",
+    "anchoEstrecha": 471,
     "alt": "Pladur en San Antonio: salón en obra con tabique de pladur con hornacinas",
     "origen": "F006"
   },
@@ -596,10 +614,10 @@
   },
   "/pladur-sant-josep/": {
     "imagen": "/img/pladur-sant-josep-de-sa-talaia.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/pladur-sant-josep-de-sa-talaia-471.webp",
-    "anchoEstrecha": 471,
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pladur-sant-josep-de-sa-talaia-461.webp",
+    "anchoEstrecha": 461,
     "alt": "Pladur en Sant Josep: salón en obra con tabique de pladur con hornacinas",
     "origen": "F006"
   },
@@ -614,48 +632,48 @@
   },
   "/pladur/": {
     "imagen": "/img/pladur-en-ibiza.webp",
-    "ancho": 1512,
-    "alto": 864,
-    "estrecha": "/img/pladur-en-ibiza-756.webp",
-    "anchoEstrecha": 756,
-    "alt": "Pladur en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pladur-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pladur en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/playa-den-bossa/": {
     "imagen": "/img/pintores-platja-d-en-bossa.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-platja-d-en-bossa-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en Playa d'en Bossa, Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1663,
+    "alto": 950,
+    "estrecha": "/img/pintores-platja-d-en-bossa-831.webp",
+    "anchoEstrecha": 831,
+    "alt": "Pintor en Playa d'en Bossa, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/portinatx/": {
     "imagen": "/img/pintores-portinatx.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-portinatx-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en Portinatx, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/pintores-portinatx-512.webp",
+    "anchoEstrecha": 512,
+    "alt": "Pintor en Portinatx, Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/precio/": {
     "imagen": "/img/precio-en-ibiza.webp",
-    "ancho": 1663,
-    "alto": 950,
-    "estrecha": "/img/precio-en-ibiza-831.webp",
-    "anchoEstrecha": 831,
-    "alt": "Precio de pintor en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/precio-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Precio de pintor en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/presupuesto/": {
     "imagen": "/img/presupuesto-en-ibiza.webp",
-    "ancho": 1024,
-    "alto": 585,
-    "estrecha": "/img/presupuesto-en-ibiza-512.webp",
-    "anchoEstrecha": 512,
-    "alt": "Presupuesto de pintor en Ibiza, gratis y sin compromiso: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1606,
+    "alto": 918,
+    "estrecha": "/img/presupuesto-en-ibiza-803.webp",
+    "anchoEstrecha": 803,
+    "alt": "Presupuesto de pintor en Ibiza, gratis y sin compromiso: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/puig-den-valls/": {
     "imagen": "/img/pintores-puig-d-en-valls.webp",
@@ -663,8 +681,8 @@
     "alto": 527,
     "estrecha": "/img/pintores-puig-d-en-valls-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintor en Puig d'en Valls, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Pintor en Puig d'en Valls, Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/quitar-gotele-alisar-paredes/": {
     "imagen": "/img/quitar-gotele-alisar-paredes-en-ibiza.webp",
@@ -677,21 +695,21 @@
   },
   "/remodelaciones-reformas-proyectos/": {
     "imagen": "/img/remodelaciones-reformas-proyectos-en-ibiza.webp",
-    "ancho": 1418,
-    "alto": 810,
-    "estrecha": "/img/remodelaciones-reformas-proyectos-en-ibiza-709.webp",
-    "anchoEstrecha": 709,
-    "alt": "Reformas y remodelaciones en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/remodelaciones-reformas-proyectos-en-ibiza-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Reformas y remodelaciones en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/roca-llisa/": {
     "imagen": "/img/pintores-sa-roca-llisa.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-sa-roca-llisa-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en Roca Llisa, Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1739,
+    "alto": 994,
+    "estrecha": "/img/pintores-sa-roca-llisa-869.webp",
+    "anchoEstrecha": 869,
+    "alt": "Pintor en Roca Llisa, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/san-antonio/": {
     "imagen": "/img/pintores-sant-antoni-de-portmany.webp",
@@ -699,16 +717,25 @@
     "alto": 527,
     "estrecha": "/img/pintores-sant-antoni-de-portmany-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintor en San Antonio (Sant Antoni de Portmany): rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Pintor en San Antonio (Sant Antoni de Portmany): rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/sant-carles/": {
     "imagen": "/img/pintores-sant-carles-de-peralta.webp",
-    "ancho": 1739,
-    "alto": 994,
-    "estrecha": "/img/pintores-sant-carles-de-peralta-869.webp",
-    "anchoEstrecha": 869,
-    "alt": "Pintor en Sant Carles, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-sant-carles-de-peralta-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Sant Carles, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
+  },
+  "/sant-francesc/": {
+    "imagen": "/img/pintores-sant-francesc-de-s-estany.webp",
+    "ancho": 1323,
+    "alto": 756,
+    "estrecha": "/img/pintores-sant-francesc-de-s-estany-661.webp",
+    "anchoEstrecha": 661,
+    "alt": "Pintor en Sant Francesc de s'Estany, Ibiza: rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
   "/sant-joan-de-labritja/": {
@@ -731,10 +758,10 @@
   },
   "/sant-josep/": {
     "imagen": "/img/pintores-sant-josep-de-sa-talaia.webp",
-    "ancho": 1323,
-    "alto": 756,
-    "estrecha": "/img/pintores-sant-josep-de-sa-talaia-661.webp",
-    "anchoEstrecha": 661,
+    "ancho": 1792,
+    "alto": 1024,
+    "estrecha": "/img/pintores-sant-josep-de-sa-talaia-896.webp",
+    "anchoEstrecha": 896,
     "alt": "Pintor en Sant Josep de sa Talaia (San José): rodillo pintando de blanco una pared azul claro",
     "origen": "F003"
   },
@@ -747,32 +774,50 @@
     "alt": "Pintor en Sant Llorenç, Ibiza: rodillo de mango azul pintando de blanco una pared",
     "origen": "F132"
   },
-  "/sant-miquel/": {
-    "imagen": "/img/pintores-sant-miquel-de-balansat.webp",
+  "/sant-mateu/": {
+    "imagen": "/img/pintores-sant-mateu-d-albarca.webp",
     "ancho": 922,
     "alto": 527,
-    "estrecha": "/img/pintores-sant-miquel-de-balansat-461.webp",
+    "estrecha": "/img/pintores-sant-mateu-d-albarca-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintor en Sant Miquel, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "alt": "Pintor en Sant Mateu d'Albarca, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
     "origen": "F254"
+  },
+  "/sant-miquel/": {
+    "imagen": "/img/pintores-sant-miquel-de-balansat.webp",
+    "ancho": 1418,
+    "alto": 810,
+    "estrecha": "/img/pintores-sant-miquel-de-balansat-709.webp",
+    "anchoEstrecha": 709,
+    "alt": "Pintor en Sant Miquel, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/sant-rafel/": {
     "imagen": "/img/pintores-sant-rafel-de-sa-creu.webp",
-    "ancho": 1792,
-    "alto": 1024,
-    "estrecha": "/img/pintores-sant-rafel-de-sa-creu-896.webp",
-    "anchoEstrecha": 896,
-    "alt": "Pintor en Sant Rafel, Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-sant-rafel-de-sa-creu-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Sant Rafel, Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
+  },
+  "/sant-vicent/": {
+    "imagen": "/img/pintores-sant-vicent-de-sa-cala.webp",
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-sant-vicent-de-sa-cala-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Sant Vicent de sa Cala, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/santa-agnes/": {
     "imagen": "/img/pintores-santa-agnes-de-corona.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/pintores-santa-agnes-de-corona-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintor en Santa Agnès de Corona, Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1739,
+    "alto": 994,
+    "estrecha": "/img/pintores-santa-agnes-de-corona-869.webp",
+    "anchoEstrecha": 869,
+    "alt": "Pintor en Santa Agnès de Corona, Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/santa-eulalia/": {
     "imagen": "/img/pintores-santa-eularia-des-riu.webp",
@@ -780,26 +825,26 @@
     "alto": 527,
     "estrecha": "/img/pintores-santa-eularia-des-riu-461.webp",
     "anchoEstrecha": 461,
-    "alt": "Pintor en Santa Eulalia (Santa Eulària des Riu): rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "alt": "Pintor en Santa Eulalia (Santa Eulària des Riu): rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/santa-gertrudis/": {
     "imagen": "/img/pintores-santa-gertrudis-de-fruitera.webp",
-    "ancho": 1418,
-    "alto": 810,
-    "estrecha": "/img/pintores-santa-gertrudis-de-fruitera-709.webp",
-    "anchoEstrecha": 709,
-    "alt": "Pintor en Santa Gertrudis, Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-santa-gertrudis-de-fruitera-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Santa Gertrudis, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/servicios-pintura/": {
     "imagen": "/img/servicios-pintura-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/servicios-pintura-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Servicios de pintura en Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1323,
+    "alto": 756,
+    "estrecha": "/img/servicios-pintura-en-ibiza-661.webp",
+    "anchoEstrecha": 661,
+    "alt": "Servicios de pintura en Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   },
   "/suelos-epoxi-garajes/": {
     "imagen": "/img/suelos-epoxi-garajes-en-ibiza.webp",
@@ -812,21 +857,21 @@
   },
   "/talamanca/": {
     "imagen": "/img/pintores-talamanca.webp",
-    "ancho": 942,
-    "alto": 538,
-    "estrecha": "/img/pintores-talamanca-471.webp",
-    "anchoEstrecha": 471,
-    "alt": "Pintor en Talamanca, Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
-    "origen": "F254"
+    "ancho": 922,
+    "alto": 527,
+    "estrecha": "/img/pintores-talamanca-461.webp",
+    "anchoEstrecha": 461,
+    "alt": "Pintor en Talamanca, Ibiza: rodillo de mango azul pintando de blanco una pared",
+    "origen": "F132"
   },
   "/tienda-pinturas/": {
     "imagen": "/img/tienda-pinturas-en-ibiza.webp",
-    "ancho": 1512,
-    "alto": 864,
-    "estrecha": "/img/tienda-pinturas-en-ibiza-756.webp",
-    "anchoEstrecha": 756,
-    "alt": "Tiendas de pintura en Ibiza: rodillo pintando de blanco una pared azul claro",
-    "origen": "F003"
+    "ancho": 1024,
+    "alto": 585,
+    "estrecha": "/img/tienda-pinturas-en-ibiza-512.webp",
+    "anchoEstrecha": 512,
+    "alt": "Tiendas de pintura en Ibiza: rodillo de mango azul pintando de blanco una pared lisa",
+    "origen": "F254"
   },
   "/tratamiento-humedades-moho/": {
     "imagen": "/img/tratamiento-humedades-moho-en-ibiza.webp",
@@ -839,11 +884,11 @@
   },
   "/zonas/": {
     "imagen": "/img/zonas-en-ibiza.webp",
-    "ancho": 922,
-    "alto": 527,
-    "estrecha": "/img/zonas-en-ibiza-461.webp",
-    "anchoEstrecha": 461,
-    "alt": "Pintores en toda la isla de Ibiza: rodillo de mango azul pintando de blanco una pared",
-    "origen": "F132"
+    "ancho": 1606,
+    "alto": 918,
+    "estrecha": "/img/zonas-en-ibiza-803.webp",
+    "anchoEstrecha": 803,
+    "alt": "Pintores en toda la isla de Ibiza: rodillo pintando de blanco una pared azul claro",
+    "origen": "F003"
   }
 }

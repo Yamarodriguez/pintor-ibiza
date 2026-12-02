@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Sant Francesc",
+  "url": "/sant-francesc/",
+  "slug": "sant-francesc",
+  "h1": "Pintor en Sant Francesc de s'Estany, Ibiza",
+  "entradilla": "Pintamos en <strong>Sant Francesc de s'Estany</strong>, el núcleo junto a las salinas del sur de Sant Josep: casas tradicionales alrededor de la iglesia, casas de campo dispersas y viviendas dentro del parque natural.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Sant Francesc de s'Estany, Ibiza",
+  "metaDescripcion": "Pintores en Sant Francesc de s'Estany (Ibiza): casas junto a ses Salines, entorno protegido de la iglesia BIC y obras en pleno parque natural.",
+  "focusKeyword": "pintor sant francesc",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Puedo pintar la fachada en primavera si vivo junto a las salinas?",
+      "respuesta": "Se puede, pero la evaluación ambiental del entorno de la iglesia recomienda evitar las obras de abril a junio por la cría de aves. Mejor en otoño o invierno."
+    },
+    {
+      "pregunta": "¿Qué hago si hay nidos de golondrina en mi fachada?",
+      "respuesta": "No retirarlos sin consultar: son especies protegidas. Se programa el trabajo fuera de la época de cría y se respetan los nidos."
+    },
+    {
+      "pregunta": "¿Qué pintura conviene en una casa junto a ses Salines?",
+      "respuesta": "Cal o pintura de silicato en muros antiguos y, en el metal, imprimación antioxidante y esmalte para ambiente marino."
+    }
+  ],
+  "estado": "BORRADOR tanda-21",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Un pueblo nacido de la sal</h2><p>La iglesia de Sant Francesc se levantó junto a los estanques de ses Salines para que los trabajadores de la sal no tuvieran que caminar largas distancias hasta misa, y las salinas siguen en explotación (<a href=\"https://www.santjosep.net/en/ver/sant-francesc-de-sestany/\">Ayuntamiento de Sant Josep</a>). Es una de las iglesias más sencillas de la isla, con nave estrecha y tejado a dos aguas, Bien de Interés Cultural desde 1993 y situada dentro del Parc Natural de ses Salines. Alrededor viven unas 1.750 personas, casi todas en casas dispersas.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>El entorno de la iglesia, en protección</h2><p>El Ayuntamiento tramita un plan especial para los 250 metros que rodean la iglesia. Su evaluación ambiental, publicada en el BOIB, propone proteger varias casas antiguas del núcleo, conservar la tipología tradicional y pedir un estudio histórico-artístico para dar licencia (<a href=\"https://www.caib.es/eboibfront/pdf/es/2024/13/1154327\">BOIB n.º 13 de 2024</a>). Si tu casa está cerca de la iglesia, la fachada se consulta antes de pintar.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Vencejos, golondrinas y murciélagos</h2><p>Ese mismo documento recomienda revisar fachadas, muros y cubiertas antes de cualquier obra por si hay nidos de aves protegidas o refugios de murciélagos, y evitar trabajar de abril a junio, en plena época de cría. Es una recomendación ambiental, pero en una casa dentro del parque natural tiene todo el sentido programar la fachada en otoño o en invierno.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Humedad y sal</h2><p>Las casas junto a las salinas reciben aire húmedo y cargado de sal. La cal y las pinturas transpirables aguantan mejor que la plástica, y el metal necesita imprimación antioxidante. Más en <a href=\"/encalado-casas-payesas/\">encalado</a>.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Sant Francesc</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Puedo pintar la fachada en primavera si vivo junto a las salinas?</summary><div class=\"pregunta__resp\"><p>Se puede, pero la evaluación ambiental del entorno de la iglesia recomienda evitar las obras de abril a junio por la cría de aves. Mejor en otoño o invierno.</p></div></details><details class=\"pregunta\"><summary>¿Qué hago si hay nidos de golondrina en mi fachada?</summary><div class=\"pregunta__resp\"><p>No retirarlos sin consultar: son especies protegidas. Se programa el trabajo fuera de la época de cría y se respetan los nidos.</p></div></details><details class=\"pregunta\"><summary>¿Qué pintura conviene en una casa junto a ses Salines?</summary><div class=\"pregunta__resp\"><p>Cal o pintura de silicato en muros antiguos y, en el metal, imprimación antioxidante y esmalte para ambiente marino.</p></div></details></div></div></section>"
+}

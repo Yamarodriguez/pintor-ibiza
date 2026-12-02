@@ -1,0 +1,32 @@
+{
+  "titulo": "Pintor Cala de Sant Vicent",
+  "url": "/cala-de-sant-vicent/",
+  "slug": "cala-de-sant-vicent",
+  "h1": "Pintor en Cala de Sant Vicent, Ibiza",
+  "entradilla": "Pintamos en <strong>Cala de Sant Vicent</strong>, la cala de veraneo del extremo noreste de Ibiza: apartamentos, hoteles y villas entre el pinar y el mar.",
+  "cta": {
+    "url": "/presupuesto/",
+    "texto": "Pedir presupuesto gratis"
+  },
+  "hero": null,
+  "metaTitulo": "Pintor en Cala de Sant Vicent, Ibiza",
+  "metaDescripcion": "Pintores en Cala de Sant Vicent (Ibiza): apartamentos, hoteles y villas de veraneo junto al pinar del noreste. Humedad, salitre y repasos de invierno.",
+  "focusKeyword": "pintor cala de sant vicent",
+  "imagenPrincipal": null,
+  "faq": [
+    {
+      "pregunta": "¿Qué hago con el moho de un apartamento cerrado todo el invierno?",
+      "respuesta": "Limpiarlo con fungicida, dejar secar y pintar con antimoho. Y, si se puede, ventilar o poner un deshumidificador en invierno."
+    },
+    {
+      "pregunta": "¿Podéis dejar listo un apartamento de Cala de Sant Vicent antes de mayo?",
+      "respuesta": "Sí, si se reserva con antelación. Lo organizamos en jornadas completas por la distancia."
+    },
+    {
+      "pregunta": "¿Pintáis villas entre los pinos?",
+      "respuesta": "Sí, interiores y exteriores, con atención a la humedad y a la carpintería expuesta."
+    }
+  ],
+  "estado": "BORRADOR tanda-21",
+  "html": "<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Pinar, valle y playa</h2><p>Cala de Sant Vicent es una cala de arena con establecimientos turísticos detrás de la playa y una urbanización al lado, al final de un valle regado por el Torrent de sa Cala y rodeada de uno de los pinares más grandes y mejor conservados de la isla. Está a unos 10 km de Sant Joan y a 31 km de Eivissa (<a href=\"https://ca.wikipedia.org/wiki/Cala_de_Sant_Vicent\">Viquipèdia</a>). Es un núcleo de veraneo con muy poca población fija.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Casas de veraneo cerradas en invierno</h2><p>Apartamentos y villas que solo se usan en verano pasan el invierno cerrados, entre pinos y junto al mar: humedad, moho en techos y armarios, y carpintería que se hincha. El repaso antes de la temporada empieza por limpiar y tratar el moho; después se pinta.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Hoteles y apartamentos</h2><p>Los establecimientos de la playa renuevan habitaciones, fachadas y barandillas en temporada baja. Por la distancia a la ciudad, organizamos el trabajo por jornadas completas y con todo el material desde el primer día. Mira <a href=\"/pintor-hoteles-apartamentos-turisticos/\">hoteles y apartamentos turísticos</a>.</p></div></div></section>\n<section class=\"seccion seccion--alt\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Exteriores frente al mar</h2><p>La fachada y la madera de la primera línea reciben sal y viento de levante. Lasures con filtro solar en la madera y antioxidante en el metal alargan el tiempo entre repasos.</p></div></div></section>\n<section class=\"seccion\"><div class=\"contenedor\"><div class=\"prosa\"><h2>Preguntas sobre pintar en Cala de Sant Vicent</h2></div><div class=\"acordeon\"><details class=\"pregunta\"><summary>¿Qué hago con el moho de un apartamento cerrado todo el invierno?</summary><div class=\"pregunta__resp\"><p>Limpiarlo con fungicida, dejar secar y pintar con antimoho. Y, si se puede, ventilar o poner un deshumidificador en invierno.</p></div></details><details class=\"pregunta\"><summary>¿Podéis dejar listo un apartamento de Cala de Sant Vicent antes de mayo?</summary><div class=\"pregunta__resp\"><p>Sí, si se reserva con antelación. Lo organizamos en jornadas completas por la distancia.</p></div></details><details class=\"pregunta\"><summary>¿Pintáis villas entre los pinos?</summary><div class=\"pregunta__resp\"><p>Sí, interiores y exteriores, con atención a la humedad y a la carpintería expuesta.</p></div></details></div></div></section>"
+}

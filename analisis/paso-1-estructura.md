@@ -215,3 +215,7 @@ Tiene sentido si atiendes en inglés: muchos dueños de villas son extranjeros. 
 2. ¿Formentera sí o no?
 3. ¿Haces de verdad **pintura de barcos**? Si no, esa página se queda en «carpintería exterior y salitre», sin barcos.
 4. ¿Atiendes en inglés? Con eso decidimos el punto 7.
+
+## Ampliación del 2-12-2026
+
+A petición del propietario se añaden 5 localidades más: Sant Francesc de s'Estany (Sant Josep), Sant Mateu d'Albarca y Buscastell (Sant Antoni), Sant Vicent de sa Cala y Cala de Sant Vicent (Sant Joan). Fuentes en `fuentes-zonas-detalle-3.md`. Total: **105 páginas** (99 indexables).

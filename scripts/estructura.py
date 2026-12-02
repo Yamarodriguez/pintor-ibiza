@@ -106,15 +106,20 @@ MUNICIPIOS = [
         ('cala-vedella', 'Cala Vedella', 'Cala Vedella'),
         ('cala-tarida', 'Cala Tarida', 'Cala Tarida'),
         ('es-cubells', 'Es Cubells', 'Es Cubells'),
+        ('sant-francesc', 'Sant Francesc', "Sant Francesc de s'Estany"),
     ]),
     ('san-antonio', 'San Antonio', 'Sant Antoni de Portmany', [
         ('sant-rafel', 'Sant Rafel', 'Sant Rafel de sa Creu'),
         ('santa-agnes', 'Santa Agnès', 'Santa Agnès de Corona'),
+        ('sant-mateu', 'Sant Mateu', "Sant Mateu d'Albarca"),
+        ('buscastell', 'Buscastell', 'Buscastell'),
     ]),
     ('sant-joan-de-labritja', 'Sant Joan de Labritja', 'Sant Joan de Labritja', [
         ('sant-miquel', 'Sant Miquel', 'Sant Miquel de Balansat'),
         ('sant-llorenc', 'Sant Llorenç', 'Sant Llorenç de Balàfia'),
         ('portinatx', 'Portinatx', 'Portinatx'),
+        ('sant-vicent', 'Sant Vicent de sa Cala', 'Sant Vicent de sa Cala'),
+        ('cala-de-sant-vicent', 'Cala de Sant Vicent', 'Cala de Sant Vicent'),
     ]),
 ]
 

@@ -318,6 +318,10 @@
             {
               "texto": "Es Cubells",
               "url": "/es-cubells/"
+            },
+            {
+              "texto": "Sant Francesc",
+              "url": "/sant-francesc/"
             }
           ]
         },
@@ -332,6 +336,14 @@
             {
               "texto": "Santa Agnès",
               "url": "/santa-agnes/"
+            },
+            {
+              "texto": "Sant Mateu",
+              "url": "/sant-mateu/"
+            },
+            {
+              "texto": "Buscastell",
+              "url": "/buscastell/"
             }
           ]
         },
@@ -350,6 +362,14 @@
             {
               "texto": "Portinatx",
               "url": "/portinatx/"
+            },
+            {
+              "texto": "Sant Vicent de sa Cala",
+              "url": "/sant-vicent/"
+            },
+            {
+              "texto": "Cala de Sant Vicent",
+              "url": "/cala-de-sant-vicent/"
             }
           ]
         }

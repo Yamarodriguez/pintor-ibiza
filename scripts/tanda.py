@@ -25,7 +25,7 @@ import re
 import sys
 
 PAGINAS = pathlib.Path('src/content/pages')
-PROHIBIDAS = re.compile(r'valencia|(?<!des )(?<!des-)\btorrent\b|gand[ií]a|alzira|valencian', re.I)  # «Port des Torrent» es de Ibiza
+PROHIBIDAS = re.compile(r'valencia|(?<!des )(?<!des-)\btorrent\b(?! de sa)|gand[ií]a|alzira|valencian', re.I)  # «Port des Torrent» es de Ibiza
 
 
 def linea(t):
