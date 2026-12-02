@@ -12,6 +12,9 @@ Formato de cada página:
   @foto:F003             foto de src/data/fotos.json
   @servicios  @zonas     listas generadas desde los datos
   @formulario            sitio del formulario (solo portada)
+  @claves / @pasos       la lista «- » siguiente sale como puntos clave / pasos numerados
+  @tarjeta F009 | /url/ | Título | Texto | Botón   tarjetas con foto (seguidas = una rejilla)
+  @todo [texto](/url/)   enlace de «ver todo» al pie de un bloque
 En línea: **negrita** y [texto](/url/). Las preguntas van en el último «##».
 URL, slug y foto de cabecera no se tocan.
 """
@@ -35,13 +38,30 @@ def plano(t):
     return re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', t).replace('**', '')
 
 
+def tarjeta(t):
+    """@tarjeta FOTO | /url/ | Título | Texto | Botón (la foto la pone la build)."""
+    foto, url, titulo, texto, boton = [x.strip() for x in t.split('|')]
+    img = f'<!--foto-img:{foto}-->' if foto != '-' else ''
+    fig = f'<figure><a href="{url}">{img}</a></figure>' if img else ''
+    return (f'<article class="tarjeta">{fig}<div class="tarjeta__texto"><h3>{linea(titulo)}</h3>'
+            f'<p>{linea(texto)}</p><p class="tarjeta__cta"><a class="pildora" href="{url}">{html.escape(boton)}</a></p>'
+            '</div></article>')
+
+
 def componer(lineas):
-    secciones, faq, lista, cola = [[]], [], [], []
+    secciones, faq, lista, tarjetas = [[]], [], [], []
+    tipo = ['ul']
 
     def cierra():
         if lista:
-            secciones[-1].append('<ul>' + ''.join(f'<li>{linea(x)}</li>' for x in lista) + '</ul>')
+            etiqueta = {'ul': '<ul>', 'claves': '<ul class="claves">', 'pasos': '<ol class="pasos">'}[tipo[0]]
+            fin = '</ol>' if tipo[0] == 'pasos' else '</ul>'
+            secciones[-1].append(etiqueta + ''.join(f'<li>{linea(x)}</li>' for x in lista) + fin)
             lista.clear()
+        tipo[0] = 'ul'
+        if tarjetas:
+            secciones[-1].append('<div class="rejilla">' + ''.join(tarjetas) + '</div>')
+            tarjetas.clear()
 
     lineas = [l.strip() for l in lineas if l.strip()]
     i = 0
@@ -51,7 +71,17 @@ def componer(lineas):
         if l.startswith('- '):
             lista.append(l[2:])
             continue
+        if l.startswith('@tarjeta '):
+            tarjetas.append(tarjeta(l[9:]))
+            continue
+        if l in ('@claves', '@pasos'):
+            cierra()
+            tipo[0] = l[1:]
+            continue
         cierra()
+        if l.startswith('@todo '):
+            secciones[-1].append(f'<p class="enlaces__todo">{linea(l[6:])}</p>')
+            continue
         if l.startswith('?? '):
             faq.append((l[3:], lineas[i]))
             i += 1

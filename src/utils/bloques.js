@@ -35,6 +35,14 @@ function foto(id, url) {
     + 'loading="lazy" decoding="async" /></figure>';
 }
 
+/* Solo la etiqueta <img>, para las tarjetas (el enlace y el figure los pone el texto). */
+function fotoImg(id, url) {
+  const f = fotos[id];
+  if (!f) return '';
+  const alt = f.alts?.[url] ?? f.alt;
+  return `<img src="${f.src}" width="${f.ancho}" height="${f.alto}" alt="${esc(alt)}" loading="lazy" decoding="async" />`;
+}
+
 function servicios() {
   return GRUPOS_SERVICIO.map((g) => `<h3>${esc(g.titulo)}</h3><ul class="zonas">`
     + g.enlaces.map((e) => `<li><a href="${e.url}">${esc(e.texto)}</a></li>`).join('') + '</ul>').join('');
@@ -53,6 +61,7 @@ export function aplicarBloques(html, url) {
   return html
     .replace(/<!--precios:(\w+)-->/g, (_, g) => tablaPrecios(g))
     .replace(/<!--foto:(F\d+)-->/g, (_, id) => foto(id, url))
+    .replace(/<!--foto-img:(F\d+)-->/g, (_, id) => fotoImg(id, url))
     .replace(/<!--bloque:servicios-->/g, servicios)
     .replace(/<!--bloque:zonas-->/g, listaZonas);
 }

@@ -28,14 +28,18 @@ ESTRECHA = 600
 # trabajo de la foto no se hizo en Ibiza y no se dice que sí.
 USADAS = {
     'F001': ('quitar-gotele-ibiza', {
+        '/': 'Espátula retirando el gotelé de una pared',
         '/quitar-gotele-alisar-paredes/': 'Espátula ancha retirando el gotelé de una pared blanca para dejarla lisa'}),
     'F002': ('impermeabilizacion-cubierta-ibiza', {
+        '/': 'Rodillo de pértiga impermeabilizando una cubierta plana',
         '/impermeabilizaciones/': 'Operario impermeabilizando una cubierta plana con rodillo de pértiga y pintura blanca'}),
     'F003': ('pintor-paredes-techos-ibiza', {
         '/pintor-de-paredes-y-techos/': 'Pintor de paredes y techos cubriendo con rodillo una pared azul claro con pintura blanca'}),
     'F004': ('pintor-industrial-ibiza', {
+        '/': 'Pintor industrial pulverizando pintura desde una plataforma elevadora',
         '/pintores-industriales/': 'Pintor industrial en plataforma elevadora pulverizando pintura blanca sobre una estructura metálica'}),
     'F006': ('pladur-ibiza', {
+        '/': 'Tabique de pladur con hornacinas en un salón en obra',
         '/pladur/': 'Salón en obra con tabique de pladur con hornacinas y techo con foseado para luz',
         '/remodelaciones-reformas-proyectos/': 'Reforma de un salón con un tabique nuevo con hornacinas, listo para pintar'}),
     'F007': ('alisado-paredes-ibiza', {
@@ -44,35 +48,47 @@ USADAS = {
     'F008': ('diseno-3d-pintura-ibiza', {
         '/diseno-3d/': 'Diseño 3D de una casa moderna de dos plantas iluminada al anochecer'}),
     'F009': ('pintores-particulares-ibiza', {
+        '/': 'Pintor para particulares removiendo la pintura sobre un plástico que protege el suelo',
         '/pintores-particulares/': 'Pintor arrodillado sobre un plástico protector removiendo la pintura antes de empezar',
         '/empresa/': 'Pintor con mono azul preparando la pintura sobre un plástico que protege el suelo'}),
     'F010': ('pintor-pisos-ibiza', {
+        '/': 'Pintor en escalera pintando con rodillo la pared de un local',
         '/pintor-piso/': 'Pintor de pisos subido a una escalera pintando con rodillo una pared gris azulada',
         '/presupuesto/': 'Pintor en una escalera de aluminio con rodillo y cubo de pintura en una vivienda'}),
     'F126': ('escayolista-ibiza', {
+        '/': 'Llana dentada sobre una pared de yeso',
         '/escayolista/': 'Escayolista con guante blanco sujetando una llana dentada sobre una pared de yeso',
         '/pintar-reparar-grietas/': 'Mano con guante y llana dentada sobre una pared de yeso preparada para reparar'}),
     'F127': ('barnizado-madera-ibiza', {
+        '/': 'Brocha aplicando barniz sobre tablas de madera',
         '/barnizado-de-madera/': 'Brocha aplicando barniz de tono rojizo sobre tablas de madera clara',
         '/lacados/': 'Brocha de mango rojo aplicando acabado sobre tablas de madera'}),
     'F129': ('pintor-mural-ibiza', {
+        '/': 'Dormitorio con mural de montañas geométricas',
         '/pintor-mural/': 'Dormitorio con un mural de montañas geométricas en grises y blancos pintado en la pared del cabecero'}),
     'F130': ('carpinteria-exterior-ibiza', {
+        '/': 'Brocha con barniz oscuro sobre madera de exterior',
         '/pintura-barcos-carpinteria-exterior/': 'Brocha ancha aplicando barniz oscuro sobre tablas de madera al aire libre',
         '/pintor-muebles/': 'Pintor de muebles barnizando tablas de madera con brocha ancha'}),
     'F132': ('pintores-interiores-ibiza', {
+        '/': 'Rodillo pintando de blanco la pared de una vivienda',
         '/pintores-de-interiores/': 'Pintor de interiores pintando de blanco una pared con rodillo de mango azul'}),
     'F133': ('pintor-piscinas-ibiza', {
+        '/': 'Piscina vacía a medio pintar de azul',
         '/pintor-piscinas/': 'Piscina vacía con la mitad de las paredes ya pintadas de azul intenso'}),
     'F134': ('apartamento-turistico-ibiza', {
+        '/': 'Piso diáfano con paredes y techo blancos y cocina abierta',
         '/pintor-hoteles-apartamentos-turisticos/': 'Apartamento diáfano con paredes y techo blancos y cocina abierta'}),
     'F135': ('pintar-casas-ibiza', {
+        '/': 'Casa blanca de dos plantas con tejado de teja y garaje',
         '/casas/': 'Casa de dos plantas con fachada blanca, tejado de teja y puertas de garaje marrones',
         '/pintura-de-exteriores/': 'Fachada blanca de una casa de dos plantas con tejado de teja'}),
     'F136': ('fachadas-ibiza', {
+        '/': 'Fachada ocre con balcones de forja y contraventanas',
         '/pintores-de-fachadas/': 'Fachada de edificio en tono ocre con balcones de forja y contraventanas de madera',
         '/pintores-para-comunidades/': 'Edificio de viviendas con fachada ocre y balcones de forja'}),
     'F253': ('fachada-plataforma-elevadora-ibiza', {
+        '/': 'Plataforma elevadora junto a la fachada de un edificio de viviendas',
         '/pintores-para-comunidades/': 'Operarios en una plataforma elevadora junto a la fachada blanca de un edificio'}),
     'F254': ('pintor-brocha-gorda-ibiza', {
         '/pintor-de-brocha-gorda/': 'Pintor de brocha gorda pasando el rodillo con pintura blanca por una pared lisa',
