@@ -46,3 +46,9 @@ Las páginas con `"estado": "ESQUELETO"` aún no tienen texto.
 ## Ojo con Google Analytics
 
 La web no pone cookies ni lleva JavaScript de cliente. Si se rellena `analytics.google`, Analytics instalará cookies y hará falta pedir consentimiento antes (art. 22.2 LSSI) y actualizar la política de cookies.
+
+## Despliegue en Netlify
+
+- Repositorio: https://github.com/Yamarodriguez/pintor-ibiza (rama `main`). Netlify lee `netlify.toml`: `npm run build`, carpeta `dist`, Node 22. No hay que cambiar nada en su panel.
+- **La URL temporal no se indexa:** la edge function `netlify/edge-functions/noindex-netlify-app.js` añade `X-Robots-Tag: noindex, nofollow` solo en `*.netlify.app`. El dominio propio no la recibe, así que no hay que quitarla al apuntarlo.
+- **Antes de apuntar el dominio:** `python scripts/antes-de-publicar.py` sin bloqueos y revisión en la URL temporal. El dominio y el DNS no se tocan sin permiso del propietario.
