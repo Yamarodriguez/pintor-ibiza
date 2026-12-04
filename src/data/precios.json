@@ -1,6 +1,8 @@
 {
   "_nota": "Precios orientativos de mercado en Ibiza, a partir de lo que publican otras empresas y directorios (fuentes en analisis/precios-ibiza.md y en la propia página /precio/). Aprobado por el propietario el 2-12-2026: «precios genéricos de otras webs». Si cambian, cambiar también las cifras que citan los textos de la portada, /precio/ y /cuanto-cobra-un-pintor/ (analisis/tandas/).",
   "aprobado": true,
+  "_propios": "true solo si el propietario confirma que son SUS precios. Mientras sea false, no sale priceRange en el schema de la empresa.",
+  "propios": false,
   "nota": "Precios orientativos de mercado en Ibiza, IVA no incluido. El precio de tu trabajo es el del presupuesto.",
   "vivienda": [
     { "concepto": "Pintar paredes y techos (por m² de pared)", "medio": "—", "rango": "8–15 €/m²" },

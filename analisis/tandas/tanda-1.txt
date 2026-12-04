@@ -38,7 +38,7 @@ No suele ir dentro del precio por metro. Depende de la altura, del acceso y de s
 La pintura cuesta lo mismo, pero en invierno hay más disponibilidad y se puede ajustar mejor la fecha. En primavera, con la temporada encima, hay mucha más demanda.
 
 === cuanto-cobra-un-pintor
-title: ¿Cuánto cobra un pintor en Ibiza? Por hora, día y m²
+title: ¿Cuánto cobra un pintor en Ibiza por hora y por día?
 h1: ¿Cuánto cobra un pintor en Ibiza?
 entradilla: Un pintor puede cobrar **por hora, por jornada, por metro cuadrado o por obra cerrada**. Aquí explicamos cuándo se usa cada forma y cómo comparar presupuestos en Ibiza.
 desc: Qué cobra un pintor en Ibiza por hora, por jornada y por metro cuadrado, y cómo comparar presupuestos sin llevarte sorpresas. Precios sin IVA.
@@ -52,7 +52,7 @@ Es la forma más usada para paredes, techos y fachadas. Lo importante es saber s
 ### Por obra cerrada
 El precio total de un trabajo definido, desglosado por partidas. Es lo que solemos dar nosotros para una vivienda o una fachada: sabes desde el principio lo que vas a pagar.
 ## Precio orientativo de un pintor en Ibiza
-Según las referencias de mercado, un pintor en Ibiza cobra **entre 25 y 35 € la hora** o **entre 200 y 280 € la jornada**, IVA no incluido. Para una vivienda completa lo habitual es el precio por metro o por obra cerrada.
+Según las referencias de mercado, un pintor en Ibiza cobra **entre 25 y 35 € la hora** o **entre 200 y 280 € la jornada**, IVA no incluido. Para una vivienda completa lo habitual es el [precio por metro o por obra cerrada](/precio/).
 @precios:pintor
 ## Metro de suelo o metro de pared: la trampa más habitual
 Un piso de 90 m² de suelo tiene bastantes más metros de pared y techo. Cuanto más compartimentado está, más metros pintados salen. Por eso dos presupuestos «por metro» pueden parecer muy distintos y estar hablando de cosas diferentes. Pregunta siempre sobre qué superficie se calcula.

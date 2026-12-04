@@ -22,7 +22,7 @@ Que lo revise un herrero antes de pintar. La pintura protege, pero no devuelve l
 Se pueden pintar con imprimación específica para aluminio, aunque normalmente basta con limpiarlas.
 
 === pintar-suelo
-title: Pintar suelos en Ibiza: cemento, terrazas y garajes
+title: Pintar suelos en Ibiza: cemento, terrazas y talleres
 h1: Pintar suelos en Ibiza
 entradilla: **Pintamos suelos en Ibiza**: suelos de cemento interiores y exteriores, terrazas, trasteros, talleres y garajes, con pintura de suelos o resinas.
 desc: Pintar suelos de cemento en Ibiza: terrazas, trasteros, talleres y garajes. Pintura de suelos, acabado antideslizante y resinas para tráfico intenso.

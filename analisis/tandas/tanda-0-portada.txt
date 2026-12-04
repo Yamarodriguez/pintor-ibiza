@@ -10,24 +10,24 @@ Pintamos interiores y exteriores en toda la isla: desde un piso en Ibiza ciudad 
 - **Toda Ibiza,** de la ciudad al campo
 - **Villas, casas payesas** y apartamentos turísticos
 - **Particulares, empresas** y comunidades
-@tarjeta F009 | /pintores-particulares/ | Pintores para particulares | Pintamos tu piso, tu casa o tu segunda residencia con trato directo y un presupuesto que se entiende. | Particulares
-@tarjeta F135 | /pintor-villas-alquiler-turistico/ | Villas y alquiler turístico | Dejamos la villa lista antes de la temporada: interiores, fachadas, pérgolas y carpintería. | Villas
-@tarjeta F010 | /pintores-para-empresas/ | Locales, oficinas y hoteles | Pintamos negocios fuera de horario o con el local cerrado en invierno, sin parar la actividad. | Empresas
-@tarjeta F253 | /pintores-para-comunidades/ | Comunidades de propietarios | Fachadas, escaleras, portales y garajes, con un presupuesto por partidas pensado para la junta. | Comunidades
+@tarjeta F009 | /pintores-particulares/ | Pintores para particulares | Pintamos tu piso, tu casa o tu segunda residencia con trato directo y un presupuesto que se entiende. | Pintores para particulares
+@tarjeta F135 | /pintor-villas-alquiler-turistico/ | Villas y alquiler turístico | Dejamos la villa lista antes de la temporada: interiores, fachadas, pérgolas y carpintería. | Pintor de villas
+@tarjeta F010 | /pintores-para-empresas/ | Locales, oficinas y hoteles | Pintamos negocios fuera de horario o con el local cerrado en invierno, sin parar la actividad. | Pintores para empresas
+@tarjeta F253 | /pintores-para-comunidades/ | Comunidades de propietarios | Fachadas, escaleras, portales y garajes, con un presupuesto por partidas pensado para la junta. | Pintores para comunidades
 @todo [Conoce la empresa](/empresa/)
 ## Servicios de pintura en Ibiza
 Cada trabajo tiene su página con lo que incluye y cómo lo hacemos. Estos son los más pedidos en la isla.
-@tarjeta F134 | /pintor-piso/ | Pintar pisos y apartamentos | Paredes, techos, puertas y rodapiés, para vivir, para alquilar o para vender. | Pisos
-@tarjeta F132 | /pintores-de-interiores/ | Interiores, paredes y techos | Acabados lisos y lavables, colores elegidos con la luz de tu casa y techos sin marcas. | Interiores
-@tarjeta F136 | /pintores-de-fachadas/ | Fachadas y exteriores | Reparación de fisuras y pinturas que aguantan el sol y el salitre de la isla. | Fachadas
-@tarjeta F001 | /quitar-gotele-alisar-paredes/ | Quitar gotelé y alisar | Rascado o tapado con pasta, lijado e imprimación para dejar la pared lisa. | Gotelé
-@tarjeta F127 | /lacados/ | Lacado de puertas y muebles | De madera oscura a blanco: puertas, armarios y frentes de cocina. | Lacados
-@tarjeta F130 | /pintura-barcos-carpinteria-exterior/ | Carpintería exterior y salitre | Contraventanas, pérgolas, tarimas y rejas protegidas frente al mar. | Carpintería
-@tarjeta F133 | /pintor-piscinas/ | Pintura de piscinas | Vaciado, reparación y pintura del vaso compatible con la anterior. | Piscinas
-@tarjeta F129 | /pintor-mural/ | Murales y pintura decorativa | Murales para casas, restaurantes y hoteles, y estucos de cal. | Murales
-@tarjeta F002 | /impermeabilizaciones/ | Impermeabilizaciones | Cubiertas planas, terrazas y azoteas antes de las lluvias de otoño. | Impermeabilizar
-@tarjeta F126 | /escayolista/ | Escayola y pladur | Falsos techos, molduras, tabiques y trasdosados, listos para pintar. | Escayola
-@tarjeta F004 | /pintores-industriales/ | Pintura industrial | Naves, estructuras metálicas y suelos técnicos con protección anticorrosión. | Industrial
+@tarjeta F134 | /pintor-piso/ | Pintar pisos y apartamentos | Paredes, techos, puertas y rodapiés, para vivir, para alquilar o para vender. | Pintar pisos
+@tarjeta F132 | /pintores-de-interiores/ | Interiores, paredes y techos | Acabados lisos y lavables, colores elegidos con la luz de tu casa y techos sin marcas. | Pintores de interiores
+@tarjeta F136 | /pintores-de-fachadas/ | Fachadas y exteriores | Reparación de fisuras y pinturas que aguantan el sol y el salitre de la isla. | Pintores de fachadas
+@tarjeta F001 | /quitar-gotele-alisar-paredes/ | Quitar gotelé y alisar | Rascado o tapado con pasta, lijado e imprimación para dejar la pared lisa. | Quitar gotelé
+@tarjeta F127 | /lacados/ | Lacado de puertas y muebles | De madera oscura a blanco: puertas, armarios y frentes de cocina. | Lacado de puertas
+@tarjeta F130 | /pintura-barcos-carpinteria-exterior/ | Carpintería exterior y salitre | Contraventanas, pérgolas, tarimas y rejas protegidas frente al mar. | Carpintería exterior
+@tarjeta F133 | /pintor-piscinas/ | Pintura de piscinas | Vaciado, reparación y pintura del vaso compatible con la anterior. | Pintar piscinas
+@tarjeta F129 | /pintor-mural/ | Murales y pintura decorativa | Murales para casas, restaurantes y hoteles, y estucos de cal. | Pintor de murales
+@tarjeta F002 | /impermeabilizaciones/ | Impermeabilizaciones | Cubiertas planas, terrazas y azoteas antes de las lluvias de otoño. | Impermeabilizaciones
+@tarjeta F126 | /escayolista/ | Escayola y pladur | Falsos techos, molduras, tabiques y trasdosados, listos para pintar. | Escayolista
+@tarjeta F004 | /pintores-industriales/ | Pintura industrial | Naves, estructuras metálicas y suelos técnicos con protección anticorrosión. | Pintura industrial
 @todo [Ver todos los servicios](/servicios-pintura/)
 ## Por qué elegir a nuestros pintores en Ibiza
 Elegir pintor en una isla no es solo comparar precios. Estas son las cosas que cuidamos en cada obra:

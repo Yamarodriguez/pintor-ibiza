@@ -17,7 +17,8 @@ const { pagina, baseImagenes = '' } = Astro.props;
    todavía, se sirve el marcador .svg del mismo nombre. */
 const declarado = heroes[pagina.url];
 import { resolverImagen, existe } from '../utils/imagenes.js';
-import { puesta, paginaLocal, lugar, antepasados, ISLA, SERVICIOS, PRECIOS, fechaModificacion } from '../utils/negocio.js';
+import { faqPublicable } from '../utils/pendientes.js';
+import { puesta, paginaLocal, lugar, antepasados, textoMiga, ISLA, SERVICIOS, PRECIOS, fechaPagina } from '../utils/negocio.js';
 const rutaHero = resolverImagen(pagina.hero ?? declarado?.imagen ?? null);
 
 /* Variante estrecha para móviles: se sirve si existe un archivo
@@ -75,8 +76,10 @@ const organizacion = {
     addressCountry: 'ES',
   },
   areaServed: ISLA,
-  /* Solo cuando el propietario haya aprobado la tabla de precios. */
-  ...(PRECIOS?.vivienda?.[0]?.rango ? { priceRange: PRECIOS.vivienda[0].rango } : {}),
+  /* priceRange dice cuánto cobra ESTA empresa. Los precios publicados son
+     orientativos de mercado, así que solo sale si el propietario confirma
+     que son los suyos ("propios": true en precios.json). */
+  ...(PRECIOS?.propios && PRECIOS?.vivienda?.[0]?.rango ? { priceRange: PRECIOS.vivienda[0].rango } : {}),
   knowsLanguage: site.idiomas ?? ['es'],
 };
 
@@ -107,8 +110,8 @@ const servicio = (local || esServicio) && {
 };
 
 /* Migas: la cadena de padres sale de site.navegacion, igual que Migas.astro. */
-const recorrido = [{ name: 'Portada', item: site.dominio + '/' }];
-for (const a of antepasados(pagina.url)) recorrido.push({ name: a.texto, item: site.dominio + a.url });
+const recorrido = [{ name: textoMiga('/'), item: site.dominio + '/' }];
+for (const a of antepasados(pagina.url)) recorrido.push({ name: textoMiga(a.url, a.texto), item: site.dominio + a.url });
 if (pagina.url !== '/') {
   recorrido.push({ name: pagina.h1 || pagina.titulo, item: canonical });
 }
@@ -120,8 +123,9 @@ const migas = {
 };
 
 /* dateModified es la misma fecha que el <lastmod> del sitemap (último
-   commit del JSON). La portada vive en home.json, no en su slug. */
-const modificada = fechaModificacion(pagina.url === '/' ? 'home.json' : `${pagina.slug}.json`);
+   commit del JSON o de los datos que pinta: ver fechaPagina). La portada
+   vive en home.json, no en su slug. */
+const modificada = fechaPagina(pagina, pagina.url === '/' ? 'home.json' : `${pagina.slug}.json`);
 const paginaWeb = {
   '@type': 'WebPage',
   '@id': canonical + '#pagina',
@@ -139,11 +143,13 @@ if (servicio) {
   bloques.push(servicio);
 }
 
-if (pagina.faq && pagina.faq.length > 0) {
+/* Sin las preguntas cuya respuesta aún tiene un PENDIENTE (pendientes.js). */
+const faq = faqPublicable(pagina.faq);
+if (faq.length > 0) {
   bloques.push({
     '@type': 'FAQPage',
     '@id': canonical + '#faq',
-    mainEntity: pagina.faq.map((f) => ({
+    mainEntity: faq.map((f) => ({
       '@type': 'Question',
       name: f.pregunta,
       acceptedAnswer: { '@type': 'Answer', text: f.respuesta },

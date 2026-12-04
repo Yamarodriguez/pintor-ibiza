@@ -91,12 +91,12 @@ Sí. Se pueden lijar y barnizar para dejar la madera vista o pintar del mismo co
 Claro. Presupuestamos por partidas, así que puedes elegir qué hacer ahora y qué dejar para más adelante.
 
 === pintores-de-interiores
-title: Pintores de interiores en Ibiza: paredes y techos
+title: Pintores de interiores en Ibiza: salones, cocinas y baños
 h1: Pintores de interiores en Ibiza
 entradilla: Pintura de **interiores en Ibiza**: salones, dormitorios, cocinas, baños, pasillos y escaleras, con acabados lisos, lavables y colores a tu gusto.
 desc: Pintores de interiores en Ibiza: preparación de paredes, pintura lavable, antimoho y colores. Salones, dormitorios, cocinas y escaleras.
 ## Pintar por dentro: el acabado es lo que se ve
-En interior, la diferencia entre un trabajo bueno y uno regular está en los detalles: cortes limpios entre pared y techo, paredes sin marcas de rodillo bajo la luz rasante y enchufes y rodapiés sin manchas. Preparamos cada pared antes de pintar para que el resultado sea uniforme.
+En interior, la diferencia entre un trabajo bueno y uno regular está en los detalles: cortes limpios entre [pared y techo](/pintor-de-paredes-y-techos/), paredes sin marcas de rodillo bajo la luz rasante y enchufes y rodapiés sin manchas. Preparamos cada pared antes de pintar para que el resultado sea uniforme.
 @foto:F132
 ## Qué pintura usamos en cada estancia
 - **Salón y dormitorios:** pintura plástica mate o satinada, de buena cubrición.

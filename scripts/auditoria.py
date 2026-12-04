@@ -62,7 +62,7 @@ for url, h in paginas.items():
         'sin_medidas': sum(1 for i in imgs if 'width=' not in i),
         'schema': tipos, 'faq': faq, 'enlaces_salida': len(enlaces),
         'h2_con_respuesta_corta': cortos, 'h2_total_parrafo': len(tras_h2),
-        'tabla_o_lista': bool(re.search(r'<(table|ul class="tarifas"|ol)', main)),
+        'tabla_o_lista': bool(re.search(r'<(table|ol)', main)),
         'pendiente_visible': len(re.findall(r'PENDIENTE', texto(main))),
         'html_kb': round(len(h.encode()) / 1024, 1),
         'img_kb': round(peso_img / 1024, 1),

@@ -101,12 +101,12 @@ Con papel vinílico y en zonas sin salpicaduras directas, sí. Dentro de la duch
 Puedes elegirlo y comprarlo tú. Antes, dinos las medidas de la pared para calcular cuántos rollos hacen falta con el casado del dibujo.
 
 === barnizado-de-madera
-title: Barnizado de madera en Ibiza: puertas, vigas y tarimas
+title: Barnizado de madera en Ibiza: vigas, tarimas y escaleras
 h1: Barnizado de madera en Ibiza
 entradilla: **Barnizamos y protegemos madera en Ibiza**: puertas, vigas, tarimas, escaleras, muebles y madera exterior, con barnices, lasures y aceites.
 desc: Barnizar madera en Ibiza: lijado, tinte y barniz para puertas, vigas, escaleras y tarimas, y lasur o aceite para la madera exterior al sol.
 ## Recuperar la madera
-La madera de vigas, puertas y escaleras se oscurece, se raya o pierde el barniz con los años. Con un buen lijado y un barniz nuevo recupera su aspecto, y si quieres cambiar el tono se puede teñir antes.
+La madera de vigas, [puertas](/pintar-puerta/) y escaleras se oscurece, se raya o pierde el barniz con los años. Con un buen lijado y un barniz nuevo recupera su aspecto, y si quieres cambiar el tono se puede teñir antes.
 @foto:F127
 ## Interior: puertas, vigas y escaleras
 Lijamos hasta quitar el barniz viejo, reparamos golpes con masilla para madera, aplicamos tinte si hace falta y damos barniz al agua o al disolvente, mate, satinado o brillante. En escaleras y suelos usamos barnices de alto tránsito.

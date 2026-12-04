@@ -24,7 +24,7 @@ SERVICIOS = [
         ('/pintor-piso/', 'Pintar pisos', 'Pintor de pisos en Ibiza', 'pintor pisos ibiza'),
         ('/casas/', 'Pintar casas y chalets', 'Pintar casas y chalets en Ibiza', 'pintar casa ibiza'),
         ('/pintores-de-interiores/', 'Pintura de interiores', 'Pintores de interiores en Ibiza', 'pintor interiores ibiza'),
-        ('/pintor-de-paredes-y-techos/', 'Paredes y techos', 'Pintor de paredes y techos en Ibiza', 'pintar paredes y techos ibiza'),
+        ('/pintor-de-paredes-y-techos/', 'Pintor de paredes y techos', 'Pintor de paredes y techos en Ibiza', 'pintar paredes y techos ibiza'),
         ('/pintores-particulares/', 'Pintores para particulares', 'Pintores para particulares en Ibiza', 'pintores particulares ibiza'),
         ('/pintar-bano/', 'Pintar baños', 'Pintar el baño en Ibiza', 'pintar baño ibiza'),
     ]),
@@ -37,7 +37,7 @@ SERVICIOS = [
     ]),
     ('Edificios y empresas', True, [
         ('/pintores-para-comunidades/', 'Comunidades de propietarios', 'Pintores para comunidades de propietarios en Ibiza', 'pintores comunidades ibiza'),
-        ('/pintores-de-fachadas/', 'Fachadas', 'Pintores de fachadas en Ibiza', 'pintor fachadas ibiza'),
+        ('/pintores-de-fachadas/', 'Pintores de fachadas', 'Pintores de fachadas en Ibiza', 'pintor fachadas ibiza'),
         ('/pintura-de-exteriores/', 'Pintura de exteriores', 'Pintura de exteriores en Ibiza: terrazas, muros y pérgolas', 'pintura exteriores ibiza'),
         ('/pintores-para-empresas/', 'Empresas, locales y oficinas', 'Pintores para empresas, locales y oficinas en Ibiza', 'pintores empresas ibiza'),
         ('/pintores-industriales/', 'Pintura industrial', 'Pintores industriales en Ibiza', 'pintor industrial ibiza'),
@@ -322,7 +322,7 @@ def main():
             ]},
             {'titulo': 'Servicios', 'enlaces': [
                 {'texto': 'Pintar pisos', 'url': '/pintor-piso/'},
-                {'texto': 'Fachadas', 'url': '/pintores-de-fachadas/'},
+                {'texto': 'Pintores de fachadas', 'url': '/pintores-de-fachadas/'},
                 {'texto': 'Villas y alquiler turístico', 'url': '/pintor-villas-alquiler-turistico/'},
                 {'texto': 'Encalado de casas payesas', 'url': '/encalado-casas-payesas/'},
                 {'texto': 'Todos los servicios', 'url': '/servicios-pintura/'},

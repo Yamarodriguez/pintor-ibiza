@@ -11,4 +11,10 @@ export default async (request, context) => {
   return respuesta;
 };
 
-export const config = { path: '/*' };
+/* CSS, fuentes y scripts (/_astro/) no se indexan nunca: la función no
+   tiene que ejecutarse en ellos. Las imágenes sí siguen pasando por aquí,
+   para que las de *.netlify.app no acaben en Google Imágenes. */
+export const config = {
+  path: '/*',
+  excludedPath: ['/_astro/*'],
+};

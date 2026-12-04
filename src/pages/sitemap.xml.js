@@ -1,5 +1,5 @@
 import site from '../data/site.json';
-import { fechaModificacion } from '../utils/negocio.js';
+import { fechaPagina } from '../utils/negocio.js';
 
 const modulos = import.meta.glob('../content/pages/*.json', { eager: true });
 
@@ -10,7 +10,7 @@ const paginas = new Map();
 for (const [ruta, m] of Object.entries(modulos)) {
   const p = m.default ?? m;
   if (!p.url || p.noindex || paginas.has(p.url)) continue;
-  paginas.set(p.url, fechaModificacion(ruta.split('/').pop()));
+  paginas.set(p.url, fechaPagina(p, ruta.split('/').pop()));
 }
 const urls = [...paginas.keys()].sort();
 

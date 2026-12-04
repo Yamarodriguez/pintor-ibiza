@@ -11,6 +11,7 @@ import fotos from '../data/fotos.json';
 import zonas from '../data/zonas.json';
 import { GRUPOS_SERVICIO } from './enlaces.js';
 import { PRECIOS } from './negocio.js';
+import { sinPendientes } from './pendientes.js';
 
 const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -19,10 +20,15 @@ function tablaPrecios(grupo) {
     return '<p class="tarifas__nota">Estamos revisando los precios orientativos de Ibiza. '
       + 'Mientras tanto, <a href="/presupuesto/">pide presupuesto</a> y te damos la cifra de tu trabajo.</p>';
   }
+  /* Tabla de verdad (<table> con cabeceras), que es lo que buscadores y
+     asistentes de IA leen y citan como dato; antes era una lista. */
   const filas = (precios[grupo] ?? [])
-    .map((p) => `<li><span>${esc(p.concepto)}</span><span>${esc(p.medio && p.medio !== '—' ? p.medio : p.rango)}</span></li>`)
+    .map((p) => `<tr><th scope="row">${esc(p.concepto)}</th><td>${esc(p.medio && p.medio !== '—' ? p.medio : p.rango)}</td></tr>`)
     .join('');
-  return filas ? `<ul class="tarifas">${filas}</ul><p class="tarifas__nota">${esc(precios.nota)}</p>` : '';
+  return filas
+    ? '<table class="tarifas"><thead><tr><th scope="col">Trabajo</th><th scope="col">Precio orientativo en Ibiza</th></tr></thead>'
+      + `<tbody>${filas}</tbody></table><p class="tarifas__nota">${esc(precios.nota)}</p>`
+    : '';
 }
 
 function foto(id, url) {
@@ -61,7 +67,7 @@ function listaZonas() {
 }
 
 export function aplicarBloques(html, url) {
-  return html
+  return sinPendientes(html)
     .replace(/<!--precios:(\w+)-->/g, (_, g) => tablaPrecios(g))
     .replace(/<!--foto:(F\d+)-->/g, (_, id) => foto(id, url))
     .replace(/<!--foto-img:(F\d+)-->/g, (_, id) => fotoImg(id, url))

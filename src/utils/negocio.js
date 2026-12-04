@@ -68,6 +68,25 @@ const PADRE = new Map();
   }
 })(site.navegacion, null);
 
+/* Texto de cada eslabón de las migas (visibles y BreadcrumbList). El menú
+   usa nombres cortos («Zonas», «Sant Josep»); en las migas se usa la
+   palabra clave de la página a la que apuntan. */
+const MIGAS = {
+  '/': 'Pintor Ibiza',
+  '/servicios-pintura/': 'Servicios de pintura',
+  '/zonas/': 'Pintores por zonas',
+  '/precio/': 'Precios de pintura',
+  '/pintores-de-fachadas/': 'Pintores de fachadas',
+  '/escayolista/': 'Escayolista',
+  '/pladur/': 'Pladur',
+};
+export function textoMiga(url, texto) {
+  if (MIGAS[url]) return MIGAS[url];
+  const clave = url.replace(/^\/|\/$/g, '');
+  if (ZONAS[clave]?.tipo === 'municipio') return `Pintores en ${ZONAS[clave].nombre}`;
+  return texto;
+}
+
 /* Cadena de migas desde la portada hasta la página (sin incluirla). */
 export function antepasados(url) {
   const cadena = [];
@@ -101,4 +120,31 @@ export function fechaModificacion(archivo) {
     }
   }
   return fechas.get(archivo) ?? null;
+}
+
+/* Fecha del último commit de un archivo de datos compartido. */
+const fechasDatos = new Map();
+function fechaDato(ruta) {
+  if (!fechasDatos.has(ruta)) {
+    let fecha = null;
+    try {
+      fecha = execSync(`git log -1 --format=%cs -- ${ruta}`,
+        { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || null;
+    } catch { /* sin git */ }
+    fechasDatos.set(ruta, fecha);
+  }
+  return fechasDatos.get(ruta);
+}
+
+/* Fecha de modificación real de una página: la de su JSON o, si es más
+   reciente, la de los datos compartidos que pinta (tabla de precios o
+   lista de zonas). Así <lastmod> y dateModified cambian cuando cambia lo
+   que se ve, no solo cuando cambia su texto. */
+export function fechaPagina(pagina, archivo) {
+  const html = pagina.html ?? '';
+  return [
+    fechaModificacion(archivo),
+    html.includes('<!--precios:') ? fechaDato('src/data/precios.json') : null,
+    html.includes('<!--bloque:zonas-->') ? fechaDato('src/data/zonas.json') : null,
+  ].filter(Boolean).sort().pop() ?? null;
 }

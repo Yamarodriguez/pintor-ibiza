@@ -1700,28 +1700,35 @@ a:hover { color: var(--azul-osc); }
 
 /* ═══ Tabla de tarifas (secciones de precios añadidas) ═══ */
 .tarifas {
-  list-style: none;
+  width: 100%;
   margin: var(--e-2) 0 var(--e-3);
-  padding: 0;
+  border-collapse: collapse;
   border-top: 1px solid var(--borde);
 }
-.tarifas li {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
+.tarifas th,
+.tarifas td {
   padding: .7rem 0;
   border-bottom: 1px solid var(--borde);
+  text-align: left;
+  vertical-align: baseline;
 }
-.tarifas li span:first-child { color: var(--marino-alto); }
-.tarifas li span:last-child {
+.tarifas thead th {
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--texto);
+}
+.tarifas thead th:last-child,
+.tarifas td { text-align: right; padding-left: 1rem; }
+.tarifas tbody th { font-weight: 400; color: var(--marino-alto); }
+.tarifas td {
   font-family: var(--display);
   font-weight: 700;
   color: var(--marino);
   white-space: nowrap;
 }
-.seccion--alt .tarifas { border-top-color: var(--borde-fuerte); }
-.seccion--alt .tarifas li { border-bottom-color: var(--borde-fuerte); }
+.seccion--alt .tarifas,
+.seccion--alt .tarifas th,
+.seccion--alt .tarifas td { border-color: var(--borde-fuerte); }
 .tarifas__nota { font-size: var(--t-sm); color: var(--texto); margin-top: 0; }
 
 /* Un poco de jerarquía en las entradillas que siguen a un h2. */
@@ -1855,8 +1862,8 @@ body{ background:var(--fondo); color:#4c5375; }
 .zonas a:hover,.zonas a:focus-visible{ box-shadow:var(--sombra-md); }
 
 /* — Tabla de tarifas: filas con más aire — */
-.tarifas li{ padding:.8rem .2rem; }
-.tarifas li span:last-child{ color:var(--marino); }
+.tarifas th,.tarifas td{ padding:.8rem .2rem; }
+.tarifas td{ color:var(--marino); }
 
 /* — Acordeón FAQ: un punto más suave — */
 .pregunta summary{ border-radius:10px; }

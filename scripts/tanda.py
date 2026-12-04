@@ -42,7 +42,9 @@ def tarjeta(t):
     """@tarjeta FOTO | /url/ | Título | Texto | Botón (la foto la pone la build)."""
     foto, url, titulo, texto, boton = [x.strip() for x in t.split('|')]
     img = f'<!--foto-img:{foto}-->' if foto != '-' else ''
-    fig = f'<figure><a href="{url}">{img}</a></figure>' if img else ''
+    # La foto va sin enlace: el botón ya enlaza a la misma URL, y dos enlaces
+    # seguidos a la misma página con textos distintos diluyen el anchor.
+    fig = f'<figure>{img}</figure>' if img else ''
     return (f'<article class="tarjeta">{fig}<div class="tarjeta__texto"><h3>{linea(titulo)}</h3>'
             f'<p>{linea(texto)}</p><p class="tarjeta__cta"><a class="pildora" href="{url}">{html.escape(boton)}</a></p>'
             '</div></article>')

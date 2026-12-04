@@ -3,6 +3,7 @@
    páginas de zona no entran: están en llms.txt con su enlace. */
 import site from '../data/site.json';
 import { SERVICIOS } from '../utils/negocio.js';
+import { sinPendientes, faqPublicable } from '../utils/pendientes.js';
 
 const modulos = import.meta.glob('../content/pages/*.json', { eager: true });
 const PAGINAS = Object.fromEntries(
@@ -38,12 +39,12 @@ function aMarkdown(html) {
 function seccion(url) {
   const p = PAGINAS[url];
   if (!p) return null;
-  const faq = (p.faq ?? []).map((f) => `### ${f.pregunta}\n\n${aMarkdown(f.respuesta)}`).join('\n\n');
+  const faq = faqPublicable(p.faq).map((f) => `### ${f.pregunta}\n\n${aMarkdown(f.respuesta)}`).join('\n\n');
   return [
     `# ${p.h1 || p.titulo}`,
     `URL: ${site.dominio}${url}`,
     p.entradilla && aMarkdown(p.entradilla),
-    aMarkdown(p.html ?? ''),
+    aMarkdown(sinPendientes(p.html ?? '')),
     faq && `## Preguntas frecuentes\n\n${faq}`,
   ].filter(Boolean).join('\n\n');
 }

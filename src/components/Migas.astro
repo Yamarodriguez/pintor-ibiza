@@ -1,12 +1,13 @@
 ---
-import { antepasados } from '../utils/negocio.js';
+import { antepasados, textoMiga } from '../utils/negocio.js';
 const { url, titulo } = Astro.props;
 
 /* Todas las URLs cuelgan de la raíz, así que el padre no se deduce de la
    ruta: sale de site.navegacion (/jesus/ -> /santa-eulalia/ -> /zonas/).
    Mismo criterio que el BreadcrumbList de Base.astro, para que la miga
    visible y la del schema no se contradigan. */
-const migas = [{ url: '/', texto: 'Portada' }, ...antepasados(url)];
+const migas = [{ url: '/', texto: textoMiga('/') },
+  ...antepasados(url).map((a) => ({ url: a.url, texto: textoMiga(a.url, a.texto) }))];
 if (url !== '/') migas.push({ url, texto: titulo, actual: true });
 ---
 {migas.length > 1 && (
